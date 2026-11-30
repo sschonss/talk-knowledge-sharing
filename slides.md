@@ -29,7 +29,7 @@ Duração alvo ~35 min, só slides. Começar direto pela pergunta do próximo sl
 
 <!-- _class: statement -->
 
-> Quem aqui já ouviu: **"só fulano sabe mexer nisso"**?
+> Quem aqui já ouviu:<br>**"só fulano sabe mexer nisso"**?
 
 <p class="cue">levanta a mão</p>
 
@@ -68,7 +68,7 @@ Apresentação (30 s). Engenheiro de software e Community Manager da DevParaná,
 
 <!-- _class: statement -->
 
-> Compartilhar conhecimento **não é favor**. É **engenharia**.
+> Compartilhar conhecimento<br>**não é favor**. É **engenharia**.
 
 <p class="cue">reduz risco · acelera entrega · forma gente</p>
 
@@ -80,12 +80,12 @@ A tese da palestra. Falar devagar. "A gente trata documentação, mentoria e tec
 
 ## O caminho
 
-<div class="cols5">
-<div class="card"><p class="muted small">Parte 1</p><h3>Por que compartilhar</h3></div>
+<div class="cols5row">
+<div class="card"><p class="muted small">Parte 1</p><h3>Por quê</h3></div>
 <div class="card"><p class="muted small">Parte 2</p><h3>Comunidades</h3></div>
-<div class="card"><p class="muted small">Parte 3</p><h3>Aprender no fluxo</h3></div>
-<div class="card"><p class="muted small">Parte 4</p><h3>Pessoas e nivelamento</h3></div>
-<div class="card"><p class="muted small">Parte 5</p><h3>Em comunidade</h3></div>
+<div class="card"><p class="muted small">Parte 3</p><h3>No fluxo</h3></div>
+<div class="card"><p class="muted small">Parte 4</p><h3>Pessoas</h3></div>
+<div class="card"><p class="muted small">Parte 5</p><h3>Fora do time</h3></div>
 </div>
 
 <p class="cue">e, no fim, um plano de 30 dias</p>
@@ -110,7 +110,7 @@ Primeira parte: o custo de conhecimento que não circula.
 
 <!-- _class: statement -->
 
-> "We can know more than we can tell."
+> "We can know more<br>than we can tell."
 
 <p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
 
@@ -123,7 +123,7 @@ Polanyi chamou isso de conhecimento TÁCITO: o que você sabe fazer, mas não es
 ## Onde o conhecimento mora
 
 <div class="cols3">
-<div class="card big">Na cabeça<div class="small muted">some quando a pessoa sai</div></div>
+<div class="card big">Na cabeça<div class="small muted">some quando<br>a pessoa sai</div></div>
 <div class="card big">No chat<div class="small muted">some no scroll</div></div>
 <div class="card accent big">No repositório<div class="small muted">fica, versiona, revisa</div></div>
 </div>
@@ -138,11 +138,12 @@ Três lugares. Cabeça: rápido, mas é ponto único de falha. Chat/DM: ajuda na
 
 <!-- _class: center -->
 
+<div class="bf">
+<p class="label">Bus factor</p>
 <p class="big-number">1</p>
-
-<p class="muted" style="font-size:42px;margin-top:24px">quantas pessoas precisam sair para o projeto travar?</p>
-
-<p class="cue">bus factor</p>
+<p class="q">quantas pessoas precisam sair para o projeto travar?</p>
+<p class="cue">1 = só uma pessoa sabe</p>
+</div>
 
 <!--
 Explicar BUS FACTOR (ou truck factor): o número mínimo de pessoas que, se saíssem do time, travariam o projeto. Nome mórbido, ideia simples. Não precisa ser ônibus: férias, licença, promoção, outro time. Existe até pesquisa medindo isso em projetos open source populares: Avelino, Passos, Hora e Valente, "A Novel Approach for Estimating Truck Factors", ICPC 2016 (https://arxiv.org/abs/1604.06766). Não citar números do paper sem conferir; a mensagem é "isso é mensurável". Pergunta para a plateia: "qual o bus factor do serviço que vocês mais mexem?"
@@ -215,7 +216,7 @@ O termo "comunidade de prática" vem de Jean Lave e Etienne Wenger (*Situated Le
 <div>Contribui</div><span>→</span>
 <div>Palestra</div><span>→</span>
 <div>Organiza</div><span>→</span>
-<div class="wait">e um dia se afasta</div>
+<div class="wait">Se afasta</div>
 </div>
 
 <p class="cue">Beyond Meetups</p>
@@ -247,8 +248,8 @@ As mesmas habilidades de organizar comunidade servem no time: convidar pessoas a
 ## Guildas e chapters
 
 <div class="cols">
-<div class="card big">Chapter<div class="small muted">mesma especialidade, mesmo time-área</div></div>
-<div class="card accent big">Guild<div class="small muted">interesse em comum, qualquer time, voluntária</div></div>
+<div class="card big">Chapter<div class="small muted">mesma especialidade,<br>mesmo time ou área</div></div>
+<div class="card accent big">Guild<div class="small muted">interesse em comum,<br>qualquer time, voluntária</div></div>
 </div>
 
 <p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
@@ -261,7 +262,7 @@ O jeito mais conhecido de levar comunidade de prática para dentro de uma empres
 
 <!-- _class: statement -->
 
-> Ninguém compartilha onde **errar é punido**.
+> Ninguém compartilha<br>onde **errar é punido**.
 
 <p class="cue">Amy Edmondson · segurança psicológica</p>
 
@@ -300,7 +301,7 @@ Curso e conferência ajudam, mas o grosso do aprendizado acontece no trabalho de
 
 <!-- _class: statement tight -->
 
-> Code review **transfere conhecimento**, não só acha bug.
+> Code review **transfere conhecimento**,<br>não só acha bug.
 
 <p class="cue">Bacchelli & Bird · ICSE 2013</p>
 
@@ -361,7 +362,7 @@ O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. ADR é um texto c
 
 ## Postmortem sem culpados
 
-<div class="flow">
+<div class="flow nowrap">
 <div>Incidente</div><span>→</span>
 <div>Linha do tempo</div><span>→</span>
 <div>Causas</div><span>→</span>
@@ -380,9 +381,9 @@ Incidente é a aula mais cara que a empresa paga; não desperdice. Postmortem "b
 ## Menu de práticas
 
 <div class="cols3">
-<div class="card good"><h3>Custo baixo</h3><p class="small">review explicativo<br>doc após pergunta repetida<br>lightning talk</p></div>
-<div class="card accent"><h3>Custo médio</h3><p class="small">pair semanal<br>learning hour<br>ADRs</p></div>
-<div class="card warn"><h3>Custo alto</h3><p class="small">guilda<br>mob<br>programa de mentoria</p></div>
+<div class="card good"><h3>Custo baixo</h3><ul class="tight"><li>review explicativo</li><li>doc após dúvida repetida</li><li>lightning talk</li></ul></div>
+<div class="card accent"><h3>Custo médio</h3><ul class="tight"><li>pair semanal</li><li>learning hour</li><li>ADRs</li></ul></div>
+<div class="card warn"><h3>Custo alto</h3><ul class="tight"><li>guilda</li><li>mob</li><li>mentoria</li></ul></div>
 </div>
 
 <p class="cue">comece por uma de custo baixo</p>
@@ -422,7 +423,7 @@ O sênior herói é recompensado por apagar incêndio. O sênior multiplicador �
 
 <!-- _class: statement -->
 
-> Nivelar é **subir o piso**, não cortar o teto.
+> Nivelar é **subir o piso**,<br>não cortar o teto.
 
 <p class="cue">perfil T</p>
 
@@ -434,7 +435,7 @@ Medo comum: "nivelamento técnico" soar como deixar todo mundo igual, ou puxar o
 
 ## Cada pessoa num estágio
 
-<div class="flow tight">
+<div class="flow nowrap">
 <div>Novato</div><span>→</span>
 <div>Iniciante avançado</div><span>→</span>
 <div>Competente</div><span>→</span>
@@ -452,6 +453,8 @@ Modelo Dreyfus de aquisição de habilidades (Stuart e Hubert Dreyfus, 1980). No
 
 ## Mapa de habilidades
 
+<p class="table-cap">Exemplo fictício · 0 = não sei → 3 = consigo ensinar</p>
+
 <table>
 <thead>
 <tr><th></th><th>Deploy</th><th>Plantão</th><th>Banco</th><th>Serviço X</th></tr>
@@ -464,7 +467,7 @@ Modelo Dreyfus de aquisição de habilidades (Stuart e Hubert Dreyfus, 1980). No
 </tbody>
 </table>
 
-<p class="cue">0 não sei → 3 ensino · dados fictícios</p>
+<p class="cue">coluna com um só "3" = risco</p>
 
 <!--
 Ferramenta simples para enxergar bus factor: uma tabela com os temas importantes do time nas colunas e as pessoas nas linhas, cada um se autoavalia de 0 (não sei) a 3 (consigo ensinar). Coluna com só um "3" = risco. Não é avaliação de desempenho; é mapa para decidir quem pareia com quem. Revisar a cada trimestre. (Exemplo no slide com dados fictícios, deixar claro que são fictícios.)
@@ -508,7 +511,7 @@ Mentoria funciona melhor com cadência (ex.: quinzenal) e um objetivo concreto. 
 
 <div class="cols4">
 <div class="card big">Bus factor<div class="small muted">por serviço</div></div>
-<div class="card big">Tempo até o 1º PR<div class="small muted">de quem chega</div></div>
+<div class="card big">1º PR<div class="small muted">de quem chega</div></div>
 <div class="card big">Rodízio no plantão<div class="small muted">quantos conseguem atender</div></div>
 <div class="card big">Mapa de habilidades<div class="small muted">colunas com mais de um "3"</div></div>
 </div>
@@ -607,12 +610,12 @@ Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ning
 
 ## Plano de 30 dias
 
-<ol class="steps">
-<li>Semana 1: mapa de habilidades do time</li>
-<li>Semana 2: um pair na coluna de risco</li>
-<li>Semana 3: uma pergunta repetida vira doc ou ADR</li>
-<li>Semana 4: uma lightning talk de alguém que nunca apresentou</li>
-</ol>
+<ul class="weeks">
+<li><b>Semana 1</b> mapa de habilidades do time</li>
+<li><b>Semana 2</b> um pair na coluna de risco</li>
+<li><b>Semana 3</b> uma pergunta repetida vira doc ou ADR</li>
+<li><b>Semana 4</b> uma lightning talk de quem nunca apresentou</li>
+</ul>
 
 <p class="cue">uma ação por semana</p>
 
@@ -622,7 +625,7 @@ Algo concreto para segunda-feira. Quatro semanas, uma ação por semana, todas d
 
 ---
 
-<!-- _class: statement tight -->
+<!-- _class: statement xtight -->
 
 > O conhecimento que você guarda **some com você**.<br>O que você compartilha **fica com o time**.
 
@@ -666,7 +669,7 @@ Pedido concreto: cada pessoa escolhe UMA prática do menu (slide 25) e faz nesta
 
 </div>
 <figure class="qr">
-<div class="ph">QR feedback<br>TODO<span class="small">ainda sem id da talk</span></div>
+<div class="ph-grey">QR de feedback<span class="small">em breve</span></div>
 <figcaption>Deixe seu feedback</figcaption>
 </figure>
 </div>
@@ -676,5 +679,5 @@ Deixar na tela durante as perguntas. Pergunta para puxar conversa se ninguém co
 
 TODO (antes do evento): o QR de feedback ainda é placeholder. Quando houver ids:
 1. Gerar o QR para https://luizschons.com/pt-br/feedback/?t=<TALK_ID>&e=<EVENT_ID>
-2. Trocar o <div class="ph"> por <img src="assets/qr-feedback.svg" alt="QR code para o formulário de feedback">.
+2. Trocar o <div class="ph-grey"> por <img src="assets/qr-feedback.svg" alt="QR code para o formulário de feedback">.
 -->

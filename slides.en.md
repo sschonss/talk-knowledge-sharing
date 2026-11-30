@@ -27,9 +27,9 @@ Target length: ~35 min, slides only. Open with the question on the next slide; t
 
 ---
 
-<!-- _class: statement -->
+<!-- _class: statement xtight -->
 
-> Who here has heard: **"only so-and-so knows how to touch that"**?
+> Who here has heard:<br>**"only so-and-so knows how to touch that"**?
 
 <p class="cue">raise your hand</p>
 
@@ -68,7 +68,7 @@ Intro (30 s). Software engineer and Community Manager at DevParaná, where I hel
 
 <!-- _class: statement -->
 
-> Sharing knowledge is **not a favor**. It is **engineering**.
+> Sharing knowledge is **not a favor**.<br>It is **engineering**.
 
 <p class="cue">cuts risk · speeds delivery · grows people</p>
 
@@ -80,12 +80,12 @@ The thesis of the talk. Say it slowly. "We treat documentation, mentoring and te
 
 ## The path
 
-<div class="cols5">
-<div class="card"><p class="muted small">Part 1</p><h3>Why share</h3></div>
+<div class="cols5row">
+<div class="card"><p class="muted small">Part 1</p><h3>Why</h3></div>
 <div class="card"><p class="muted small">Part 2</p><h3>Communities</h3></div>
-<div class="card"><p class="muted small">Part 3</p><h3>Learn in the flow</h3></div>
-<div class="card"><p class="muted small">Part 4</p><h3>People and leveling</h3></div>
-<div class="card"><p class="muted small">Part 5</p><h3>In community</h3></div>
+<div class="card"><p class="muted small">Part 3</p><h3>In the flow</h3></div>
+<div class="card"><p class="muted small">Part 4</p><h3>People</h3></div>
+<div class="card"><p class="muted small">Part 5</p><h3>Beyond the team</h3></div>
 </div>
 
 <p class="cue">and, at the end, a 30-day plan</p>
@@ -110,7 +110,7 @@ Part one: the cost of knowledge that doesn't circulate.
 
 <!-- _class: statement -->
 
-> "We can know more than we can tell."
+> "We can know more<br>than we can tell."
 
 <p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
 
@@ -123,7 +123,7 @@ Polanyi called this TACIT knowledge: what you know how to do, but that isn't wri
 ## Where knowledge lives
 
 <div class="cols3">
-<div class="card big">In someone's head<div class="small muted">it leaves when they leave</div></div>
+<div class="card big">In someone's head<div class="small muted">it leaves<br>when they leave</div></div>
 <div class="card big">In chat<div class="small muted">it dies in the scroll</div></div>
 <div class="card accent big">In the repo<div class="small muted">it stays, versions, gets reviewed</div></div>
 </div>
@@ -138,11 +138,12 @@ Three places. Head: fast, but a single point of failure. Chat/DM: helps in the m
 
 <!-- _class: center -->
 
+<div class="bf">
+<p class="label">Bus factor</p>
 <p class="big-number">1</p>
-
-<p class="muted" style="font-size:42px;margin-top:24px">how many people have to leave before the project stalls?</p>
-
-<p class="cue">bus factor</p>
+<p class="q">how many people have to leave before the project stalls?</p>
+<p class="cue">1 = only one person knows</p>
+</div>
 
 <!--
 Explain BUS FACTOR (or truck factor): the smallest number of people who, if they left the team, would stall the project. A grim name, a simple idea. It doesn't have to be a bus: vacation, leave, a promotion, another team. There is even research that measures this in popular open-source projects: Avelino, Passos, Hora and Valente, "A Novel Approach for Estimating Truck Factors", ICPC 2016 (https://arxiv.org/abs/1604.06766). Don't quote numbers from the paper without checking them; the point is "this is measurable." Question for the room: "what's the bus factor of the service you work on the most?"
@@ -215,7 +216,7 @@ The term "community of practice" comes from Jean Lave and Etienne Wenger (*Situa
 <div>Contributes</div><span>→</span>
 <div>Speaks</div><span>→</span>
 <div>Organizes</div><span>→</span>
-<div class="wait">and one day steps back</div>
+<div class="wait">Steps back</div>
 </div>
 
 <p class="cue">Beyond Meetups</p>
@@ -247,8 +248,8 @@ The same skills you use to organize a community work on a team: invite people to
 ## Guilds and chapters
 
 <div class="cols">
-<div class="card big">Chapter<div class="small muted">same specialty, same area of the org</div></div>
-<div class="card accent big">Guild<div class="small muted">a shared interest, any team, voluntary</div></div>
+<div class="card big">Chapter<div class="small muted">same specialty,<br>same team or area</div></div>
+<div class="card accent big">Guild<div class="small muted">a shared interest,<br>any team, voluntary</div></div>
 </div>
 
 <p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
@@ -261,7 +262,7 @@ The best-known way of bringing a community of practice inside a company. In the 
 
 <!-- _class: statement -->
 
-> Nobody shares where **being wrong is punished**.
+> Nobody shares where<br>**being wrong is punished**.
 
 <p class="cue">Amy Edmondson · psychological safety</p>
 
@@ -300,7 +301,7 @@ Courses and conferences help, but most learning happens in the everyday work, if
 
 <!-- _class: statement tight -->
 
-> Code review **transfers knowledge**, it doesn't just find bugs.
+> Code review **transfers knowledge**,<br>it doesn't just find bugs.
 
 <p class="cue">Bacchelli & Bird · ICSE 2013</p>
 
@@ -361,7 +362,7 @@ The code shows WHAT was done; it almost never shows WHY. An ADR is a short text,
 
 ## A blameless postmortem
 
-<div class="flow">
+<div class="flow nowrap">
 <div>Incident</div><span>→</span>
 <div>Timeline</div><span>→</span>
 <div>Causes</div><span>→</span>
@@ -380,9 +381,9 @@ An incident is the most expensive lesson the company pays for; don't waste it. A
 ## A menu of practices
 
 <div class="cols3">
-<div class="card good"><h3>Low cost</h3><p class="small">a review that explains<br>a doc after a repeated question<br>a lightning talk</p></div>
-<div class="card accent"><h3>Medium cost</h3><p class="small">a weekly pair<br>learning hour<br>ADRs</p></div>
-<div class="card warn"><h3>High cost</h3><p class="small">a guild<br>mob<br>a mentoring program</p></div>
+<div class="card good"><h3>Low cost</h3><ul class="tight"><li>reviews that explain</li><li>a doc per repeat question</li><li>lightning talks</li></ul></div>
+<div class="card accent"><h3>Medium cost</h3><ul class="tight"><li>a weekly pair</li><li>learning hour</li><li>ADRs</li></ul></div>
+<div class="card warn"><h3>High cost</h3><ul class="tight"><li>a guild</li><li>mob</li><li>mentoring</li></ul></div>
 </div>
 
 <p class="cue">start with one low-cost practice</p>
@@ -422,7 +423,7 @@ The hero senior is rewarded for putting out fires. The multiplier senior is meas
 
 <!-- _class: statement -->
 
-> Leveling means **raising the floor**, not cutting the ceiling.
+> Leveling means **raising the floor**,<br>not cutting the ceiling.
 
 <p class="cue">T-shaped</p>
 
@@ -434,7 +435,7 @@ A common fear: "technical leveling" sounding like making everyone the same, or p
 
 ## Everyone is at a different stage
 
-<div class="flow tight">
+<div class="flow nowrap">
 <div>Novice</div><span>→</span>
 <div>Advanced beginner</div><span>→</span>
 <div>Competent</div><span>→</span>
@@ -452,6 +453,8 @@ The Dreyfus model of skill acquisition (Stuart and Hubert Dreyfus, 1980). A novi
 
 ## A skills map
 
+<p class="table-cap">Fictional example · 0 = I can't → 3 = I can teach it</p>
+
 <table>
 <thead>
 <tr><th></th><th>Deploy</th><th>On-call</th><th>Database</th><th>Service X</th></tr>
@@ -464,7 +467,7 @@ The Dreyfus model of skill acquisition (Stuart and Hubert Dreyfus, 1980). A novi
 </tbody>
 </table>
 
-<p class="cue">0 I can't → 3 I can teach · fictional data</p>
+<p class="cue">a column with only one "3" = risk</p>
 
 <!--
 A simple tool for seeing the bus factor: a table with the team's important topics in the columns and the people in the rows, each person self-scoring from 0 (I don't know how) to 3 (I can teach it). A column with only one "3" is a risk. This is not a performance review; it's a map for deciding who should pair with whom. Revisit it every quarter. (The example on the slide uses fictional data; say that clearly.)
@@ -508,7 +511,7 @@ Mentoring works better with a cadence (e.g. every two weeks) and a concrete goal
 
 <div class="cols4">
 <div class="card big">Bus factor<div class="small muted">per service</div></div>
-<div class="card big">Time to first PR<div class="small muted">for newcomers</div></div>
+<div class="card big">First PR<div class="small muted">for newcomers</div></div>
 <div class="card big">On-call rotation<div class="small muted">how many people can take a shift</div></div>
 <div class="card big">Skills map<div class="small muted">columns with more than one "3"</div></div>
 </div>
@@ -607,12 +610,12 @@ Three ways to kill the initiative: documentation with no owner that goes stale a
 
 ## A 30-day plan
 
-<ol class="steps">
-<li>Week 1: the team's skills map</li>
-<li>Week 2: one pairing session on a risk column</li>
-<li>Week 3: a repeated question becomes a doc or an ADR</li>
-<li>Week 4: a lightning talk by someone who has never presented</li>
-</ol>
+<ul class="weeks">
+<li><b>Week 1</b> the team's skills map</li>
+<li><b>Week 2</b> one pairing session on a risk column</li>
+<li><b>Week 3</b> a repeated question becomes a doc or an ADR</li>
+<li><b>Week 4</b> a lightning talk by a first-time speaker</li>
+</ul>
 
 <p class="cue">one action a week</p>
 
@@ -622,7 +625,7 @@ Something concrete for Monday. Four weeks, one action a week, all low-cost. At t
 
 ---
 
-<!-- _class: statement tight -->
+<!-- _class: statement xtight -->
 
 > The knowledge you keep **leaves with you**.<br>The knowledge you share **stays with the team**.
 
@@ -666,7 +669,7 @@ A concrete ask: each person picks ONE practice from the menu (slide 25) and does
 
 </div>
 <figure class="qr">
-<div class="ph">QR feedback<br>TODO<span class="small">no talk id yet</span></div>
+<div class="ph-grey">Feedback QR<span class="small">coming soon</span></div>
 <figcaption>Leave your feedback</figcaption>
 </figure>
 </div>
@@ -676,5 +679,5 @@ Leave this slide up during Q&A. A question to start the conversation if nobody b
 
 TODO (before the event): the feedback QR is still a placeholder. When the ids exist:
 1. Generate the QR for https://luizschons.com/pt-br/feedback/?t=<TALK_ID>&e=<EVENT_ID>
-2. Replace the <div class="ph"> with <img src="assets/qr-feedback.svg" alt="QR code for the feedback form">.
+2. Replace the <div class="ph-grey"> with <img src="assets/qr-feedback.svg" alt="QR code for the feedback form">.
 -->
