@@ -440,3 +440,7 @@ section.statement.xtight blockquote { font-size: 68px; }
 .thanks { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .thanks h1 { font-size: 120px; margin: 12px 0 0; }
 .thanks .contacts { align-items: flex-start; }
+.refs { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 72px; }
+.refs li { break-inside: avoid; margin: 0 0 22px; font-size: 30px; line-height: 1.25; }
+.refs li b { display: block; font-weight: 700; }
+.refs li span { color: var(--muted); font-size: 26px; }

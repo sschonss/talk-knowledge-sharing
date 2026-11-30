@@ -111,14 +111,14 @@ Primeira parte: o custo do conhecimento que não sai de dentro de um time.
 
 ---
 
-<!-- _class: statement -->
+<!-- _class: statement tight -->
 
-> "We can know more<br>than we can tell."
+> "The only way to find out how to do something was to <strong>ask your colleague</strong>."
 
-<p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
+<p class="cue">Golden Paths · Spotify Engineering · 2020</p>
 
 <!--
-Polanyi chamou isso de conhecimento TÁCITO: o que a gente sabe fazer, mas não está escrito em lugar nenhum. Cada time tem o seu: qual alerta pode ignorar de madrugada, por que aquele serviço tem aquele timeout, qual o atalho para depurar aquela integração. Em palavras simples: explícito é o que está no README; tácito é o que está na cabeça do time. E o que está na cabeça de um time não chega no time ao lado. Fonte: Michael Polanyi, The Tacit Dimension, 1966.
+A Spotify conta que, com muitos times autônomos, cada um fazendo do seu jeito, o único jeito de descobrir como fazer algo era perguntar para um colega. Eles chamaram isso, com humor, de "rumour-driven development" (desenvolvimento movido a boato) e viram que isso não escalava. É o retrato do conhecimento que mora dentro dos times: funciona enquanto você conhece a pessoa certa. Traduzir a frase em voz alta: "o único jeito de descobrir como fazer algo era perguntar para um colega". Fonte: "How We Use Golden Paths to Solve Fragmentation in Our Software Ecosystem", Spotify Engineering, 2020. https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
 -->
 
 ---
@@ -172,10 +172,10 @@ Ninguém coloca isso no Jira, mas custa. Resolvido duas vezes: dois times gastam
 
 > Quem ensina <strong>aprende mais</strong>.
 
-<p class="cue">Nestojko et al. · Memory & Cognition (2014)</p>
+<p class="cue">Learn In Public · swyx.io · 2018</p>
 
 <!--
-Compartilhar não é só caridade para o outro time. Num experimento, pessoas que estudaram um texto ESPERANDO ter que ensiná-lo lembraram mais e organizaram melhor a informação do que quem estudou esperando uma prova. Fonte: Nestojko, Bui, Kornell & Bjork, Memory & Cognition, 2014. Na prática: o time que prepara uma apresentação sobre como resolveu algo entende melhor a própria solução, e às vezes acha o que melhorar. Transição: "E onde eu aprendi a compartilhar? Fora do trabalho, em comunidade."
+Compartilhar não é só caridade para o outro time. No texto "Learn In Public", muito citado entre devs, swyx defende aprender em público (escrever, apresentar, resumir o que aprendeu) e lembra que ensinar é o melhor jeito de aprender. Na prática: o time que prepara uma apresentação sobre como resolveu algo entende melhor a própria solução, e às vezes acha o que melhorar. Fonte: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public Transição: "E onde eu aprendi a compartilhar? Fora do trabalho, em comunidade."
 -->
 
 ---
@@ -200,10 +200,10 @@ Lições de organizar comunidade que valem para times de uma tribo.
 <div class="card big">Prática<div class="small muted">um jeito de fazer em comum</div></div>
 </div>
 
-<p class="cue">Lave & Wenger</p>
+<p class="cue">Communities of Practice · Esri Engineering · 2026</p>
 
 <!--
-O termo "comunidade de prática" vem de Jean Lave e Etienne Wenger (Situated Learning, 1991), desenvolvido por Wenger (Communities of Practice, 1998). Três elementos: um domínio (ex.: observabilidade, mobile, pagamentos), uma comunidade (pessoas que se ajudam) e uma prática (o jeito de fazer, as ferramentas, as histórias). Um meetup é isso. Um grupo de pessoas de times diferentes da tribo que se reúne sobre um mesmo assunto também é.
+Comunidade de prática, em palavras simples: gente com um assunto em comum (domínio), que se ajuda (comunidade) e que compartilha um jeito de fazer (prática). Um meetup é isso; um grupo de pessoas de times diferentes da tribo também. A Esri conta no seu blog de engenharia que times espalhados "resolviam os mesmos desafios isolados" e recriavam soluções parecidas; comunidades de prática entre times, com encontros mensais, canal e wiki, mudaram isso. Fonte: "How Esri's Technical Communities of Practice Scale Craft and Connection", Esri Software Engineering Blog, 2026. https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
 -->
 
 ---
@@ -251,10 +251,10 @@ As habilidades de organizar comunidade servem entre times: convidar outros times
 <div class="card accent big">Guild<div class="small muted">interesse em comum,<br>aberta a qualquer time</div></div>
 </div>
 
-<p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
+<p class="cue">The Spotify model · Atlassian</p>
 
 <!--
-O jeito mais conhecido de criar ponte entre times. No texto "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg e Anders Ivarsson, 2012): chapter = pessoas da mesma especialidade espalhadas pelos times de uma tribo; guild = comunidade de interesse aberta a qualquer um. É onde nascem padrões em comum. Aviso honesto: o próprio Kniberg diz que aquilo era um retrato de um momento, não um modelo para copiar. Pegue a ideia, não o organograma. Fonte: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
+O jeito mais conhecido de criar ponte entre times. O guia da Atlassian sobre o "modelo Spotify" explica: times (squads) se agrupam em tribos; o chapter reúne pessoas da mesma especialidade espalhadas pelos times e ajuda a manter padrões de engenharia; a guild é uma comunidade de interesse aberta a quem quiser, para trocar conhecimento. É onde nascem padrões em comum. O próprio guia recomenda adaptar o modelo, não copiar: pegue a ideia, não o organograma. Fonte: "The Spotify model", Atlassian. https://www.atlassian.com/agile/agile-at-scale/spotify
 -->
 
 ---
@@ -263,10 +263,10 @@ O jeito mais conhecido de criar ponte entre times. No texto "Scaling Agile @ Spo
 
 > Nenhum time compartilha<br>onde <strong>errar é punido</strong>.
 
-<p class="cue">Amy Edmondson · segurança psicológica</p>
+<p class="cue">Psychological safety · Atlassian · 2024</p>
 
 <!--
-SEGURANÇA PSICOLÓGICA, em palavras simples: sentir que dá para perguntar, admitir erro e discordar sem ser punido. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", Administrative Science Quarterly, 1999; o Project Aristotle, do Google, também apontou isso como fator central nos times que estudou. Entre times, isso pesa ainda mais: nenhum time vai abrir um incidente para a tribo se o resultado for virar o "time que errou". Transição: "Com isso no lugar, como fazer o conhecimento circular entre times?"
+SEGURANÇA PSICOLÓGICA, em palavras simples: sentir que dá para perguntar, pedir ajuda, admitir erro e dar más notícias sem medo de julgamento. O artigo da Atlassian explica o conceito de forma direta e lista esses comportamentos. Entre times, isso pesa ainda mais: nenhum time vai abrir um incidente para a tribo se o resultado for virar o "time que errou". Fonte: "What does psychological safety mean, anyway?", Atlassian, 2024. https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway Transição: "Com isso no lugar, como fazer o conhecimento circular entre times?"
 -->
 
 ---
@@ -302,10 +302,10 @@ Um grande evento por ano ajuda, mas o que muda a tribo são trocas pequenas e fr
 
 > Code review <strong>transfere conhecimento</strong>,<br>não só acha bug.
 
-<p class="cue">Bacchelli & Bird · ICSE 2013</p>
+<p class="cue">Code review guide · Google Engineering Practices</p>
 
 <!--
-Estudo na Microsoft sobre code review: os devs esperavam achar defeitos, mas boa parte do valor foi transferência de conhecimento e conhecer soluções alternativas. Fonte: Bacchelli e Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Entre times: em mudanças que afetam outros times (uma biblioteca comum, um contrato de API), peça review de alguém do outro time. E escreva o porquê no comentário, não só "muda isso".
+O guia público de code review do Google diz que o review tem uma função importante de ensinar algo novo sobre uma linguagem, um framework ou princípios de design. Ou seja: review não é só caçar bug. Entre times: em mudanças que afetam outros times (uma biblioteca comum, um contrato de API), peça review de alguém do outro time. E escreva o porquê no comentário, não só "muda isso". Fonte: "The Standard of Code Review", Google Engineering Practices. https://google.github.io/eng-practices/review/reviewer/standard.html
 -->
 
 ---
@@ -317,10 +317,10 @@ Estudo na Microsoft sobre code review: os devs esperavam achar defeitos, mas boa
 <div class="card big">Todos juntos<div class="small muted">os times envolvidos,<br>uma sessão</div></div>
 </div>
 
-<p class="cue">troca de cadeira</p>
+<p class="cue">On Pair Programming · martinfowler.com · 2020</p>
 
 <!--
-Em dupla (pair programming): duas pessoas no mesmo problema, uma digita e outra guia, trocando de papel. Aqui, uma de cada time. Todos juntos (o que se chama de mob ou ensemble programming, popularizado por Woody Zuill): as pessoas dos times envolvidos resolvendo o mesmo problema numa sessão, com rodízio de quem digita. Use quando um time precisa aprender algo que outro domina, numa integração entre os dois ou depois de um incidente que envolveu ambos.
+Em dupla (pair programming): duas pessoas no mesmo problema, uma digita e outra guia, trocando de papel. Aqui, uma de cada time. O artigo "On Pair Programming" (Birgitta Böckeler e Nina Siessegger, no site do Martin Fowler) lista o compartilhamento de conhecimento como benefício e diz que trocar os pares ajuda a evitar silos de conhecimento. Todos juntos (às vezes chamado de mob programming): as pessoas dos times envolvidos resolvendo o mesmo problema numa sessão, com rodízio de quem digita. Use quando um time precisa aprender algo que outro domina, numa integração entre os dois ou depois de um incidente que envolveu ambos. Fonte: https://martinfowler.com/articles/on-pair-programming.html
 -->
 
 ---
@@ -336,7 +336,7 @@ Em dupla (pair programming): duas pessoas no mesmo problema, uma digita e outra 
 <p class="cue">comece pequeno</p>
 
 <!--
-Formatos de baixo custo. Apresentação curta: um time mostra como resolveu um problema, o que tentou e o que não funcionou; grave e deixe num lugar da tribo. Almoço com tema: conversa informal na hora do almoço sobre um assunto. Hora de prática: uma hora para praticar algo juntos, formato divulgado pela Emily Bache como "learning hour" (samman-coaching.com). Dica de comunidade: apresentações de 5 a 10 minutos baixam a barreira para quem nunca apresentou.
+Formatos de baixo custo. Apresentação curta: um time mostra como resolveu um problema, o que tentou e o que não funcionou; grave e deixe num lugar da tribo. Almoço com tema: conversa informal na hora do almoço sobre um assunto. Hora de prática: uma hora para praticar algo juntos. Dica de comunidade: apresentações de 5 a 10 minutos baixam a barreira para quem nunca apresentou.
 [SUA HISTÓRIA: a primeira vez que um time mostrou para outro como resolveu algo e isso evitou retrabalho.]
 -->
 
@@ -367,10 +367,10 @@ Acontece em toda tribo: dois times resolvem o mesmo problema de jeitos diferente
 <div class="card big">Consequências</div>
 </div>
 
-<p class="cue">ADR · registro de decisão</p>
+<p class="cue">Architecture Decision Record · martinfowler.com · 2026</p>
 
 <!--
-O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. Um ADR (Architecture Decision Record, ou registro de decisão) é um texto curto, guardado no repositório, com contexto, decisão, status e consequências. Formato proposto por Michael Nygard em "Documenting Architecture Decisions" (2011). Entre times, é o que permite que outro time entenda por que vocês escolheram aquele caminho, e reaproveite ou discorde com argumento. Regra prática: se você explicou a mesma decisão duas vezes para outros times, vira registro.
+O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. Um ADR (Architecture Decision Record, ou registro de decisão) é um texto curto com a decisão, o contexto e as consequências. Martin Fowler resume os dois ganhos: registra decisões para que, meses ou anos depois, as pessoas entendam por que o sistema é como é, e o próprio ato de escrever ajuda a clarear o pensamento do grupo. Entre times, é o que permite que outro time entenda por que vocês escolheram aquele caminho, e reaproveite ou discorde com argumento. Regra prática: se você explicou a mesma decisão duas vezes para outros times, vira registro. Fonte: "Architecture Decision Record", martinfowler.com, 2026. https://martinfowler.com/bliki/ArchitectureDecisionRecord.html Modelos: https://adr.github.io/
 -->
 
 ---
@@ -385,10 +385,10 @@ O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. Um ADR (Architect
 <div class="hl">Outros times</div>
 </div>
 
-<p class="cue">sem culpados · a aula mais cara</p>
+<p class="cue">Postmortem Culture · Google SRE Book · sre.google</p>
 
 <!--
-Incidente é a aula mais cara que a empresa paga; não desperdice dentro de um time só. O postmortem (a análise depois do incidente) "sem culpados" olha para como o sistema e o processo permitiram o erro, não para quem errou. Prática descrita no livro Site Reliability Engineering, do Google, capítulo "Postmortem Culture: Learning from Failure". O passo que mais falta é o último: levar o aprendizado para os outros times, que muitas vezes têm o mesmo risco e ainda não sabem.
+Incidente é a aula mais cara que a empresa paga; não desperdice dentro de um time só. O postmortem (a análise depois do incidente) "sem culpados" olha para como o sistema e o processo permitiram o erro, não para quem errou. O capítulo "Postmortem Culture: Learning from Failure", do livro de SRE do Google (aberto em sre.google), explica isso e trata o postmortem como chance de deixar a empresa toda mais resiliente, não só o time. https://sre.google/sre-book/postmortem-culture/ O passo que mais falta é o último: levar o aprendizado para os outros times, que muitas vezes têm o mesmo risco e ainda não sabem.
 [SUA HISTÓRIA: um incidente em que o aprendizado de um time ajudou outro, ou poderia ter ajudado.]
 -->
 
@@ -458,10 +458,10 @@ Medo comum: padronizar soar como engessar, ou um time impondo o seu jeito aos ou
 <div class="card big">Decisões<div class="small muted">o mesmo registro</div></div>
 </div>
 
-<p class="cue">o resto, cada time decide</p>
+<p class="cue">Golden Paths · Spotify Engineering · 2020</p>
 
 <!--
-Exemplos de onde um padrão entre times costuma ajudar: o caminho de deploy, o que se monitora e como, como responder a um incidente e como registrar decisões. Quando isso é igual, uma pessoa de um time consegue ajudar outro time sem reaprender tudo. O resto (bibliotecas internas, estilo, ferramentas do dia a dia) pode variar. A pergunta para decidir: "se isso for diferente em cada time, quem paga o custo?"
+Exemplos de onde um padrão entre times costuma ajudar: o caminho de deploy, o que se monitora e como, como responder a um incidente e como registrar decisões. Quando isso é igual, uma pessoa de um time consegue ajudar outro time sem reaprender tudo. O resto (bibliotecas internas, estilo, ferramentas do dia a dia) pode variar. A Spotify conta que resolveu a fragmentação entre times criando "golden paths": um caminho recomendado e bem documentado para as tarefas mais comuns, que os times podem seguir sem ser obrigados. Fonte: https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem A pergunta para decidir: "se isso for diferente em cada time, quem paga o custo?"
 -->
 
 ---
@@ -635,6 +635,35 @@ Pausa. Ligar com o gancho: "Lembram dos dois times resolvendo o mesmo problema? 
 
 <!--
 Pedido concreto: cada time escolhe UMA prática do menu (slide 26) e faz nesta semana, de preferência com outro time.
+-->
+
+---
+
+## Referências
+
+<ul class="refs">
+<li><b>Golden Paths to Solve Fragmentation</b> <span>Spotify Engineering · 2020</span></li>
+<li><b>Learn In Public</b> <span>swyx.io · 2018</span></li>
+<li><b>Technical Communities of Practice</b> <span>Esri Engineering · 2026</span></li>
+<li><b>The Spotify model</b> <span>Atlassian</span></li>
+<li><b>What does psychological safety mean, anyway?</b> <span>Atlassian · 2024</span></li>
+<li><b>The Standard of Code Review</b> <span>Google Engineering Practices</span></li>
+<li><b>On Pair Programming</b> <span>martinfowler.com · 2020</span></li>
+<li><b>Architecture Decision Record</b> <span>martinfowler.com · 2026</span></li>
+<li><b>Postmortem Culture: Learning from Failure</b> <span>Google SRE Book · sre.google</span></li>
+</ul>
+
+<!--
+Lista das referências citadas, com os links completos nas notas de cada slide:
+- https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
+- https://www.swyx.io/learn-in-public
+- https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
+- https://www.atlassian.com/agile/agile-at-scale/spotify
+- https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway
+- https://google.github.io/eng-practices/review/reviewer/standard.html
+- https://martinfowler.com/articles/on-pair-programming.html
+- https://martinfowler.com/bliki/ArchitectureDecisionRecord.html
+- https://sre.google/sre-book/postmortem-culture/
 -->
 
 ---

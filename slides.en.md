@@ -111,14 +111,14 @@ Part one: the cost of knowledge that never leaves one team.
 
 ---
 
-<!-- _class: statement -->
+<!-- _class: statement tight -->
 
-> "We can know more<br>than we can tell."
+> "The only way to find out how to do something was to <strong>ask your colleague</strong>."
 
-<p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
+<p class="cue">Golden Paths · Spotify Engineering · 2020</p>
 
 <!--
-Polanyi called this TACIT knowledge: what we know how to do, but that isn't written down anywhere. Every team has its own: which alert you can ignore at night, why that service has that timeout, the shortcut for debugging that integration. In plain words: explicit is what's in the README; tacit is what's in the team's head. And what's in one team's head doesn't reach the team next door. Source: Michael Polanyi, The Tacit Dimension, 1966.
+Spotify describes how, with many autonomous teams each doing things their own way, the only way to find out how to do something was to ask a colleague. They jokingly called it "rumour-driven development" and found it didn't scale. That's a picture of knowledge that lives inside teams: it works as long as you know the right person. Source: "How We Use Golden Paths to Solve Fragmentation in Our Software Ecosystem", Spotify Engineering, 2020. https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
 -->
 
 ---
@@ -172,10 +172,10 @@ Nobody puts this in Jira, but it costs. Solved twice: two teams spend weeks on t
 
 > People who teach <strong>learn more</strong>.
 
-<p class="cue">Nestojko et al. · Memory & Cognition (2014)</p>
+<p class="cue">Learn In Public · swyx.io · 2018</p>
 
 <!--
-Sharing is not just charity for the other team. In an experiment, people who studied a text EXPECTING to teach it remembered more and organized the information better than people who expected a test. Source: Nestojko, Bui, Kornell & Bjork, Memory & Cognition, 2014. In practice: the team that prepares a presentation on how it solved something understands its own solution better, and sometimes finds what to improve. Transition: "And where did I learn to share? Outside work, in a community."
+Sharing is not just charity for the other team. In "Learn In Public", a post widely shared among developers, swyx argues for learning in public (writing, presenting, summarizing what you learned) and reminds us that teaching is the best way to learn. In practice: the team that prepares a presentation on how it solved something understands its own solution better, and sometimes finds what to improve. Source: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public Transition: "And where did I learn to share? Outside work, in a community."
 -->
 
 ---
@@ -200,10 +200,10 @@ Lessons from organizing a community that apply to teams in a tribe.
 <div class="card big">Practice<div class="small muted">a shared way of doing things</div></div>
 </div>
 
-<p class="cue">Lave & Wenger</p>
+<p class="cue">Communities of Practice · Esri Engineering · 2026</p>
 
 <!--
-The term "community of practice" comes from Jean Lave and Etienne Wenger (Situated Learning, 1991), developed by Wenger (Communities of Practice, 1998). Three elements: a domain (e.g. observability, mobile, payments), a community (people who help each other) and a practice (the way of doing things, the tools, the stories). A meetup is that. A group of people from different teams in the tribe meeting around one subject is that too.
+Community of practice, in plain words: people with a shared subject (domain) who help each other (community) and share a way of doing things (practice). A meetup is that; a group of people from different teams in the tribe is too. Esri writes on its engineering blog that scattered teams were "solving the same challenges in isolation" and recreating similar solutions; cross-team communities of practice, with monthly meetings, a channel and a wiki, changed that. Source: "How Esri's Technical Communities of Practice Scale Craft and Connection", Esri Software Engineering Blog, 2026. https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
 -->
 
 ---
@@ -251,10 +251,10 @@ Community-organizing skills work between teams: invite other teams to take part 
 <div class="card accent big">Guild<div class="small muted">shared interest,<br>open to any team</div></div>
 </div>
 
-<p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
+<p class="cue">The Spotify model · Atlassian</p>
 
 <!--
-The best-known way of building bridges between teams. In "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg and Anders Ivarsson, 2012): a chapter is people with the same specialty spread across the teams of a tribe; a guild is a community of interest open to anyone. That's where shared standards are born. An honest caveat: Kniberg himself says it was a snapshot of a moment, not a model to copy. Take the idea, not the org chart. Source: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
+The best-known way of building bridges between teams. Atlassian's guide to the "Spotify model" explains: teams (squads) are grouped into tribes; a chapter brings together people with the same specialty spread across teams and helps keep engineering standards; a guild is a community of interest open to anyone, for sharing knowledge. That's where shared standards are born. The guide itself recommends adapting the model, not copying it: take the idea, not the org chart. Source: "The Spotify model", Atlassian. https://www.atlassian.com/agile/agile-at-scale/spotify
 -->
 
 ---
@@ -263,10 +263,10 @@ The best-known way of building bridges between teams. In "Scaling Agile @ Spotif
 
 > No team shares<br>where <strong>being wrong is punished</strong>.
 
-<p class="cue">Amy Edmondson · psychological safety</p>
+<p class="cue">Psychological safety · Atlassian · 2024</p>
 
 <!--
-PSYCHOLOGICAL SAFETY, in plain words: feeling you can ask, admit a mistake and disagree without being punished. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", Administrative Science Quarterly, 1999; Google's Project Aristotle also pointed to it as a central factor in the teams it studied. Between teams it matters even more: no team will open an incident up to the tribe if the result is becoming "the team that messed up". Transition: "With that in place, how do we get knowledge flowing between teams?"
+PSYCHOLOGICAL SAFETY, in plain words: feeling you can ask, ask for help, admit a mistake and deliver bad news without fear of judgment. Atlassian's article explains the idea plainly and lists those behaviors. Between teams it matters even more: no team will open an incident up to the tribe if the result is becoming "the team that messed up". Source: "What does psychological safety mean, anyway?", Atlassian, 2024. https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway Transition: "With that in place, how do we get knowledge flowing between teams?"
 -->
 
 ---
@@ -302,10 +302,10 @@ One big event a year helps, but what changes a tribe is small, frequent exchange
 
 > Code review <strong>transfers knowledge</strong>,<br>it doesn't just find bugs.
 
-<p class="cue">Bacchelli & Bird · ICSE 2013</p>
+<p class="cue">Code review guide · Google Engineering Practices</p>
 
 <!--
-A Microsoft study on code review: developers expected to find defects, but much of the value was knowledge transfer and learning alternative solutions. Source: Bacchelli and Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Between teams: for changes that affect other teams (a shared library, an API contract), ask someone from the other team to review. And write the why in the comment, not just "change this".
+Google's public code review guide says review has an important function of teaching developers something new about a language, a framework or design principles. In other words: review isn't just bug hunting. Between teams: for changes that affect other teams (a shared library, an API contract), ask someone from the other team to review. And write the why in the comment, not just "change this". Source: "The Standard of Code Review", Google Engineering Practices. https://google.github.io/eng-practices/review/reviewer/standard.html
 -->
 
 ---
@@ -317,10 +317,10 @@ A Microsoft study on code review: developers expected to find defects, but much 
 <div class="card big">All together<div class="small muted">the teams involved,<br>one session</div></div>
 </div>
 
-<p class="cue">swap seats</p>
+<p class="cue">On Pair Programming · martinfowler.com · 2020</p>
 
 <!--
-In pairs (pair programming): two people on the same problem, one types and the other guides, swapping roles. Here, one from each team. All together (what's called mob or ensemble programming, popularized by Woody Zuill): people from the teams involved solving the same problem in one session, rotating who types. Use it when one team needs to learn something another knows well, on an integration between the two, or after an incident that involved both.
+In pairs (pair programming): two people on the same problem, one types and the other guides, swapping roles. Here, one from each team. The article "On Pair Programming" (Birgitta Böckeler and Nina Siessegger, on Martin Fowler's site) lists knowledge sharing as a benefit and says rotating pairs helps avoid knowledge silos. All together (sometimes called mob programming): people from the teams involved solving the same problem in one session, rotating who types. Use it when one team needs to learn something another knows well, on an integration between the two, or after an incident that involved both. Source: https://martinfowler.com/articles/on-pair-programming.html
 -->
 
 ---
@@ -336,7 +336,7 @@ In pairs (pair programming): two people on the same problem, one types and the o
 <p class="cue">start small</p>
 
 <!--
-Low-cost formats. Short presentation: a team shows how it solved a problem, what it tried and what didn't work; record it and keep it in a tribe-wide place. Lunch and learn: an informal lunchtime conversation on one topic. Practice hour: an hour to practice something together, a format shared by Emily Bache as "learning hour" (samman-coaching.com). A community tip: 5-to-10-minute talks lower the barrier for people who have never presented.
+Low-cost formats. Short presentation: a team shows how it solved a problem, what it tried and what didn't work; record it and keep it in a tribe-wide place. Lunch and learn: an informal lunchtime conversation on one topic. Practice hour: an hour to practice something together. A community tip: 5-to-10-minute talks lower the barrier for people who have never presented.
 [YOUR STORY: the first time one team showed another how it solved something, and it saved rework.]
 -->
 
@@ -367,10 +367,10 @@ It happens in every tribe: two teams solve the same problem in different ways wi
 <div class="card big">Consequences</div>
 </div>
 
-<p class="cue">ADR · decision record</p>
+<p class="cue">Architecture Decision Record · martinfowler.com · 2026</p>
 
 <!--
-The code shows WHAT was done; it almost never shows WHY. An ADR (Architecture Decision Record) is a short text, kept in the repository, with context, decision, status and consequences. Format proposed by Michael Nygard in "Documenting Architecture Decisions" (2011). Between teams, it's what lets another team understand why you chose that path, and reuse it or disagree with arguments. A practical rule: if you explained the same decision twice to other teams, it becomes a record.
+The code shows WHAT was done; it almost never shows WHY. An ADR (Architecture Decision Record) is a short document with the decision, the context and the consequences. Martin Fowler sums up the two gains: it records decisions so that people months or years later understand why the system is the way it is, and the act of writing helps clarify a group's thinking. Between teams, it's what lets another team understand why you chose that path, and reuse it or disagree with arguments. A practical rule: if you explained the same decision twice to other teams, it becomes a record. Source: "Architecture Decision Record", martinfowler.com, 2026. https://martinfowler.com/bliki/ArchitectureDecisionRecord.html Templates: https://adr.github.io/
 -->
 
 ---
@@ -385,10 +385,10 @@ The code shows WHAT was done; it almost never shows WHY. An ADR (Architecture De
 <div class="hl">Other teams</div>
 </div>
 
-<p class="cue">no blame · the most expensive lesson</p>
+<p class="cue">Postmortem Culture · Google SRE Book · sre.google</p>
 
 <!--
-An incident is the most expensive lesson the company pays for; don't waste it inside one team. A blameless postmortem (the review after an incident) looks at how the system and the process allowed the mistake, not at who made it. The practice is described in Google's Site Reliability Engineering book, chapter "Postmortem Culture: Learning from Failure". The step most often missing is the last one: taking the lesson to the other teams, which often have the same risk and don't know it yet.
+An incident is the most expensive lesson the company pays for; don't waste it inside one team. A blameless postmortem (the review after an incident) looks at how the system and the process allowed the mistake, not at who made it. The chapter "Postmortem Culture: Learning from Failure" in Google's SRE book (free at sre.google) explains this and treats the postmortem as a chance to make the whole company more resilient, not just the team. https://sre.google/sre-book/postmortem-culture/ The step most often missing is the last one: taking the lesson to the other teams, which often have the same risk and don't know it yet.
 [YOUR STORY: an incident where one team's lesson helped another, or could have.]
 -->
 
@@ -458,10 +458,10 @@ A common fear: standardizing sounding like boxing people in, or one team imposin
 <div class="card big">Decisions<div class="small muted">the same record</div></div>
 </div>
 
-<p class="cue">the rest, each team decides</p>
+<p class="cue">Golden Paths · Spotify Engineering · 2020</p>
 
 <!--
-Examples of where a cross-team standard usually helps: the deploy path, what gets monitored and how, how to respond to an incident, and how to record decisions. When these are the same, someone from one team can help another team without relearning everything. The rest (internal libraries, style, everyday tools) can vary. The question to decide: "if this is different on every team, who pays the cost?"
+Examples of where a cross-team standard usually helps: the deploy path, what gets monitored and how, how to respond to an incident, and how to record decisions. When these are the same, someone from one team can help another team without relearning everything. The rest (internal libraries, style, everyday tools) can vary. Spotify describes solving fragmentation across teams with "golden paths": a recommended, well-documented path for the most common tasks, which teams can follow without being forced to. Source: https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem The question to decide: "if this is different on every team, who pays the cost?"
 -->
 
 ---
@@ -635,6 +635,35 @@ Pause. Tie back to the hook: "Remember the two teams solving the same problem? T
 
 <!--
 A concrete ask: each team picks ONE practice from the menu (slide 26) and does it this week, ideally with another team.
+-->
+
+---
+
+## References
+
+<ul class="refs">
+<li><b>Golden Paths to Solve Fragmentation</b> <span>Spotify Engineering · 2020</span></li>
+<li><b>Learn In Public</b> <span>swyx.io · 2018</span></li>
+<li><b>Technical Communities of Practice</b> <span>Esri Engineering · 2026</span></li>
+<li><b>The Spotify model</b> <span>Atlassian</span></li>
+<li><b>What does psychological safety mean, anyway?</b> <span>Atlassian · 2024</span></li>
+<li><b>The Standard of Code Review</b> <span>Google Engineering Practices</span></li>
+<li><b>On Pair Programming</b> <span>martinfowler.com · 2020</span></li>
+<li><b>Architecture Decision Record</b> <span>martinfowler.com · 2026</span></li>
+<li><b>Postmortem Culture: Learning from Failure</b> <span>Google SRE Book · sre.google</span></li>
+</ul>
+
+<!--
+The references cited, with full links in each slide's notes:
+- https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
+- https://www.swyx.io/learn-in-public
+- https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
+- https://www.atlassian.com/agile/agile-at-scale/spotify
+- https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway
+- https://google.github.io/eng-practices/review/reviewer/standard.html
+- https://martinfowler.com/articles/on-pair-programming.html
+- https://martinfowler.com/bliki/ArchitectureDecisionRecord.html
+- https://sre.google/sre-book/postmortem-culture/
 -->
 
 ---
