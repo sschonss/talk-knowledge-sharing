@@ -5,10 +5,10 @@
 **PDF (PT):** https://sschonss.github.io/talk-knowledge-sharing/knowledge-sharing.pdf
 **PDF (EN):** https://sschonss.github.io/talk-knowledge-sharing/en/knowledge-sharing.pdf
 
-Deck em [Marp](https://marp.app) da palestra **Conhecimento Compartilhado: por que ninguém aprende sozinho**.
+Deck em [Marp](https://marp.app) da palestra **Conhecimento Compartilhado: por que ninguém aprende sozinho**, sobre compartilhar conhecimento entre os times de uma tribo.
 
-- `slides.md`: o deck em português (42 slides, ~35 min, só slides). Os slides têm pouco texto. O roteiro e as fontes ficam nas **notas do apresentador** (`<!-- ... -->`).
-- `slides.en.md`: the English translation (same 42 slides).
+- `slides.md`: o deck em português (43 slides, ~35 min, só slides). Os slides têm pouco texto. O roteiro e as fontes ficam nas **notas do apresentador** (`<!-- ... -->`).
+- `slides.en.md`: the English translation (same 43 slides).
 - `themes/aifa.css`: o mesmo tema das outras talks.
 - `assets/`: foto.
 

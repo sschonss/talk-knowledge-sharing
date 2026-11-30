@@ -4,12 +4,13 @@ theme: aifa
 paginate: true
 lang: pt-BR
 title: Conhecimento Compartilhado
-description: Por que ninguém aprende sozinho. Compartilhar conhecimento é trabalho de engenharia.
+description: Por que ninguém aprende sozinho. Compartilhar conhecimento entre times é trabalho de engenharia.
 author: Luiz Schons
 footer: 'Conhecimento Compartilhado · luizschons.com'
 ---
 
 <!-- _class: cover -->
+
 <!-- _paginate: false -->
 <!-- _footer: '' -->
 
@@ -17,24 +18,26 @@ footer: 'Conhecimento Compartilhado · luizschons.com'
 
 por que ninguém aprende sozinho
 
+<p class="cue" style="font-size:34px;margin-top:18px">conhecimento entre times</p>
+
 <br>
 
 **Luiz Schons**
 
 <!--
-Duração alvo ~35 min, só slides. Começar direto pela pergunta do próximo slide; a apresentação pessoal vem logo depois.
+Duração alvo ~35 min, só slides. O fio da palestra: conhecimento que circula ENTRE TIMES de uma mesma tribo (um grupo de times que trabalham perto). Começar direto pela pergunta do próximo slide; a apresentação pessoal vem logo depois.
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Quem aqui já ouviu:<br>**"só fulano sabe mexer nisso"**?
+> Quantas vezes <strong>dois times</strong><br>resolveram <strong>o mesmo problema</strong>?
 
 <p class="cue">levanta a mão</p>
 
 <!--
-Gancho (1 min). Pedir mão levantada. "Quase todo mundo. E quem aqui JÁ FOI o fulano?" Pausa. "Os dois lados doem: quem depende fica travado, e quem é o fulano não consegue tirar férias em paz." Transição: "Hoje é sobre isso. Mas antes, quem sou eu."
+Gancho (1 min). Pedir mão levantada: "Quem já descobriu, depois de resolver algo, que outro time já tinha resolvido a mesma coisa?" Pausa. "E quem já viu um incidente acontecer num time e, meses depois, o mesmo incidente em outro?" Os dois doem: retrabalho de um lado, aprendizado perdido do outro. Transição: "Hoje é sobre o conhecimento que fica preso dentro de um time. Mas antes, quem sou eu."
 -->
 
 ---
@@ -60,20 +63,20 @@ Gancho (1 min). Pedir mão levantada. "Quase todo mundo. E quem aqui JÁ FOI o f
 </div>
 
 <!--
-Apresentação (30 s). Engenheiro de software e Community Manager da DevParaná, onde ajudo a organizar eventos e meetups. "Muita coisa desta palestra eu aprendi organizando comunidade, não lendo livro." O cargo e a empresa estão no slide; não precisa ler em voz alta.
-[SUA HISTÓRIA: uma frase sobre como você começou a participar de comunidade.]
+Apresentação (30 s). Engenheiro de software, trabalho numa tribo com vários times, e sou Community Manager da DevParaná, onde ajudo a organizar eventos e meetups. "Esta palestra vem do que eu vejo no dia a dia entre times e do que aprendi organizando comunidade." O cargo e a empresa estão no slide; não precisa ler em voz alta.
+[SUA HISTÓRIA: uma frase sobre como você percebeu que os times da sua tribo precisavam trocar mais.]
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Compartilhar conhecimento<br>**não é favor**. É **engenharia**.
+> Compartilhar entre times<br><strong>não é favor</strong>. É <strong>engenharia</strong>.
 
-<p class="cue">reduz risco · acelera entrega · forma gente</p>
+<p class="cue">menos retrabalho · incidentes que não se repetem · padrões em comum</p>
 
 <!--
-A tese da palestra. Falar devagar. "A gente trata documentação, mentoria e tech talk como coisa 'extra', que faz quando sobra tempo. Minha tese é que é tão parte do trabalho quanto teste e observabilidade: reduz risco, acelera entrega e forma as próximas pessoas sêniores."
+A tese. Falar devagar. "A gente trata apresentar uma solução para outro time, escrever um postmortem para a tribo ou combinar um padrão como coisa extra, que faz quando sobra tempo. Minha tese é que isso é tão parte do trabalho quanto teste e observabilidade: evita resolver a mesma coisa duas vezes, evita repetir incidente e deixa a tribo andar junto."
 -->
 
 ---
@@ -83,15 +86,15 @@ A tese da palestra. Falar devagar. "A gente trata documentação, mentoria e tec
 <div class="cols5row">
 <div class="card"><p class="muted small">Parte 1</p><h3>Por quê</h3></div>
 <div class="card"><p class="muted small">Parte 2</p><h3>Comunidades</h3></div>
-<div class="card"><p class="muted small">Parte 3</p><h3>No fluxo</h3></div>
-<div class="card"><p class="muted small">Parte 4</p><h3>Pessoas</h3></div>
-<div class="card"><p class="muted small">Parte 5</p><h3>Fora do time</h3></div>
+<div class="card"><p class="muted small">Parte 3</p><h3>Entre times</h3></div>
+<div class="card"><p class="muted small">Parte 4</p><h3>Padronizar</h3></div>
+<div class="card"><p class="muted small">Parte 5</p><h3>Fora da tribo</h3></div>
 </div>
 
 <p class="cue">e, no fim, um plano de 30 dias</p>
 
 <!--
-Mapa rápido (20 s): 1) por que conhecimento parado é risco; 2) o que comunidades de tecnologia ensinam; 3) práticas que cabem no dia a dia; 4) o papel da liderança e como nivelar e medir; 5) o que comunidades de software mostram sobre aprender e crescer. No fim, um plano de 30 dias.
+Mapa rápido (20 s): 1) por que conhecimento preso num time custa caro; 2) o que comunidades ensinam sobre trocar; 3) práticas para aprender entre times: incidentes, soluções comparadas, decisões escritas; 4) padronizar juntos, sem engessar; 5) uma reflexão sobre comunidades fora da tribo. No fim, um plano de 30 dias.
 -->
 
 ---
@@ -100,10 +103,10 @@ Mapa rápido (20 s): 1) por que conhecimento parado é risco; 2) o que comunidad
 
 <div class="kicker">Parte 1 · O problema</div>
 
-# Conhecimento parado
+# Conhecimento preso<br>num time
 
 <!--
-Primeira parte: o custo de conhecimento que não circula.
+Primeira parte: o custo do conhecimento que não sai de dentro de um time.
 -->
 
 ---
@@ -115,7 +118,7 @@ Primeira parte: o custo de conhecimento que não circula.
 <p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
 
 <!--
-Polanyi chamou isso de conhecimento TÁCITO: o que você sabe fazer, mas não está escrito em lugar nenhum. Exemplo do dia a dia: qual alerta pode ignorar de madrugada, qual tabela não pode receber migration em horário de pico, por que aquele serviço tem aquele timeout. Explicar TÁCITO x EXPLÍCITO: explícito é o que está no README; tácito é o que está na cabeça. Fonte: Michael Polanyi, *The Tacit Dimension*, 1966 (a frase está no cap. 1).
+Polanyi chamou isso de conhecimento TÁCITO: o que a gente sabe fazer, mas não está escrito em lugar nenhum. Cada time tem o seu: qual alerta pode ignorar de madrugada, por que aquele serviço tem aquele timeout, qual o atalho para depurar aquela integração. Em palavras simples: explícito é o que está no README; tácito é o que está na cabeça do time. E o que está na cabeça de um time não chega no time ao lado. Fonte: Michael Polanyi, The Tacit Dimension, 1966.
 -->
 
 ---
@@ -123,30 +126,27 @@ Polanyi chamou isso de conhecimento TÁCITO: o que você sabe fazer, mas não es
 ## Onde o conhecimento mora
 
 <div class="cols3">
-<div class="card big">Na cabeça<div class="small muted">some quando<br>a pessoa sai</div></div>
-<div class="card big">No chat<div class="small muted">some no scroll</div></div>
-<div class="card accent big">No repositório<div class="small muted">fica, versiona, revisa</div></div>
+<div class="card big">Na cabeça do time<div class="small muted">some quando o time muda</div></div>
+<div class="card big">No chat do time<div class="small muted">ninguém de fora acha</div></div>
+<div class="card accent big">Num lugar da tribo<div class="small muted">qualquer time encontra</div></div>
 </div>
 
-<p class="cue">cabeça · chat · repo</p>
+<p class="cue">time · chat · tribo</p>
 
 <!--
-Três lugares. Cabeça: rápido, mas é ponto único de falha. Chat/DM: ajuda na hora, mas ninguém acha depois. Repositório/wiki/ADR: dá trabalho, mas fica, tem histórico e passa por revisão. Ponte com meu artigo "Ensinar uma vez só" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): hoje até os agentes de IA de cada dev aprendem sozinhos, cada um no seu chat. Analogia do artigo: a cozinha onde cada cozinheiro guarda as receitas de cabeça.
+Três lugares. Na cabeça do time: rápido, mas se o time muda de pessoas ou de foco, vai junto. No chat do time: ajuda na hora, mas quem é de outro time nem sabe que a conversa existiu. Num lugar da tribo (repositório, wiki, ADRs, uma base de conhecimento comum): dá trabalho, mas fica, tem histórico e qualquer time encontra. Ponte com meu artigo "Ensinar uma vez só" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): a cozinha onde cada cozinheiro guarda as receitas de cabeça.
 -->
 
 ---
 
-<!-- _class: center -->
+<!-- _class: statement -->
 
-<div class="bf">
-<p class="label">Bus factor</p>
-<p class="big-number">1</p>
-<p class="q">quantas pessoas precisam sair para o projeto travar?</p>
-<p class="cue">1 = só uma pessoa sabe</p>
-</div>
+> Um time resolveu.<br><strong>Os outros sabem?</strong>
+
+<p class="cue">uma solução que mora num time só</p>
 
 <!--
-Explicar BUS FACTOR (ou truck factor): o número mínimo de pessoas que, se saíssem do time, travariam o projeto. Nome mórbido, ideia simples. Não precisa ser ônibus: férias, licença, promoção, outro time. Existe até pesquisa medindo isso em projetos open source populares: Avelino, Passos, Hora e Valente, "A Novel Approach for Estimating Truck Factors", ICPC 2016 (https://arxiv.org/abs/1604.06766). Não citar números do paper sem conferir; a mensagem é "isso é mensurável". Pergunta para a plateia: "qual o bus factor do serviço que vocês mais mexem?"
+Ideia simples: quando uma solução, um aprendizado ou um jeito de fazer mora num time só, a tribo inteira depende daquele time, ou resolve tudo de novo. Não é culpa de ninguém: cada time está ocupado com as suas entregas. Pergunta para a plateia: "Qual foi a última coisa que o seu time resolveu que outro time também poderia usar? Eles sabem?"
 -->
 
 ---
@@ -154,28 +154,28 @@ Explicar BUS FACTOR (ou truck factor): o número mínimo de pessoas que, se saí
 ## O custo invisível
 
 <div class="cols3">
-<div class="card bad big">Pergunta repetida<div class="small muted">a mesma dúvida, toda semana</div></div>
-<div class="card bad big">Onboarding lento<div class="small muted">semanas descobrindo o óbvio</div></div>
-<div class="card bad big">Herói cansado<div class="small muted">uma pessoa vira gargalo e não sai de férias</div></div>
+<div class="card bad big">Resolvido duas vezes<div class="small muted">cada time do seu jeito</div></div>
+<div class="card bad big">Incidente repetido<div class="small muted">o mesmo erro, outro time</div></div>
+<div class="card bad big">Time-gargalo<div class="small muted">todos dependem de um time</div></div>
 </div>
 
 <p class="cue">ninguém coloca isso no Jira</p>
 
 <!--
-Ninguém coloca isso no Jira, mas custa. O herói parece eficiente no curto prazo e vira gargalo no longo. E o herói também perde: não aprende coisa nova porque vive apagando o mesmo incêndio.
-[SUA HISTÓRIA: um caso em que você foi o "fulano" ou dependeu de um.]
+Ninguém coloca isso no Jira, mas custa. Resolvido duas vezes: dois times gastam semanas na mesma coisa e terminam com duas soluções para manter. Incidente repetido: o aprendizado de um postmortem ficou no time que sofreu. Time-gargalo: um time vira "o time que sabe" e passa o dia respondendo os outros, sem tempo para o próprio trabalho.
+[SUA HISTÓRIA: um caso em que você descobriu que outro time já tinha resolvido o mesmo problema, ou um incidente que se repetiu em outro time.]
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Quem ensina **aprende mais**.
+> Quem ensina <strong>aprende mais</strong>.
 
 <p class="cue">Nestojko et al. · Memory & Cognition (2014)</p>
 
 <!--
-Compartilhar não é só caridade para quem recebe. Num experimento, pessoas que estudaram um texto ESPERANDO ter que ensiná-lo lembraram mais e organizaram melhor a informação do que quem estudou esperando uma prova. Fonte: Nestojko, Bui, Kornell & Bjork, "Expecting to teach enhances learning and organization of knowledge in free recall of text passages", *Memory & Cognition*, 2014 (doi:10.3758/s13421-014-0416-z). Ligar com a experiência pessoal: preparar palestra/artigo é quando eu mais aprendo. Transição: "E onde eu aprendi a compartilhar? Fora do trabalho, em comunidade."
+Compartilhar não é só caridade para o outro time. Num experimento, pessoas que estudaram um texto ESPERANDO ter que ensiná-lo lembraram mais e organizaram melhor a informação do que quem estudou esperando uma prova. Fonte: Nestojko, Bui, Kornell & Bjork, Memory & Cognition, 2014. Na prática: o time que prepara uma apresentação sobre como resolveu algo entende melhor a própria solução, e às vezes acha o que melhorar. Transição: "E onde eu aprendi a compartilhar? Fora do trabalho, em comunidade."
 -->
 
 ---
@@ -187,7 +187,7 @@ Compartilhar não é só caridade para quem recebe. Num experimento, pessoas que
 # O que o meetup me ensinou
 
 <!--
-Lições da DevParaná que valem para qualquer time.
+Lições de organizar comunidade que valem para times de uma tribo.
 -->
 
 ---
@@ -197,50 +197,49 @@ Lições da DevParaná que valem para qualquer time.
 <div class="cols3">
 <div class="card big">Domínio<div class="small muted">um assunto em comum</div></div>
 <div class="card big">Comunidade<div class="small muted">gente que se ajuda</div></div>
-<div class="card big">Prática<div class="small muted">um repertório compartilhado</div></div>
+<div class="card big">Prática<div class="small muted">um jeito de fazer em comum</div></div>
 </div>
 
 <p class="cue">Lave & Wenger</p>
 
 <!--
-O termo "comunidade de prática" vem de Jean Lave e Etienne Wenger (*Situated Learning*, 1991) e foi desenvolvido por Wenger (*Communities of Practice*, 1998). Três elementos: um domínio (ex.: PHP, observabilidade, mobile), uma comunidade (pessoas que interagem e se ajudam) e uma prática (o jeito de fazer, as ferramentas, as histórias). Um meetup é isso. Uma guilda dentro da empresa também pode ser. Fonte de apoio: wenger-trayner.com/introduction-to-communities-of-practice/
+O termo "comunidade de prática" vem de Jean Lave e Etienne Wenger (Situated Learning, 1991), desenvolvido por Wenger (Communities of Practice, 1998). Três elementos: um domínio (ex.: observabilidade, mobile, pagamentos), uma comunidade (pessoas que se ajudam) e uma prática (o jeito de fazer, as ferramentas, as histórias). Um meetup é isso. Um grupo de pessoas de times diferentes da tribo que se reúne sobre um mesmo assunto também é.
 -->
 
 ---
 
-## O ciclo de vida de quem participa
+## O ciclo de quem participa
 
-<div class="flow tight">
+<div class="flow nowrap">
 <div>Assiste</div><span>→</span>
 <div>Pergunta</div><span>→</span>
 <div>Contribui</div><span>→</span>
-<div>Palestra</div><span>→</span>
-<div>Organiza</div><span>→</span>
-<div class="wait">Se afasta</div>
+<div>Apresenta</div><span>→</span>
+<div>Organiza</div>
 </div>
 
-<p class="cue">Beyond Meetups</p>
+<p class="cue">cada etapa precisa de um convite</p>
 
 <!--
-Vem da minha palestra "Beyond Meetups" (ciclo de vida de uma comunidade). Ninguém chega organizando: chega assistindo do fundão. Cada etapa precisa de um convite: "quer fazer uma lightning talk?", "me ajuda no check-in?". E se afastar é normal; a comunidade sobrevive se o conhecimento e as tarefas estão distribuídos. No time é igual: a pessoa nova assiste, pergunta, contribui, ensina, lidera.
-[SUA HISTÓRIA: alguém da DevParaná que passou de plateia a palestrante, sem nome se preferir.]
+Em comunidade, ninguém chega organizando: chega assistindo. Cada etapa precisa de um convite: "quer apresentar cinco minutos?", "me ajuda a organizar?". Entre times é igual: um time novo na tribo primeiro assiste, depois pergunta, depois contribui, e um dia é ele que mostra para os outros como resolveu algo.
+[SUA HISTÓRIA: alguém que passou de plateia a palestrante, ou um time que passou de ouvir a apresentar, sem nomes se preferir.]
 -->
 
 ---
 
-## O que comunidade ensina sobre trabalho
+## O que comunidade ensina
 
 <div class="cols4">
 <div class="card big">Convidar<div class="small muted">ninguém se oferece do nada</div></div>
-<div class="card big">Distribuir<div class="small muted">evento de uma pessoa só não dura</div></div>
+<div class="card big">Distribuir<div class="small muted">não depender de um só</div></div>
 <div class="card big">Facilitar<div class="small muted">dar palco para outros</div></div>
-<div class="card big">Cuidar<div class="small muted">conflito resolvido cedo</div></div>
+<div class="card big">Cuidar<div class="small muted">resolver conflito cedo</div></div>
 </div>
 
-<p class="cue">liderança sem cargo</p>
+<p class="cue">vale para times também</p>
 
 <!--
-As mesmas habilidades de organizar comunidade servem no time: convidar pessoas a participar (a maioria não se oferece, mas aceita convite), distribuir responsabilidade (senão burnout), facilitar discussões em vez de dominar, e tratar conflito cedo, com regras claras. Comunidade é voluntária: se não for um bom lugar, as pessoas simplesmente não voltam. Isso treina muito a liderança sem cargo.
+As habilidades de organizar comunidade servem entre times: convidar outros times a participar (a maioria não se oferece, mas aceita convite), distribuir responsabilidade para não depender de um time só, facilitar a conversa em vez de dominar, e tratar conflito cedo (por exemplo, quando dois times defendem soluções diferentes). Comunidade é voluntária: se não for um bom lugar, as pessoas não voltam.
 -->
 
 ---
@@ -248,26 +247,26 @@ As mesmas habilidades de organizar comunidade servem no time: convidar pessoas a
 ## Guildas e chapters
 
 <div class="cols">
-<div class="card big">Chapter<div class="small muted">mesma especialidade,<br>mesmo time ou área</div></div>
-<div class="card accent big">Guild<div class="small muted">interesse em comum,<br>qualquer time, voluntária</div></div>
+<div class="card big">Chapter<div class="small muted">mesma especialidade,<br>times diferentes da tribo</div></div>
+<div class="card accent big">Guild<div class="small muted">interesse em comum,<br>aberta a qualquer time</div></div>
 </div>
 
 <p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
 
 <!--
-O jeito mais conhecido de levar comunidade de prática para dentro de uma empresa. No paper "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg e Anders Ivarsson, 2012): chapter = pessoas da mesma especialidade dentro de uma área; guild = comunidade de interesse que atravessa a empresa, aberta a quem quiser. Aviso honesto: o próprio Kniberg diz que aquilo era um retrato de um momento, não um modelo para copiar. Pegue a ideia (gente de times diferentes trocando sobre um mesmo assunto), não o organograma. Fonte: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
+O jeito mais conhecido de criar ponte entre times. No texto "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg e Anders Ivarsson, 2012): chapter = pessoas da mesma especialidade espalhadas pelos times de uma tribo; guild = comunidade de interesse aberta a qualquer um. É onde nascem padrões em comum. Aviso honesto: o próprio Kniberg diz que aquilo era um retrato de um momento, não um modelo para copiar. Pegue a ideia, não o organograma. Fonte: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Ninguém compartilha<br>onde **errar é punido**.
+> Nenhum time compartilha<br>onde <strong>errar é punido</strong>.
 
 <p class="cue">Amy Edmondson · segurança psicológica</p>
 
 <!--
-Explicar SEGURANÇA PSICOLÓGICA: a crença compartilhada de que o time é um lugar seguro para assumir riscos interpessoais: perguntar, admitir erro, discordar. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", *Administrative Science Quarterly*, 1999. O Project Aristotle, do Google, apontou segurança psicológica como o fator mais importante entre os times eficazes que estudaram (re:Work: https://rework.withgoogle.com/guides/understanding-team-effectiveness/). Sem isso, nenhuma prática da próxima parte funciona: ninguém pergunta no canal público, ninguém admite que não entendeu o código. Transição: "Com isso no lugar, como colocar aprendizado no dia a dia?"
+SEGURANÇA PSICOLÓGICA, em palavras simples: sentir que dá para perguntar, admitir erro e discordar sem ser punido. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", Administrative Science Quarterly, 1999; o Project Aristotle, do Google, também apontou isso como fator central nos times que estudou. Entre times, isso pesa ainda mais: nenhum time vai abrir um incidente para a tribo se o resultado for virar o "time que errou". Transição: "Com isso no lugar, como fazer o conhecimento circular entre times?"
 -->
 
 ---
@@ -276,10 +275,10 @@ Explicar SEGURANÇA PSICOLÓGICA: a crença compartilhada de que o time é um lu
 
 <div class="kicker">Parte 3 · Prática</div>
 
-# Aprender no fluxo do trabalho
+# Aprender entre times
 
 <!--
-A ideia central: aprendizado contínuo não é curso uma vez por ano; é jeito de trabalhar.
+A ideia central: o conhecimento circula entre times quando isso faz parte do trabalho, não quando sobra tempo.
 -->
 
 ---
@@ -287,58 +286,74 @@ A ideia central: aprendizado contínuo não é curso uma vez por ano; é jeito d
 ## Não é evento, é hábito
 
 <div class="cols">
-<div class="card bad big">Treinamento anual<div class="small muted">esquece em semanas</div></div>
-<div class="card accent big">Pequenas trocas semanais<div class="small muted">vira cultura</div></div>
+<div class="card bad big">Apresentação anual<div class="small muted">esquece em semanas</div></div>
+<div class="card accent big">Trocas pequenas e frequentes<div class="small muted">vira cultura da tribo</div></div>
 </div>
 
 <p class="cue">já está na agenda</p>
 
 <!--
-Curso e conferência ajudam, mas o grosso do aprendizado acontece no trabalho de todo dia, se o trabalho for desenhado para isso. As próximas práticas são todas baratas e cabem no sprint. A pergunta não é "temos tempo para isso?", é "onde isso já acontece e eu não estou aproveitando?".
+Um grande evento por ano ajuda, mas o que muda a tribo são trocas pequenas e frequentes, encaixadas no trabalho. As próximas práticas são baratas e cabem no sprint. A pergunta não é "temos tempo para isso?", é "onde os times já se encontram e a gente não aproveita?".
 -->
 
 ---
 
 <!-- _class: statement tight -->
 
-> Code review **transfere conhecimento**,<br>não só acha bug.
+> Code review <strong>transfere conhecimento</strong>,<br>não só acha bug.
 
 <p class="cue">Bacchelli & Bird · ICSE 2013</p>
 
 <!--
-Estudo na Microsoft sobre code review moderno: os devs esperavam que review achasse defeitos, mas boa parte do valor que apareceu foi transferência de conhecimento, consciência do time sobre o código e soluções alternativas. Fonte: Alberto Bacchelli e Christian Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Dicas práticas: comentário que explica o PORQUÊ, não só "muda isso"; pedir review de alguém fora do "par de sempre"; júnior também revisa código de sênior (pergunta é contribuição).
+Estudo na Microsoft sobre code review: os devs esperavam achar defeitos, mas boa parte do valor foi transferência de conhecimento e conhecer soluções alternativas. Fonte: Bacchelli e Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Entre times: em mudanças que afetam outros times (uma biblioteca comum, um contrato de API), peça review de alguém do outro time. E escreva o porquê no comentário, não só "muda isso".
 -->
 
 ---
 
-## Pair e mob programming
+## Trabalhar junto com outro time
 
 <div class="cols">
-<div class="card big">Pair<div class="small muted">dois, um teclado, troca de papel</div></div>
-<div class="card big">Mob / ensemble<div class="small muted">o time todo, um problema</div></div>
+<div class="card big">Em dupla<div class="small muted">uma pessoa de cada time,<br>um problema</div></div>
+<div class="card big">Todos juntos<div class="small muted">os times envolvidos,<br>uma sessão</div></div>
 </div>
 
-<p class="cue">quebra o bus factor</p>
+<p class="cue">troca de cadeira</p>
 
 <!--
-PAIR: duas pessoas, uma digita (driver) e outra guia (navigator), trocando de papel. MOB (ou ensemble) programming: o time inteiro no mesmo problema, no mesmo computador, com rodízio de quem digita; popularizado por Woody Zuill (livro *Software Teaming*, Zuill & Meadows). Não precisa ser o tempo todo: use quando tem conhecimento concentrado (sistema legado, incidente, primeira semana de alguém). Melhor custo-benefício para quebrar bus factor.
-[SUA HISTÓRIA: um pair que te ensinou algo que nenhuma doc ensinaria.]
+Em dupla (pair programming): duas pessoas no mesmo problema, uma digita e outra guia, trocando de papel. Aqui, uma de cada time. Todos juntos (o que se chama de mob ou ensemble programming, popularizado por Woody Zuill): as pessoas dos times envolvidos resolvendo o mesmo problema numa sessão, com rodízio de quem digita. Use quando um time precisa aprender algo que outro domina, numa integração entre os dois ou depois de um incidente que envolveu ambos.
 -->
 
 ---
 
-## Tech talks, brown bags e learning hour
+## Um time mostra para os outros
 
 <div class="cols3">
-<div class="card big">Tech talk interna<div class="small muted">30 min, alguém do time</div></div>
-<div class="card big">Brown bag<div class="small muted">almoço + um assunto</div></div>
-<div class="card big">Learning hour<div class="small muted">1h semanal de prática</div></div>
+<div class="card big">Apresentação curta<div class="small muted">15 min: como resolvemos</div></div>
+<div class="card big">Almoço com tema<div class="small muted">informal, um assunto</div></div>
+<div class="card big">Hora de prática<div class="small muted">times praticando juntos</div></div>
 </div>
 
-<p class="cue">comece com lightning talks</p>
+<p class="cue">comece pequeno</p>
 
 <!--
-Formatos de baixo custo. Tech talk interna: alguém mostra algo que aprendeu ou construiu; grave e publique. Brown bag: sessão informal na hora do almoço (o nome vem do saquinho de papel do lanche). Learning hour: uma hora por semana de prática deliberada (kata, refatoração), formato divulgado pela Emily Bache (samman-coaching.com). Dica de comunidade: lightning talks de 5–10 min diminuem a barreira para a primeira apresentação. É assim que a gente forma palestrante no meetup.
+Formatos de baixo custo. Apresentação curta: um time mostra como resolveu um problema, o que tentou e o que não funcionou; grave e deixe num lugar da tribo. Almoço com tema: conversa informal na hora do almoço sobre um assunto. Hora de prática: uma hora para praticar algo juntos, formato divulgado pela Emily Bache como "learning hour" (samman-coaching.com). Dica de comunidade: apresentações de 5 a 10 minutos baixam a barreira para quem nunca apresentou.
+[SUA HISTÓRIA: a primeira vez que um time mostrou para outro como resolveu algo e isso evitou retrabalho.]
+-->
+
+---
+
+## Mesmo problema, soluções diferentes
+
+<div class="cols3">
+<div class="card big">Time A<div class="small muted">resolveu de um jeito</div></div>
+<div class="card big">Time B<div class="small muted">resolveu de outro</div></div>
+<div class="card accent big">Juntos<div class="small muted">comparam e escolhem<br>o melhor caminho</div></div>
+</div>
+
+<p class="cue">comparar sem competir</p>
+
+<!--
+Acontece em toda tribo: dois times resolvem o mesmo problema de jeitos diferentes, sem saber um do outro. Em vez de discutir quem está certo, coloque as soluções lado a lado: o que cada uma resolve bem, o que custa manter, em que contexto cada uma faz sentido. Às vezes uma vira o padrão; às vezes as duas fazem sentido em contextos diferentes, e isso também é um aprendizado que vale escrever. O objetivo é o melhor caminho para a tribo, não vencer a discussão.
 -->
 
 ---
@@ -352,28 +367,29 @@ Formatos de baixo custo. Tech talk interna: alguém mostra algo que aprendeu ou 
 <div class="card big">Consequências</div>
 </div>
 
-<p class="cue">ADR · Architecture Decision Record</p>
+<p class="cue">ADR · registro de decisão</p>
 
 <!--
-O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. ADR é um texto curto, versionado no repositório, que registra uma decisão de arquitetura: contexto, decisão, status, consequências. Formato proposto por Michael Nygard em "Documenting Architecture Decisions" (2011): https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions. Junto com README de verdade e runbooks, é o que transforma conhecimento tácito em explícito. Regra prática: se você explicou a mesma coisa duas vezes no chat, vira doc.
+O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. Um ADR (Architecture Decision Record, ou registro de decisão) é um texto curto, guardado no repositório, com contexto, decisão, status e consequências. Formato proposto por Michael Nygard em "Documenting Architecture Decisions" (2011). Entre times, é o que permite que outro time entenda por que vocês escolheram aquele caminho, e reaproveite ou discorde com argumento. Regra prática: se você explicou a mesma decisão duas vezes para outros times, vira registro.
 -->
 
 ---
 
-## Postmortem sem culpados
+## Incidente compartilhado
 
 <div class="flow nowrap">
 <div>Incidente</div><span>→</span>
 <div>Linha do tempo</div><span>→</span>
 <div>Causas</div><span>→</span>
 <div>Ações</div><span>→</span>
-<div class="hl">compartilhar</div>
+<div class="hl">Outros times</div>
 </div>
 
-<p class="cue">blameless · a aula mais cara</p>
+<p class="cue">sem culpados · a aula mais cara</p>
 
 <!--
-Incidente é a aula mais cara que a empresa paga; não desperdice. Postmortem "blameless" (sem culpados): foca em como o sistema e o processo permitiram o erro, não em quem errou. Prática descrita no livro *Site Reliability Engineering* do Google, cap. "Postmortem Culture: Learning from Failure" (sre.google/sre-book/postmortem-culture/). Ligar com segurança psicológica: se tem culpado, as pessoas escondem informação. E publicar o postmortem para outros times, não só arquivar.
+Incidente é a aula mais cara que a empresa paga; não desperdice dentro de um time só. O postmortem (a análise depois do incidente) "sem culpados" olha para como o sistema e o processo permitiram o erro, não para quem errou. Prática descrita no livro Site Reliability Engineering, do Google, capítulo "Postmortem Culture: Learning from Failure". O passo que mais falta é o último: levar o aprendizado para os outros times, que muitas vezes têm o mesmo risco e ainda não sabem.
+[SUA HISTÓRIA: um incidente em que o aprendizado de um time ajudou outro, ou poderia ter ajudado.]
 -->
 
 ---
@@ -381,128 +397,126 @@ Incidente é a aula mais cara que a empresa paga; não desperdice. Postmortem "b
 ## Menu de práticas
 
 <div class="cols3">
-<div class="card good"><h3>Custo baixo</h3><ul class="tight"><li>review explicativo</li><li>doc após dúvida repetida</li><li>lightning talk</li></ul></div>
-<div class="card accent"><h3>Custo médio</h3><ul class="tight"><li>pair semanal</li><li>learning hour</li><li>ADRs</li></ul></div>
-<div class="card warn"><h3>Custo alto</h3><ul class="tight"><li>guilda</li><li>mob</li><li>mentoria</li></ul></div>
+<div class="card good"><h3>Custo baixo</h3><ul class="tight"><li>review de outro time</li><li>doc da dúvida comum</li><li>apresentação curta</li></ul></div>
+<div class="card accent"><h3>Custo médio</h3><ul class="tight"><li>dupla entre times</li><li>incidente para a tribo</li><li>ADRs</li></ul></div>
+<div class="card warn"><h3>Custo alto</h3><ul class="tight"><li>guilda</li><li>padrões da tribo</li><li>base de conhecimento</li></ul></div>
 </div>
 
 <p class="cue">comece por uma de custo baixo</p>
 
 <!--
-Resumo da parte 3 como cardápio. Ninguém precisa fazer tudo. Escolha uma do custo baixo para começar amanhã. Transição: "Até aqui falei de práticas. Mas quem garante que elas aconteçam? Liderança."
+Resumo da parte 3 como cardápio. Ninguém precisa fazer tudo. Escolha uma de custo baixo para começar amanhã. Transição: "Até aqui foram práticas de troca. O próximo passo é combinar coisas juntos: padronizar."
 -->
 
 ---
 
 <!-- _class: divider -->
 
-<div class="kicker">Parte 4 · Pessoas</div>
+<div class="kicker">Parte 4 · Juntos</div>
 
-# Liderar é multiplicar
+# Padronizar juntos
 
 <!--
-Gestão de pessoas e nivelamento técnico. Vale para gestores e para quem lidera sem cargo.
+Como os times combinam padrões e se ajudam, sem que um time decida pelos outros.
 -->
 
 ---
 
-## Do herói ao multiplicador
+## Do time herói ao time multiplicador
 
 <div class="cols">
-<div class="card bad big">Herói<div class="small muted">resolve tudo sozinho</div></div>
-<div class="card accent big">Multiplicador<div class="small muted">faz o time resolver</div></div>
+<div class="card bad big">Time herói<div class="small muted">resolve tudo sozinho</div></div>
+<div class="card accent big">Time multiplicador<div class="small muted">ajuda os outros a resolver</div></div>
 </div>
 
 <p class="cue">o que é reconhecido é o que acontece</p>
 
 <!--
-O sênior herói é recompensado por apagar incêndio. O sênior multiplicador é medido por quanto o time consegue fazer sem ele. Para gestão: reconheça e dê tempo explícito para mentoria, docs e talks; se só "entrega de feature" conta na avaliação, ninguém vai compartilhar. O que é medido e reconhecido é o que acontece.
+O time herói é reconhecido por apagar incêndio, inclusive dos outros. O time multiplicador é medido por quanto os outros times conseguem fazer sem depender dele: documenta, apresenta, ajuda a padronizar. Para lideranças: reconheça e dê tempo explícito para isso; se só "entrega do próprio time" conta, nenhum time vai parar para ajudar o outro.
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Nivelar é **subir o piso**,<br>não cortar o teto.
+> Padronizar é <strong>subir o piso</strong>,<br>não cortar o teto.
 
-<p class="cue">perfil T</p>
+<p class="cue">um mínimo comum</p>
 
 <!--
-Medo comum: "nivelamento técnico" soar como deixar todo mundo igual, ou puxar os sêniores para baixo. Não é isso. É garantir um mínimo comum (todo mundo sabe fazer deploy, ler o dashboard, atender o plantão, entender a arquitetura geral) e deixar cada pessoa se aprofundar onde quiser (perfil "T": base larga, uma área profunda).
+Medo comum: padronizar soar como engessar, ou um time impondo o seu jeito aos outros. Não é isso. É combinar um mínimo comum entre os times (como fazer deploy, como monitorar, como responder a incidente) e deixar cada time livre para ir além onde fizer sentido. E o padrão nasce da comparação entre times, não de cima para baixo.
 -->
 
 ---
 
-## Cada pessoa num estágio
+## O que vale padronizar
 
-<div class="flow nowrap">
-<div>Novato</div><span>→</span>
-<div>Iniciante avançado</div><span>→</span>
-<div>Competente</div><span>→</span>
-<div>Proficiente</div><span>→</span>
-<div>Especialista</div>
+<div class="cols4">
+<div class="card big">Deploy<div class="small muted">o mesmo caminho</div></div>
+<div class="card big">Monitoramento<div class="small muted">os mesmos sinais</div></div>
+<div class="card big">Incidentes<div class="small muted">a mesma resposta</div></div>
+<div class="card big">Decisões<div class="small muted">o mesmo registro</div></div>
 </div>
 
-<p class="cue">modelo Dreyfus</p>
+<p class="cue">o resto, cada time decide</p>
 
 <!--
-Modelo Dreyfus de aquisição de habilidades (Stuart e Hubert Dreyfus, 1980). Novato precisa de regras e passo a passo; especialista age por intuição e se irrita com regra demais. Implicação prática: a mesma forma de ensinar não serve para todo mundo. Para quem está chegando: checklist, runbook, exemplo. Para quem é avançado: problema aberto, discussão de trade-off. E o especialista nem sempre sabe explicar (volta o Polanyi), por isso pair ajuda mais do que "escreve aí como você faz".
+Exemplos de onde um padrão entre times costuma ajudar: o caminho de deploy, o que se monitora e como, como responder a um incidente e como registrar decisões. Quando isso é igual, uma pessoa de um time consegue ajudar outro time sem reaprender tudo. O resto (bibliotecas internas, estilo, ferramentas do dia a dia) pode variar. A pergunta para decidir: "se isso for diferente em cada time, quem paga o custo?"
 -->
 
 ---
 
-## Mapa de habilidades
+## Mapa de conhecimento da tribo
 
-<p class="table-cap">Exemplo fictício · 0 = não sei → 3 = consigo ensinar</p>
+<p class="table-cap">Exemplo fictício · 0 = não sabemos → 3 = podemos ensinar</p>
 
 <table>
 <thead>
-<tr><th></th><th>Deploy</th><th>Plantão</th><th>Banco</th><th>Serviço X</th></tr>
+<tr><th></th><th>Deploy</th><th>Incidentes</th><th>Banco</th><th>Serviço X</th></tr>
 </thead>
 <tbody>
-<tr><td>Ana</td><td class="ok">3</td><td>2</td><td>1</td><td class="ok">3</td></tr>
-<tr><td>Bruno</td><td>2</td><td class="ok">3</td><td>2</td><td class="risk">0</td></tr>
-<tr><td>Carla</td><td>1</td><td>1</td><td class="ok">3</td><td>1</td></tr>
-<tr><td>Diego</td><td>2</td><td class="risk">0</td><td>1</td><td class="risk">0</td></tr>
+<tr><td>Time A</td><td class="ok">3</td><td>2</td><td>1</td><td class="ok">3</td></tr>
+<tr><td>Time B</td><td>2</td><td class="ok">3</td><td>2</td><td class="risk">0</td></tr>
+<tr><td>Time C</td><td>1</td><td>1</td><td class="ok">3</td><td>1</td></tr>
+<tr><td>Time D</td><td>2</td><td class="risk">0</td><td>1</td><td class="risk">0</td></tr>
 </tbody>
 </table>
 
-<p class="cue">coluna com um só "3" = risco</p>
+<p class="cue">coluna com um só "3" = só um time sabe</p>
 
 <!--
-Ferramenta simples para enxergar bus factor: uma tabela com os temas importantes do time nas colunas e as pessoas nas linhas, cada um se autoavalia de 0 (não sei) a 3 (consigo ensinar). Coluna com só um "3" = risco. Não é avaliação de desempenho; é mapa para decidir quem pareia com quem. Revisar a cada trimestre. (Exemplo no slide com dados fictícios, deixar claro que são fictícios.)
+Ferramenta simples: os temas importantes da tribo nas colunas e os times nas linhas; cada time se autoavalia de 0 (não sabemos) a 3 (podemos ensinar outros times). Coluna com um só "3" = um tema que mora num time só. Não é avaliação; é um mapa para decidir quem apresenta para quem e onde fazer dupla entre times. Revisar a cada trimestre. Os dados do slide são fictícios; deixar isso claro.
 -->
 
 ---
 
-## Onboarding buddy e rodízio de ownership
+## Visitar outro time
 
 <div class="cols">
-<div class="card big">Buddy<div class="small muted">uma pessoa de referência nas primeiras semanas</div></div>
-<div class="card big">Rodízio<div class="small muted">quem sempre mexe, agora revisa; quem nunca mexe, agora faz</div></div>
+<div class="card big">Padrinho de outro time<div class="small muted">referência nas primeiras semanas</div></div>
+<div class="card big">Rodízio<div class="small muted">alguém passa um tempo<br>em outro time</div></div>
 </div>
 
-<p class="cue">tempo até o 1º PR</p>
+<p class="cue">ver de perto como o outro faz</p>
 
 <!--
-BUDDY: alguém (não o gestor) que é a referência de quem chegou para as perguntas "bobas". Uma boa métrica de onboarding: tempo até o primeiro PR em produção. A pessoa nova também é ótima para achar doc desatualizada: peça que ela corrija o que não funcionou. RODÍZIO DE OWNERSHIP: alternar quem cuida de cada parte (plantão, releases, um serviço). Quem sempre faz passa a revisar; quem nunca fez passa a fazer, com apoio. Dá frio na barriga e é exatamente por isso que funciona.
+Padrinho (buddy): quando alguém chega à tribo, além da referência no próprio time, ter alguém de outro time ajuda a enxergar a tribo inteira desde o começo. Rodízio: uma pessoa passa alguns dias ou semanas trabalhando com outro time. Volta com outro jeito de fazer e deixa um pouco do seu. Dá frio na barriga, e é exatamente por isso que funciona.
 -->
 
 ---
 
-## Mentoria e trilha de carreira
+## Uma base de conhecimento da tribo
 
 <div class="cols3">
-<div class="card big">Mentoria<div class="small muted">conversa recorrente, objetivo claro</div></div>
-<div class="card big">Trilha<div class="small muted">o que se espera em cada nível</div></div>
-<div class="card accent big">Palco<div class="small muted">oportunidade de ensinar</div></div>
+<div class="card big">Um lugar só<div class="small muted">fácil de achar</div></div>
+<div class="card big">Com dono<div class="small muted">alguém cuida</div></div>
+<div class="card accent big">Viva<div class="small muted">revisada sempre</div></div>
 </div>
 
-<p class="cue">compartilhar é senioridade</p>
+<p class="cue">todos os times leem e escrevem</p>
 
 <!--
-Mentoria funciona melhor com cadência (ex.: quinzenal) e um objetivo concreto. Trilha de carreira (career ladder): deixe explícito que compartilhar conhecimento é critério de senioridade. Muitas trilhas públicas de empresas de tecnologia incluem mentoria e impacto além do próprio time (exemplos públicos em progression.fyi). E dê palco: convidar alguém para apresentar a próxima tech talk é mentoria também.
-[SUA HISTÓRIA: alguém que te deu palco pela primeira vez.]
+Onde ficam as apresentações gravadas, os postmortems, os ADRs, as comparações de soluções e os padrões combinados. Três cuidados: um lugar só (se cada time usa uma ferramenta, ninguém acha nada), com dono (alguém responsável por organizar, que pode ser rotativo) e viva (revisar o que envelheceu; pedir para quem acabou de chegar corrigir o que não funcionou).
 -->
 
 ---
@@ -510,16 +524,16 @@ Mentoria funciona melhor com cadência (ex.: quinzenal) e um objetivo concreto. 
 ## Como saber se está funcionando
 
 <div class="cols4">
-<div class="card big">Bus factor<div class="small muted">por serviço</div></div>
-<div class="card big">1º PR<div class="small muted">de quem chega</div></div>
-<div class="card big">Rodízio no plantão<div class="small muted">quantos conseguem atender</div></div>
-<div class="card big">Mapa de habilidades<div class="small muted">colunas com mais de um "3"</div></div>
+<div class="card big">Menos retrabalho<div class="small muted">resolvido uma vez</div></div>
+<div class="card big">Incidente não se repete<div class="small muted">em outro time</div></div>
+<div class="card big">Mais times sabem<div class="small muted">colunas com mais de um "3"</div></div>
+<div class="card big">Docs lidas<div class="small muted">não só escrita</div></div>
 </div>
 
-<p class="cue">o time contra ele mesmo</p>
+<p class="cue">a tribo contra ela mesma</p>
 
 <!--
-Medir nivelamento sem burocracia. Sinais objetivos: bus factor por serviço subindo; tempo até o primeiro PR de quem chega caindo; mais gente apta a atender plantão ou fazer release; mapa de habilidades com menos colunas de uma pessoa só. Sinais qualitativos: mais perguntas em canal público, mais gente diferente revisando PRs, mais gente apresentando. Cuidado com métrica de vaidade: "número de docs escritas" sem ninguém ler não diz nada. Não comparar pessoas com isso; comparar o time com ele mesmo ao longo do tempo.
+Medir sem burocracia. Sinais: menos problemas resolvidos duas vezes; incidentes que não se repetem em outro time; mais temas no mapa com mais de um time apto; documentos que outros times de fato leem e usam. Sinais qualitativos: mais perguntas em canais abertos da tribo, mais times diferentes apresentando. Cuidado com métrica de vaidade: "número de docs escritos" sem ninguém ler não diz nada. Comparar a tribo com ela mesma ao longo do tempo, nunca um time com outro.
 -->
 
 ---
@@ -528,11 +542,10 @@ Medir nivelamento sem burocracia. Sinais objetivos: bus factor por serviço subi
 
 <div class="kicker">Parte 5 · Em comunidade</div>
 
-# Aprender fora do time
+# Aprender fora da tribo
 
 <!--
-Uma parte curta, de reflexão. Não é convite para entrar em nada; é olhar para o que comunidades de software mostram sobre aprender e crescer.
-Transição de saída da Parte 4: "Até aqui foi dentro do time. Mas boa parte do que a gente sabe veio de fora dele."
+Uma parte curta, de reflexão. Não é convite para entrar em nada; é olhar para o que comunidades de software mostram sobre aprender e crescer. Transição: "Até aqui foi entre times da tribo. Mas boa parte do que a gente sabe veio de fora dela."
 -->
 
 ---
@@ -549,25 +562,19 @@ Transição de saída da Parte 4: "Até aqui foi dentro do time. Mas boa parte d
 <p class="cue">o que já está aberto</p>
 
 <!--
-Quatro lugares onde a troca acontece fora do time.
-- Aprender em público: quando alguém escreve o que aprendeu, ou faz a pergunta em público, a resposta serve para quem vier depois. É o mesmo princípio do "doc após pergunta repetida", só que numa escala maior.
-- Meetups e eventos: contato com quem resolve problemas parecidos em contextos diferentes. Muitas vezes a conversa no intervalo ensina tanto quanto a palestra.
-- Open source: dá para ler código real, ver como as decisões são discutidas em issues e pull requests e como as pessoas revisam o trabalho umas das outras.
-- Ajuda mútua: fóruns, issues, grupos. Muita gente aprendeu porque um desconhecido parou para responder.
-Tom: constatação, não convite. Cada um escolhe se e como participa.
+Quatro lugares onde a troca acontece fora da tribo. Aprender em público: quando alguém escreve o que aprendeu ou pergunta em público, a resposta serve para quem vier depois. Meetups e eventos: contato com quem resolve problemas parecidos em contextos diferentes; a conversa no intervalo ensina tanto quanto a palestra. Open source: código real, decisões discutidas em issues e pull requests à vista de todos. Ajuda mútua: fóruns, issues, grupos; muita gente aprendeu porque um desconhecido parou para responder. Tom: constatação, não convite.
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Quase tudo que a gente usa foi **alguém explicando** para alguém.
+> Quase tudo que a gente usa foi<br><strong>alguém explicando</strong> para alguém.
 
 <p class="cue">docs · respostas · código aberto</p>
 
 <!--
-Uma reflexão: a linguagem, o framework, a biblioteca, a resposta que destravou aquele bug... quase sempre chegou até nós porque alguém, em algum lugar, se deu ao trabalho de explicar, documentar ou abrir o código.
-Não é sobre retribuir por obrigação. É perceber que o conhecimento da nossa área circula assim, e que o time é uma versão pequena da mesma coisa.
+A linguagem, o framework, a resposta que destravou aquele bug: quase sempre chegou até nós porque alguém se deu ao trabalho de explicar, documentar ou abrir o código. Não é sobre retribuir por obrigação. É perceber que o conhecimento da nossa área circula assim, e que uma tribo é uma versão pequena da mesma coisa.
 -->
 
 ---
@@ -581,12 +588,10 @@ Não é sobre retribuir por obrigação. É perceber que o conhecimento da nossa
 <div class="hl">Entende melhor</div>
 </div>
 
-<p class="cue">o ciclo volta para o time</p>
+<p class="cue">o ciclo volta para a tribo</p>
 
 <!--
-O ciclo de quem cresce em comunidade: pergunta, aprende, ajuda alguém, e ao explicar entende melhor (volta a ideia da Parte 1: quem ensina aprende mais).
-E o que se aprende fora volta para dentro: uma prática vista num evento, uma solução lida num projeto aberto, um jeito de revisar código.
-Fechar a parte sem pedido nenhum: "Cada um decide o quanto participa. Mas vale perceber que o crescimento quase nunca é solitário."
+O ciclo de quem cresce em comunidade: pergunta, aprende, ajuda alguém, e ao explicar entende melhor (volta a ideia da Parte 1). E o que se aprende fora volta para dentro: uma prática vista num evento, uma solução lida num projeto aberto. Fechar a parte sem pedido nenhum: "Cada um decide o quanto participa. Mas o crescimento quase nunca é solitário."
 [SUA HISTÓRIA: opcional, um momento em que uma comunidade te ajudou ou em que ensinar te fez entender algo.]
 -->
 
@@ -597,13 +602,13 @@ Fechar a parte sem pedido nenhum: "Cada um decide o quanto participa. Mas vale p
 <div class="cols3">
 <div class="card bad big">"Tá no Confluence"<div class="small muted">doc que ninguém acha</div></div>
 <div class="card bad big">Guilda zumbi<div class="small muted">reunião sem dono</div></div>
-<div class="card bad big">Talk obrigatória<div class="small muted">presença sem interesse</div></div>
+<div class="card bad big">Padrão imposto<div class="small muted">um time decide por todos</div></div>
 </div>
 
 <p class="cue">melhor pequeno e vivo</p>
 
 <!--
-Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ninguém encontra; guilda/comunidade sem pessoa responsável e sem pauta (na comunidade aprendi: todo encontro precisa de um dono); e obrigar presença, que transforma troca em burocracia. Melhor pequeno e vivo do que grande e morto.
+Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ninguém encontra; guilda sem responsável e sem pauta (todo encontro precisa de um dono); e padrão imposto por um time aos outros sem conversa, que gera resistência em vez de adoção. Melhor pequeno e vivo do que grande e morto.
 -->
 
 ---
@@ -611,28 +616,28 @@ Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ning
 ## Plano de 30 dias
 
 <ul class="weeks">
-<li><b>Semana 1</b> mapa de habilidades do time</li>
-<li><b>Semana 2</b> um pair na coluna de risco</li>
-<li><b>Semana 3</b> uma pergunta repetida vira doc ou ADR</li>
-<li><b>Semana 4</b> uma lightning talk de quem nunca apresentou</li>
+<li><b>Semana 1</b> mapa de conhecimento da tribo</li>
+<li><b>Semana 2</b> um time mostra como resolveu algo</li>
+<li><b>Semana 3</b> um incidente compartilhado com a tribo</li>
+<li><b>Semana 4</b> comparar soluções e escolher um padrão</li>
 </ul>
 
 <p class="cue">uma ação por semana</p>
 
 <!--
-Algo concreto para segunda-feira. Quatro semanas, uma ação por semana, todas de custo baixo. No fim do mês, olhar o mapa de novo.
+Algo concreto para segunda-feira. Quatro semanas, uma ação por semana, todas de custo baixo. No fim do mês, olhar o mapa de novo e ver se alguma coluna ganhou um segundo time.
 -->
 
 ---
 
 <!-- _class: statement xtight -->
 
-> O conhecimento que você guarda **some com você**.<br>O que você compartilha **fica com o time**.
+> O que fica num time <strong>se perde</strong>.<br>O que circula <strong>vira da tribo</strong>.
 
-<p class="cue">o fulano também tira férias</p>
+<p class="cue">resolver uma vez, para todos</p>
 
 <!--
-Pausa. Ligar com o gancho: "Lembram do 'só fulano sabe'? O objetivo não é que o fulano saiba menos. É que ele possa tirar férias. E que a próxima pessoa que chegar vire o próximo fulano mais rápido, e ensine também."
+Pausa. Ligar com o gancho: "Lembram dos dois times resolvendo o mesmo problema? O objetivo não é que um time saiba menos. É que a tribo resolva uma vez, aprenda com cada incidente e combine junto o melhor caminho."
 -->
 
 ---
@@ -646,15 +651,15 @@ Pausa. Ligar com o gancho: "Lembram do 'só fulano sabe'? O objetivo não é que
 <p class="cue">uma só</p>
 
 <!--
-Pedido concreto: cada pessoa escolhe UMA prática do menu (slide 25) e faz nesta semana. Convite: "Se quiser começar a palestrar, comece num meetup; a DevParaná e as comunidades da sua cidade adoram primeira palestra."
+Pedido concreto: cada time escolhe UMA prática do menu (slide 26) e faz nesta semana, de preferência com outro time.
 -->
 
 ---
 
-<!-- _paginate: false -->
-<!-- _footer: '' -->
 <!-- _class: center -->
 
+<!-- _paginate: false -->
+<!-- _footer: '' -->
 <div class="thanks">
 
 <p class="kicker-dark">Obrigado!</p>
@@ -670,5 +675,5 @@ Pedido concreto: cada pessoa escolhe UMA prática do menu (slide 25) e faz nesta
 </div>
 
 <!--
-Deixar na tela durante as perguntas. Pergunta para puxar conversa se ninguém começar: "Qual é o 'só fulano sabe' do time de vocês?"
+Deixar na tela durante as perguntas. Pergunta para puxar conversa se ninguém começar: "Qual foi a última coisa que o seu time resolveu e que outro time deveria saber?"
 -->

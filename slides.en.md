@@ -4,12 +4,13 @@ theme: aifa
 paginate: true
 lang: en
 title: Shared Knowledge
-description: Why nobody learns alone. Sharing knowledge is engineering work.
+description: Why nobody learns alone. Sharing knowledge between teams is engineering work.
 author: Luiz Schons
 footer: 'Shared Knowledge · luizschons.com'
 ---
 
 <!-- _class: cover -->
+
 <!-- _paginate: false -->
 <!-- _footer: '' -->
 
@@ -17,24 +18,26 @@ footer: 'Shared Knowledge · luizschons.com'
 
 why nobody learns alone
 
+<p class="cue" style="font-size:34px;margin-top:18px">knowledge between teams</p>
+
 <br>
 
 **Luiz Schons**
 
 <!--
-Target length: ~35 min, slides only. Open with the question on the next slide; the personal intro comes right after.
+Target length ~35 min, slides only. The thread of the talk: knowledge that flows BETWEEN TEAMS in the same tribe (a group of teams working closely together). Open with the question on the next slide; the personal intro comes right after.
 -->
 
 ---
 
-<!-- _class: statement xtight -->
+<!-- _class: statement -->
 
-> Who here has heard:<br>**"only so-and-so knows how to touch that"**?
+> How many times have <strong>two teams</strong><br>solved <strong>the same problem</strong>?
 
 <p class="cue">raise your hand</p>
 
 <!--
-Hook (1 min). Ask for a show of hands. "Almost everyone. And who here HAS BEEN so-and-so?" Pause. "Both sides hurt: the people who depend on them get stuck, and so-and-so can't take a vacation in peace." Transition: "That's what today is about. But first, who I am."
+Hook (1 min). Ask for a show of hands: "Who has found out, after solving something, that another team had already solved the same thing?" Pause. "And who has seen an incident happen on one team and, months later, the same incident on another?" Both hurt: rework on one side, lost learning on the other. Transition: "Today is about knowledge that gets stuck inside one team. But first, who I am."
 -->
 
 ---
@@ -60,20 +63,20 @@ Hook (1 min). Ask for a show of hands. "Almost everyone. And who here HAS BEEN s
 </div>
 
 <!--
-Intro (30 s). Software engineer and Community Manager at DevParaná, where I help organize events and meetups. "A lot of what is in this talk I learned by organizing a community, not by reading a book." The job title and company are on the slide; no need to read them out loud.
-[YOUR STORY: a sentence about how you started taking part in a community.]
+Intro (30 s). Software engineer, I work in a tribe with several teams, and I'm Community Manager at DevParaná, where I help organize events and meetups. "This talk comes from what I see every day between teams, and from what I learned organizing a community." The job title and company are on the slide; no need to read them out loud.
+[YOUR STORY: a sentence about how you noticed the teams in your tribe needed to share more.]
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Sharing knowledge is **not a favor**.<br>It is **engineering**.
+> Sharing between teams<br>is <strong>not a favor</strong>. It is <strong>engineering</strong>.
 
-<p class="cue">cuts risk · speeds delivery · grows people</p>
+<p class="cue">less rework · incidents that don't repeat · shared patterns</p>
 
 <!--
-The thesis of the talk. Say it slowly. "We treat documentation, mentoring and tech talks as 'extra' work, something we do when there's time left over. My thesis is that they are as much a part of the job as testing and observability: they cut risk, speed up delivery, and grow the next seniors."
+The thesis. Say it slowly. "We treat showing a solution to another team, writing a postmortem for the tribe, or agreeing on a standard as extra work, something we do when there's time left. My thesis is that it's as much part of the job as testing and observability: it avoids solving the same thing twice, avoids repeating incidents, and lets the tribe move together."
 -->
 
 ---
@@ -83,15 +86,15 @@ The thesis of the talk. Say it slowly. "We treat documentation, mentoring and te
 <div class="cols5row">
 <div class="card"><p class="muted small">Part 1</p><h3>Why</h3></div>
 <div class="card"><p class="muted small">Part 2</p><h3>Communities</h3></div>
-<div class="card"><p class="muted small">Part 3</p><h3>In the flow</h3></div>
-<div class="card"><p class="muted small">Part 4</p><h3>People</h3></div>
-<div class="card"><p class="muted small">Part 5</p><h3>Beyond the team</h3></div>
+<div class="card"><p class="muted small">Part 3</p><h3>Between teams</h3></div>
+<div class="card"><p class="muted small">Part 4</p><h3>Standardize</h3></div>
+<div class="card"><p class="muted small">Part 5</p><h3>Beyond the tribe</h3></div>
 </div>
 
 <p class="cue">and, at the end, a 30-day plan</p>
 
 <!--
-Quick map (20 s): 1) why stuck knowledge is a risk; 2) what tech communities teach; 3) practices that fit into the daily work; 4) the role of leadership, and how to level up and measure; 5) what software communities show about learning and growing. At the end, a 30-day plan.
+Quick map (20 s): 1) why knowledge stuck in one team is expensive; 2) what communities teach about sharing; 3) practices for learning between teams: incidents, compared solutions, written decisions; 4) standardizing together without boxing people in; 5) a reflection on communities beyond the tribe. At the end, a 30-day plan.
 -->
 
 ---
@@ -100,10 +103,10 @@ Quick map (20 s): 1) why stuck knowledge is a risk; 2) what tech communities tea
 
 <div class="kicker">Part 1 · The problem</div>
 
-# Stuck knowledge
+# Knowledge stuck<br>in one team
 
 <!--
-Part one: the cost of knowledge that doesn't circulate.
+Part one: the cost of knowledge that never leaves one team.
 -->
 
 ---
@@ -115,7 +118,7 @@ Part one: the cost of knowledge that doesn't circulate.
 <p class="cue">Michael Polanyi · The Tacit Dimension (1966)</p>
 
 <!--
-Polanyi called this TACIT knowledge: what you know how to do, but that isn't written down anywhere. Everyday examples: which alert you can ignore in the middle of the night, which table must not get a migration at peak hours, why that service has that timeout. Explain TACIT vs EXPLICIT: explicit is what's in the README; tacit is what's in someone's head. Source: Michael Polanyi, *The Tacit Dimension*, 1966 (the line is in chapter 1).
+Polanyi called this TACIT knowledge: what we know how to do, but that isn't written down anywhere. Every team has its own: which alert you can ignore at night, why that service has that timeout, the shortcut for debugging that integration. In plain words: explicit is what's in the README; tacit is what's in the team's head. And what's in one team's head doesn't reach the team next door. Source: Michael Polanyi, The Tacit Dimension, 1966.
 -->
 
 ---
@@ -123,30 +126,27 @@ Polanyi called this TACIT knowledge: what you know how to do, but that isn't wri
 ## Where knowledge lives
 
 <div class="cols3">
-<div class="card big">In someone's head<div class="small muted">it leaves<br>when they leave</div></div>
-<div class="card big">In chat<div class="small muted">it dies in the scroll</div></div>
-<div class="card accent big">In the repo<div class="small muted">it stays, versions, gets reviewed</div></div>
+<div class="card big">In the team's head<div class="small muted">gone when the team changes</div></div>
+<div class="card big">In the team's chat<div class="small muted">nobody outside finds it</div></div>
+<div class="card accent big">In a tribe-wide place<div class="small muted">any team can find it</div></div>
 </div>
 
-<p class="cue">head · chat · repo</p>
+<p class="cue">team · chat · tribe</p>
 
 <!--
-Three places. Head: fast, but a single point of failure. Chat/DM: helps in the moment, but nobody can find it later. Repo/wiki/ADR: it takes work, but it stays, has history, and goes through review. Bridge to my article "Teach it once" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): today even each developer's AI coding agents learn on their own, each in their own chat. The article's analogy: a kitchen where every cook keeps the recipes in their head.
+Three places. In the team's head: fast, but if the team changes people or focus, it goes with them. In the team's chat: helps in the moment, but someone on another team doesn't even know the conversation happened. In a tribe-wide place (repo, wiki, ADRs, a shared knowledge base): it takes work, but it stays, has history, and any team can find it. Bridge to my article "Teach it once" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): the kitchen where every cook keeps the recipes in their head.
 -->
 
 ---
 
-<!-- _class: center -->
+<!-- _class: statement -->
 
-<div class="bf">
-<p class="label">Bus factor</p>
-<p class="big-number">1</p>
-<p class="q">how many people have to leave before the project stalls?</p>
-<p class="cue">1 = only one person knows</p>
-</div>
+> One team solved it.<br><strong>Do the others know?</strong>
+
+<p class="cue">a solution that lives in one team only</p>
 
 <!--
-Explain BUS FACTOR (or truck factor): the smallest number of people who, if they left the team, would stall the project. A grim name, a simple idea. It doesn't have to be a bus: vacation, leave, a promotion, another team. There is even research that measures this in popular open-source projects: Avelino, Passos, Hora and Valente, "A Novel Approach for Estimating Truck Factors", ICPC 2016 (https://arxiv.org/abs/1604.06766). Don't quote numbers from the paper without checking them; the point is "this is measurable." Question for the room: "what's the bus factor of the service you work on the most?"
+A simple idea: when a solution, a lesson or a way of doing things lives in one team only, the whole tribe depends on that team, or solves it all over again. It's nobody's fault: every team is busy with its own deliveries. Question for the room: "What was the last thing your team solved that another team could also use? Do they know?"
 -->
 
 ---
@@ -154,28 +154,28 @@ Explain BUS FACTOR (or truck factor): the smallest number of people who, if they
 ## The invisible cost
 
 <div class="cols3">
-<div class="card bad big">The repeated question<div class="small muted">the same doubt, every week</div></div>
-<div class="card bad big">Slow onboarding<div class="small muted">weeks spent discovering the obvious</div></div>
-<div class="card bad big">The tired hero<div class="small muted">one person becomes the bottleneck and can't take vacation</div></div>
+<div class="card bad big">Solved twice<div class="small muted">each team its own way</div></div>
+<div class="card bad big">Repeated incident<div class="small muted">same mistake, another team</div></div>
+<div class="card bad big">Bottleneck team<div class="small muted">everyone depends on one team</div></div>
 </div>
 
 <p class="cue">nobody puts this in Jira</p>
 
 <!--
-Nobody puts this in Jira, but it still costs. The hero looks efficient in the short term and becomes a bottleneck in the long term. And the hero loses too: they don't learn anything new because they keep putting out the same fire.
-[YOUR STORY: a case where you were "so-and-so," or depended on one.]
+Nobody puts this in Jira, but it costs. Solved twice: two teams spend weeks on the same thing and end up with two solutions to maintain. Repeated incident: the lessons from a postmortem stayed with the team that went through it. Bottleneck team: one team becomes "the team that knows" and spends the day answering others, with no time for its own work.
+[YOUR STORY: a time you found out another team had already solved the same problem, or an incident that repeated on another team.]
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> People who teach **learn more**.
+> People who teach <strong>learn more</strong>.
 
 <p class="cue">Nestojko et al. · Memory & Cognition (2014)</p>
 
 <!--
-Sharing is not just charity for the person on the receiving end. In an experiment, people who studied a text EXPECTING to have to teach it remembered more and organized the information better than people who studied expecting a test. Source: Nestojko, Bui, Kornell & Bjork, "Expecting to teach enhances learning and organization of knowledge in free recall of text passages", *Memory & Cognition*, 2014 (doi:10.3758/s13421-014-0416-z). Tie it to personal experience: preparing a talk or an article is when I learn the most. Transition: "And where did I learn to share? Outside work, in a community."
+Sharing is not just charity for the other team. In an experiment, people who studied a text EXPECTING to teach it remembered more and organized the information better than people who expected a test. Source: Nestojko, Bui, Kornell & Bjork, Memory & Cognition, 2014. In practice: the team that prepares a presentation on how it solved something understands its own solution better, and sometimes finds what to improve. Transition: "And where did I learn to share? Outside work, in a community."
 -->
 
 ---
@@ -187,7 +187,7 @@ Sharing is not just charity for the person on the receiving end. In an experimen
 # What the meetup taught me
 
 <!--
-Lessons from DevParaná that apply to any team.
+Lessons from organizing a community that apply to teams in a tribe.
 -->
 
 ---
@@ -197,50 +197,49 @@ Lessons from DevParaná that apply to any team.
 <div class="cols3">
 <div class="card big">Domain<div class="small muted">a shared subject</div></div>
 <div class="card big">Community<div class="small muted">people who help each other</div></div>
-<div class="card big">Practice<div class="small muted">a shared repertoire</div></div>
+<div class="card big">Practice<div class="small muted">a shared way of doing things</div></div>
 </div>
 
 <p class="cue">Lave & Wenger</p>
 
 <!--
-The term "community of practice" comes from Jean Lave and Etienne Wenger (*Situated Learning*, 1991) and was developed by Wenger (*Communities of Practice*, 1998). Three elements: a domain (e.g. PHP, observability, mobile), a community (people who interact and help each other) and a practice (the way of doing things, the tools, the stories). A meetup is that. A guild inside a company can be that too. Supporting source: wenger-trayner.com/introduction-to-communities-of-practice/
+The term "community of practice" comes from Jean Lave and Etienne Wenger (Situated Learning, 1991), developed by Wenger (Communities of Practice, 1998). Three elements: a domain (e.g. observability, mobile, payments), a community (people who help each other) and a practice (the way of doing things, the tools, the stories). A meetup is that. A group of people from different teams in the tribe meeting around one subject is that too.
 -->
 
 ---
 
-## The life cycle of a participant
+## The participant's cycle
 
-<div class="flow tight">
+<div class="flow nowrap">
 <div>Watches</div><span>→</span>
 <div>Asks</div><span>→</span>
 <div>Contributes</div><span>→</span>
-<div>Speaks</div><span>→</span>
-<div>Organizes</div><span>→</span>
-<div class="wait">Steps back</div>
+<div>Presents</div><span>→</span>
+<div>Organizes</div>
 </div>
 
-<p class="cue">Beyond Meetups</p>
+<p class="cue">every step needs an invitation</p>
 
 <!--
-This comes from my talk "Beyond Meetups" (the life cycle of a community). Nobody shows up already organizing: they start by watching from the back of the room. Each step needs an invitation: "want to do a lightning talk?", "can you help with check-in?". And stepping back is normal; the community survives if the knowledge and the work are distributed. On a team it's the same: the new person watches, asks, contributes, teaches, leads.
-[YOUR STORY: someone at DevParaná who went from audience to speaker — no name if you prefer.]
+In a community, nobody shows up organizing: they start by watching. Every step needs an invitation: "want to present for five minutes?", "can you help me organize?". Between teams it's the same: a team new to the tribe first watches, then asks, then contributes, and one day it's the one showing others how it solved something.
+[YOUR STORY: someone who went from audience to speaker, or a team that went from listening to presenting, no names if you prefer.]
 -->
 
 ---
 
-## What community teaches about work
+## What community teaches
 
 <div class="cols4">
 <div class="card big">Invite<div class="small muted">nobody volunteers out of the blue</div></div>
-<div class="card big">Distribute<div class="small muted">a one-person event doesn't last</div></div>
+<div class="card big">Distribute<div class="small muted">don't depend on just one</div></div>
 <div class="card big">Facilitate<div class="small muted">give others the stage</div></div>
 <div class="card big">Care<div class="small muted">resolve conflict early</div></div>
 </div>
 
-<p class="cue">leadership without a title</p>
+<p class="cue">it works for teams too</p>
 
 <!--
-The same skills you use to organize a community work on a team: invite people to take part (most people won't offer, but they will accept an invitation), distribute responsibility (or you get burnout), facilitate discussions instead of dominating them, and deal with conflict early, with clear rules. A community is voluntary: if it isn't a good place, people simply don't come back. That's excellent training for leadership without a job title.
+Community-organizing skills work between teams: invite other teams to take part (most won't offer, but they accept an invitation), distribute responsibility so you don't depend on one team, facilitate the conversation instead of dominating it, and deal with conflict early (for example, when two teams defend different solutions). A community is voluntary: if it isn't a good place, people don't come back.
 -->
 
 ---
@@ -248,26 +247,26 @@ The same skills you use to organize a community work on a team: invite people to
 ## Guilds and chapters
 
 <div class="cols">
-<div class="card big">Chapter<div class="small muted">same specialty,<br>same team or area</div></div>
-<div class="card accent big">Guild<div class="small muted">a shared interest,<br>any team, voluntary</div></div>
+<div class="card big">Chapter<div class="small muted">same specialty,<br>different teams in the tribe</div></div>
+<div class="card accent big">Guild<div class="small muted">shared interest,<br>open to any team</div></div>
 </div>
 
 <p class="cue">Kniberg & Ivarsson · Spotify (2012)</p>
 
 <!--
-The best-known way of bringing a community of practice inside a company. In the paper "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg and Anders Ivarsson, 2012): a chapter is people with the same specialty inside one area; a guild is a community of interest that cuts across the company, open to anyone who wants to join. An honest caveat: Kniberg himself says that was a snapshot of a moment, not a model to copy. Take the idea (people from different teams talking about the same subject), not the org chart. Source: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
+The best-known way of building bridges between teams. In "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds" (Henrik Kniberg and Anders Ivarsson, 2012): a chapter is people with the same specialty spread across the teams of a tribe; a guild is a community of interest open to anyone. That's where shared standards are born. An honest caveat: Kniberg himself says it was a snapshot of a moment, not a model to copy. Take the idea, not the org chart. Source: https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Nobody shares where<br>**being wrong is punished**.
+> No team shares<br>where <strong>being wrong is punished</strong>.
 
 <p class="cue">Amy Edmondson · psychological safety</p>
 
 <!--
-Explain PSYCHOLOGICAL SAFETY: the shared belief that the team is a safe place to take interpersonal risks: to ask, to admit a mistake, to disagree. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", *Administrative Science Quarterly*, 1999. Google's Project Aristotle pointed to psychological safety as the most important factor among the effective teams they studied (re:Work: https://rework.withgoogle.com/guides/understanding-team-effectiveness/). Without it, none of the practices in the next part work: nobody asks in the public channel, nobody admits they didn't understand the code. Transition: "With that in place, how do we put learning into the daily work?"
+PSYCHOLOGICAL SAFETY, in plain words: feeling you can ask, admit a mistake and disagree without being punished. Amy Edmondson, "Psychological Safety and Learning Behavior in Work Teams", Administrative Science Quarterly, 1999; Google's Project Aristotle also pointed to it as a central factor in the teams it studied. Between teams it matters even more: no team will open an incident up to the tribe if the result is becoming "the team that messed up". Transition: "With that in place, how do we get knowledge flowing between teams?"
 -->
 
 ---
@@ -276,10 +275,10 @@ Explain PSYCHOLOGICAL SAFETY: the shared belief that the team is a safe place to
 
 <div class="kicker">Part 3 · Practice</div>
 
-# Learning in the flow of work
+# Learning between teams
 
 <!--
-The central idea: continuous learning is not a course once a year; it is a way of working.
+The core idea: knowledge flows between teams when it's part of the work, not when there's time left.
 -->
 
 ---
@@ -287,58 +286,74 @@ The central idea: continuous learning is not a course once a year; it is a way o
 ## Not an event, a habit
 
 <div class="cols">
-<div class="card bad big">The yearly training<div class="small muted">forgotten in weeks</div></div>
-<div class="card accent big">Small weekly exchanges<div class="small muted">they become culture</div></div>
+<div class="card bad big">Yearly showcase<div class="small muted">forgotten in weeks</div></div>
+<div class="card accent big">Small, frequent exchanges<div class="small muted">becomes tribe culture</div></div>
 </div>
 
 <p class="cue">it's already on the calendar</p>
 
 <!--
-Courses and conferences help, but most learning happens in the everyday work, if that work is designed for it. The next practices are all cheap and fit inside a sprint. The question is not "do we have time for this?"; it is "where is this already happening, and I'm not making use of it?"
+One big event a year helps, but what changes a tribe is small, frequent exchanges that fit into the work. The next practices are cheap and fit into a sprint. The question isn't "do we have time for this?", it's "where do teams already meet, and we're not making use of it?"
 -->
 
 ---
 
 <!-- _class: statement tight -->
 
-> Code review **transfers knowledge**,<br>it doesn't just find bugs.
+> Code review <strong>transfers knowledge</strong>,<br>it doesn't just find bugs.
 
 <p class="cue">Bacchelli & Bird · ICSE 2013</p>
 
 <!--
-A study at Microsoft on modern code review: developers expected review to find defects, but a large part of the value that showed up was knowledge transfer, team awareness of the code, and alternative solutions. Source: Alberto Bacchelli and Christian Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Practical tips: a comment that explains the WHY, not just "change this"; ask for a review from someone outside the "usual pair"; juniors also review seniors' code (a question is a contribution).
+A Microsoft study on code review: developers expected to find defects, but much of the value was knowledge transfer and learning alternative solutions. Source: Bacchelli and Bird, "Expectations, Outcomes, and Challenges of Modern Code Review", ICSE 2013. Between teams: for changes that affect other teams (a shared library, an API contract), ask someone from the other team to review. And write the why in the comment, not just "change this".
 -->
 
 ---
 
-## Pair and mob programming
+## Working alongside another team
 
 <div class="cols">
-<div class="card big">Pair<div class="small muted">two people, one keyboard, roles swap</div></div>
-<div class="card big">Mob / ensemble<div class="small muted">the whole team, one problem</div></div>
+<div class="card big">In pairs<div class="small muted">one person from each team,<br>one problem</div></div>
+<div class="card big">All together<div class="small muted">the teams involved,<br>one session</div></div>
 </div>
 
-<p class="cue">it breaks the bus factor</p>
+<p class="cue">swap seats</p>
 
 <!--
-PAIR: two people, one types (driver) and the other guides (navigator), swapping roles. MOB (or ensemble) programming: the whole team on the same problem, at the same computer, rotating who types; popularized by Woody Zuill (the book *Software Teaming*, Zuill & Meadows). It doesn't have to be all the time: use it when knowledge is concentrated (a legacy system, an incident, someone's first week). Best cost-benefit for breaking the bus factor.
-[YOUR STORY: a pairing session that taught you something no doc would have.]
+In pairs (pair programming): two people on the same problem, one types and the other guides, swapping roles. Here, one from each team. All together (what's called mob or ensemble programming, popularized by Woody Zuill): people from the teams involved solving the same problem in one session, rotating who types. Use it when one team needs to learn something another knows well, on an integration between the two, or after an incident that involved both.
 -->
 
 ---
 
-## Tech talks, brown bags and learning hour
+## One team shows the others
 
 <div class="cols3">
-<div class="card big">Internal tech talk<div class="small muted">30 min, someone from the team</div></div>
-<div class="card big">Brown bag<div class="small muted">lunch + one topic</div></div>
-<div class="card big">Learning hour<div class="small muted">1 hour a week of practice</div></div>
+<div class="card big">Short presentation<div class="small muted">15 min: how we solved it</div></div>
+<div class="card big">Lunch and learn<div class="small muted">informal, one topic</div></div>
+<div class="card big">Practice hour<div class="small muted">teams practicing together</div></div>
 </div>
 
-<p class="cue">start with lightning talks</p>
+<p class="cue">start small</p>
 
 <!--
-Low-cost formats. Internal tech talk: someone shows something they learned or built; record it and publish it. Brown bag: an informal session at lunch (the name comes from the paper bag the lunch comes in). Learning hour: one hour a week of deliberate practice (a kata, a refactor), a format shared by Emily Bache (samman-coaching.com). A tip from community work: 5–10 minute lightning talks lower the barrier for a first presentation. That's how we grow speakers at the meetup.
+Low-cost formats. Short presentation: a team shows how it solved a problem, what it tried and what didn't work; record it and keep it in a tribe-wide place. Lunch and learn: an informal lunchtime conversation on one topic. Practice hour: an hour to practice something together, a format shared by Emily Bache as "learning hour" (samman-coaching.com). A community tip: 5-to-10-minute talks lower the barrier for people who have never presented.
+[YOUR STORY: the first time one team showed another how it solved something, and it saved rework.]
+-->
+
+---
+
+## Same problem, different solutions
+
+<div class="cols3">
+<div class="card big">Team A<div class="small muted">solved it one way</div></div>
+<div class="card big">Team B<div class="small muted">solved it another way</div></div>
+<div class="card accent big">Together<div class="small muted">compare and pick<br>the best path</div></div>
+</div>
+
+<p class="cue">compare, don't compete</p>
+
+<!--
+It happens in every tribe: two teams solve the same problem in different ways without knowing about each other. Instead of arguing about who is right, put the solutions side by side: what each one does well, what it costs to maintain, in which context each makes sense. Sometimes one becomes the standard; sometimes both make sense in different contexts, and that is also a lesson worth writing down. The goal is the best path for the tribe, not winning the argument.
 -->
 
 ---
@@ -352,28 +367,29 @@ Low-cost formats. Internal tech talk: someone shows something they learned or bu
 <div class="card big">Consequences</div>
 </div>
 
-<p class="cue">ADR · Architecture Decision Record</p>
+<p class="cue">ADR · decision record</p>
 
 <!--
-The code shows WHAT was done; it almost never shows WHY. An ADR is a short text, versioned in the repository, that records an architecture decision: context, decision, status, consequences. Format proposed by Michael Nygard in "Documenting Architecture Decisions" (2011): https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions. Together with a real README and runbooks, this is what turns tacit knowledge into explicit knowledge. A practical rule: if you explained the same thing twice in chat, it becomes a doc.
+The code shows WHAT was done; it almost never shows WHY. An ADR (Architecture Decision Record) is a short text, kept in the repository, with context, decision, status and consequences. Format proposed by Michael Nygard in "Documenting Architecture Decisions" (2011). Between teams, it's what lets another team understand why you chose that path, and reuse it or disagree with arguments. A practical rule: if you explained the same decision twice to other teams, it becomes a record.
 -->
 
 ---
 
-## A blameless postmortem
+## A shared incident
 
 <div class="flow nowrap">
 <div>Incident</div><span>→</span>
 <div>Timeline</div><span>→</span>
 <div>Causes</div><span>→</span>
 <div>Actions</div><span>→</span>
-<div class="hl">share it</div>
+<div class="hl">Other teams</div>
 </div>
 
-<p class="cue">blameless · the most expensive lesson</p>
+<p class="cue">no blame · the most expensive lesson</p>
 
 <!--
-An incident is the most expensive lesson the company pays for; don't waste it. A blameless postmortem focuses on how the system and the process allowed the error, not on who made it. The practice is described in Google's *Site Reliability Engineering* book, the chapter "Postmortem Culture: Learning from Failure" (sre.google/sre-book/postmortem-culture/). Tie it back to psychological safety: if someone is going to be blamed, people hide information. And publish the postmortem for other teams, don't just file it away.
+An incident is the most expensive lesson the company pays for; don't waste it inside one team. A blameless postmortem (the review after an incident) looks at how the system and the process allowed the mistake, not at who made it. The practice is described in Google's Site Reliability Engineering book, chapter "Postmortem Culture: Learning from Failure". The step most often missing is the last one: taking the lesson to the other teams, which often have the same risk and don't know it yet.
+[YOUR STORY: an incident where one team's lesson helped another, or could have.]
 -->
 
 ---
@@ -381,128 +397,126 @@ An incident is the most expensive lesson the company pays for; don't waste it. A
 ## A menu of practices
 
 <div class="cols3">
-<div class="card good"><h3>Low cost</h3><ul class="tight"><li>reviews that explain</li><li>a doc per repeat question</li><li>lightning talks</li></ul></div>
-<div class="card accent"><h3>Medium cost</h3><ul class="tight"><li>a weekly pair</li><li>learning hour</li><li>ADRs</li></ul></div>
-<div class="card warn"><h3>High cost</h3><ul class="tight"><li>a guild</li><li>mob</li><li>mentoring</li></ul></div>
+<div class="card good"><h3>Low cost</h3><ul class="tight"><li>cross-team review</li><li>docs for FAQs</li><li>short talks</li></ul></div>
+<div class="card accent"><h3>Medium cost</h3><ul class="tight"><li>cross-team pairing</li><li>incident for the tribe</li><li>ADRs</li></ul></div>
+<div class="card warn"><h3>High cost</h3><ul class="tight"><li>a guild</li><li>tribe standards</li><li>a knowledge base</li></ul></div>
 </div>
 
 <p class="cue">start with one low-cost practice</p>
 
 <!--
-A recap of part 3 as a menu. Nobody has to do everything. Pick one low-cost practice and start tomorrow. Transition: "So far I've talked about practices. But who makes sure they actually happen? Leadership."
+A recap of part 3 as a menu. Nobody has to do everything. Pick one low-cost practice and start tomorrow. Transition: "So far these were practices for sharing. The next step is agreeing on things together: standardizing."
 -->
 
 ---
 
 <!-- _class: divider -->
 
-<div class="kicker">Part 4 · People</div>
+<div class="kicker">Part 4 · Together</div>
 
-# Leading means multiplying
+# Standardizing together
 
 <!--
-People management and technical leveling. This is for managers and for people who lead without a title.
+How teams agree on standards and help each other, without one team deciding for the rest.
 -->
 
 ---
 
-## From hero to multiplier
+## From hero team to multiplier team
 
 <div class="cols">
-<div class="card bad big">Hero<div class="small muted">solves everything alone</div></div>
-<div class="card accent big">Multiplier<div class="small muted">gets the team to solve it</div></div>
+<div class="card bad big">Hero team<div class="small muted">solves everything alone</div></div>
+<div class="card accent big">Multiplier team<div class="small muted">helps others solve it</div></div>
 </div>
 
 <p class="cue">what gets recognized is what happens</p>
 
 <!--
-The hero senior is rewarded for putting out fires. The multiplier senior is measured by how much the team can do without them. For managers: recognize and give explicit time for mentoring, docs and talks; if only "shipping features" counts in the review, nobody will share. What gets measured and recognized is what happens.
+The hero team is recognized for putting out fires, including other teams' fires. The multiplier team is measured by how much the other teams can do without depending on it: it documents, presents, helps standardize. For leaders: recognize it and give explicit time for it; if only "your own team's delivery" counts, no team will stop to help another.
 -->
 
 ---
 
-<!-- _class: statement -->
+<!-- _class: statement tight -->
 
-> Leveling means **raising the floor**,<br>not cutting the ceiling.
+> Standardizing is <strong>raising the floor</strong>,<br>not cutting the ceiling.
 
-<p class="cue">T-shaped</p>
+<p class="cue">a shared minimum</p>
 
 <!--
-A common fear: "technical leveling" sounding like making everyone the same, or pulling seniors down. That's not it. It means guaranteeing a shared minimum (everyone can deploy, read the dashboard, take an on-call shift, understand the overall architecture) and letting each person go deep where they want (a "T" shape: a broad base, one deep area).
+A common fear: standardizing sounding like boxing people in, or one team imposing its way on others. That's not it. It's agreeing on a shared minimum across teams (how to deploy, how to monitor, how to respond to incidents) and leaving each team free to go further where it makes sense. And the standard comes from comparing teams, not from the top down.
 -->
 
 ---
 
-## Everyone is at a different stage
+## What's worth standardizing
 
-<div class="flow nowrap">
-<div>Novice</div><span>→</span>
-<div>Advanced beginner</div><span>→</span>
-<div>Competent</div><span>→</span>
-<div>Proficient</div><span>→</span>
-<div>Expert</div>
+<div class="cols4">
+<div class="card big">Deploy<div class="small muted">the same path</div></div>
+<div class="card big">Monitoring<div class="small muted">the same signals</div></div>
+<div class="card big">Incidents<div class="small muted">the same response</div></div>
+<div class="card big">Decisions<div class="small muted">the same record</div></div>
 </div>
 
-<p class="cue">the Dreyfus model</p>
+<p class="cue">the rest, each team decides</p>
 
 <!--
-The Dreyfus model of skill acquisition (Stuart and Hubert Dreyfus, 1980). A novice needs rules and a step-by-step; an expert acts on intuition and gets irritated by too many rules. The practical implication: the same way of teaching doesn't work for everyone. For someone just arriving: a checklist, a runbook, an example. For someone more advanced: an open-ended problem, a trade-off discussion. And the expert can't always explain (back to Polanyi), which is why pairing helps more than "just write down how you do it."
+Examples of where a cross-team standard usually helps: the deploy path, what gets monitored and how, how to respond to an incident, and how to record decisions. When these are the same, someone from one team can help another team without relearning everything. The rest (internal libraries, style, everyday tools) can vary. The question to decide: "if this is different on every team, who pays the cost?"
 -->
 
 ---
 
-## A skills map
+## The tribe's knowledge map
 
-<p class="table-cap">Fictional example · 0 = I can't → 3 = I can teach it</p>
+<p class="table-cap">Fictional example · 0 = we don't know → 3 = we can teach it</p>
 
 <table>
 <thead>
-<tr><th></th><th>Deploy</th><th>On-call</th><th>Database</th><th>Service X</th></tr>
+<tr><th></th><th>Deploy</th><th>Incidents</th><th>Database</th><th>Service X</th></tr>
 </thead>
 <tbody>
-<tr><td>Ana</td><td class="ok">3</td><td>2</td><td>1</td><td class="ok">3</td></tr>
-<tr><td>Bruno</td><td>2</td><td class="ok">3</td><td>2</td><td class="risk">0</td></tr>
-<tr><td>Carla</td><td>1</td><td>1</td><td class="ok">3</td><td>1</td></tr>
-<tr><td>Diego</td><td>2</td><td class="risk">0</td><td>1</td><td class="risk">0</td></tr>
+<tr><td>Team A</td><td class="ok">3</td><td>2</td><td>1</td><td class="ok">3</td></tr>
+<tr><td>Team B</td><td>2</td><td class="ok">3</td><td>2</td><td class="risk">0</td></tr>
+<tr><td>Team C</td><td>1</td><td>1</td><td class="ok">3</td><td>1</td></tr>
+<tr><td>Team D</td><td>2</td><td class="risk">0</td><td>1</td><td class="risk">0</td></tr>
 </tbody>
 </table>
 
-<p class="cue">a column with only one "3" = risk</p>
+<p class="cue">a column with only one "3" = only one team knows</p>
 
 <!--
-A simple tool for seeing the bus factor: a table with the team's important topics in the columns and the people in the rows, each person self-scoring from 0 (I don't know how) to 3 (I can teach it). A column with only one "3" is a risk. This is not a performance review; it's a map for deciding who should pair with whom. Revisit it every quarter. (The example on the slide uses fictional data; say that clearly.)
+A simple tool: the tribe's important topics in the columns and the teams in the rows; each team rates itself from 0 (we don't know) to 3 (we can teach other teams). A column with only one "3" = a topic that lives in one team only. It's not an evaluation; it's a map for deciding who presents to whom and where to pair across teams. Revisit it every quarter. The data on the slide is fictional; say so clearly.
 -->
 
 ---
 
-## Onboarding buddy and ownership rotation
+## Visiting another team
 
 <div class="cols">
-<div class="card big">Buddy<div class="small muted">a go-to person in the first weeks</div></div>
-<div class="card big">Rotation<div class="small muted">whoever always does it now reviews; whoever never does it now does it</div></div>
+<div class="card big">A buddy from another team<div class="small muted">a go-to person in the first weeks</div></div>
+<div class="card big">Rotation<div class="small muted">someone spends some time<br>on another team</div></div>
 </div>
 
-<p class="cue">time to first PR</p>
+<p class="cue">see up close how others do it</p>
 
 <!--
-BUDDY: someone (not the manager) who is the go-to person for the newcomer’s "silly" questions. A good onboarding metric: time to the first PR in production. The new person is also great at finding outdated docs: ask them to fix what didn't work. OWNERSHIP ROTATION: rotate who looks after each part (on-call, releases, a service). Whoever always does it starts reviewing; whoever never did it starts doing it, with support. It feels uncomfortable, and that's exactly why it works.
+A buddy: when someone joins the tribe, besides a go-to person on their own team, having someone from another team helps them see the whole tribe from the start. Rotation: someone spends a few days or weeks working with another team. They come back with a different way of doing things and leave a bit of theirs. It's uncomfortable, and that's exactly why it works.
 -->
 
 ---
 
-## Mentoring and a career path
+## A tribe-wide knowledge base
 
 <div class="cols3">
-<div class="card big">Mentoring<div class="small muted">a recurring conversation, a clear goal</div></div>
-<div class="card big">Career path<div class="small muted">what is expected at each level</div></div>
-<div class="card accent big">The stage<div class="small muted">a chance to teach</div></div>
+<div class="card big">One place<div class="small muted">easy to find</div></div>
+<div class="card big">With an owner<div class="small muted">someone looks after it</div></div>
+<div class="card accent big">Alive<div class="small muted">always being reviewed</div></div>
 </div>
 
-<p class="cue">sharing is seniority</p>
+<p class="cue">every team reads and writes</p>
 
 <!--
-Mentoring works better with a cadence (e.g. every two weeks) and a concrete goal. Career path (career ladder): make it explicit that sharing knowledge is a criterion for seniority. Many public career ladders at tech companies include mentoring and impact beyond your own team (public examples at progression.fyi). And give people the stage: inviting someone to give the next tech talk is mentoring too.
-[YOUR STORY: someone who gave you the stage for the first time.]
+Where the recorded presentations, postmortems, ADRs, solution comparisons and agreed standards live. Three things to watch: one place (if every team uses a different tool, nobody finds anything), an owner (someone responsible for keeping it organized, which can rotate), and alive (revise what has gone stale; ask newcomers to fix what didn't work for them).
 -->
 
 ---
@@ -510,16 +524,16 @@ Mentoring works better with a cadence (e.g. every two weeks) and a concrete goal
 ## How to know if it's working
 
 <div class="cols4">
-<div class="card big">Bus factor<div class="small muted">per service</div></div>
-<div class="card big">First PR<div class="small muted">for newcomers</div></div>
-<div class="card big">On-call rotation<div class="small muted">how many people can take a shift</div></div>
-<div class="card big">Skills map<div class="small muted">columns with more than one "3"</div></div>
+<div class="card big">Less rework<div class="small muted">solved once</div></div>
+<div class="card big">Incidents don't repeat<div class="small muted">on another team</div></div>
+<div class="card big">More teams know<div class="small muted">columns with more than one "3"</div></div>
+<div class="card big">Docs get read<div class="small muted">not just written</div></div>
 </div>
 
-<p class="cue">the team against itself over time</p>
+<p class="cue">the tribe against itself over time</p>
 
 <!--
-Measure leveling without the bureaucracy. Objective signals: bus factor per service going up; time to a newcomer's first PR going down; more people able to take on-call or do a release; a skills map with fewer single-person columns. Qualitative signals: more questions in the public channel, more different people reviewing PRs, more people presenting. Watch out for vanity metrics: "number of docs written" that nobody reads tells you nothing. Don't use this to compare people; compare the team with itself over time.
+Measure without bureaucracy. Signals: fewer problems solved twice; incidents that don't repeat on another team; more topics on the map with more than one capable team; documents other teams actually read and use. Qualitative signals: more questions in the tribe's open channels, more different teams presenting. Watch out for vanity metrics: "number of docs written" that nobody reads tells you nothing. Compare the tribe with itself over time, never one team with another.
 -->
 
 ---
@@ -528,11 +542,10 @@ Measure leveling without the bureaucracy. Objective signals: bus factor per serv
 
 <div class="kicker">Part 5 · In community</div>
 
-# Learning beyond the team
+# Learning beyond the tribe
 
 <!--
-A short, reflective part. It is not an invitation to join anything; it's a look at what software communities show us about learning and growing.
-Transition out of Part 4: "So far it's all been inside the team. But a lot of what we know came from outside it."
+A short, reflective part. It is not an invitation to join anything; it's a look at what software communities show about learning and growing. Transition: "So far it's been between teams in the tribe. But a lot of what we know came from outside it."
 -->
 
 ---
@@ -549,25 +562,19 @@ Transition out of Part 4: "So far it's all been inside the team. But a lot of wh
 <p class="cue">what's already open</p>
 
 <!--
-Four places where the exchange happens outside the team.
-- Learning in public: when someone writes up what they learned, or asks a question in public, the answer serves whoever comes next. It's the same principle as "a doc after a repeated question," just at a bigger scale.
-- Meetups and events: contact with people solving similar problems in different contexts. Often the hallway conversation teaches as much as the talk.
-- Open source: you can read real code, see how decisions are discussed in issues and pull requests, and how people review each other's work.
-- Helping each other: forums, issues, groups. A lot of people learned because a stranger stopped to answer.
-Tone: an observation, not an invitation. Everyone chooses whether and how to take part.
+Four places where the exchange happens outside the tribe. Learning in public: when someone writes up what they learned or asks in public, the answer serves whoever comes next. Meetups and events: contact with people solving similar problems in different contexts; the hallway conversation teaches as much as the talk. Open source: real code, decisions discussed in issues and pull requests in plain sight. Helping each other: forums, issues, groups; a lot of people learned because a stranger stopped to answer. Tone: an observation, not an invitation.
 -->
 
 ---
 
 <!-- _class: statement -->
 
-> Almost everything we use is **someone explaining** to someone.
+> Almost everything we use is<br><strong>someone explaining</strong> to someone.
 
 <p class="cue">docs · answers · open code</p>
 
 <!--
-A reflection: the language, the framework, the library, the answer that unblocked that bug... it almost always reached us because someone, somewhere, took the trouble to explain, document, or open up the code.
-It's not about giving back out of obligation. It's noticing that knowledge in our field circulates this way, and that a team is a small version of the same thing.
+The language, the framework, the answer that unblocked that bug: it almost always reached us because someone took the trouble to explain, document or open up the code. It's not about giving back out of obligation. It's noticing that knowledge in our field circulates this way, and that a tribe is a small version of the same thing.
 -->
 
 ---
@@ -581,12 +588,10 @@ It's not about giving back out of obligation. It's noticing that knowledge in ou
 <div class="hl">Understand better</div>
 </div>
 
-<p class="cue">the cycle comes back to the team</p>
+<p class="cue">the cycle comes back to the tribe</p>
 
 <!--
-The cycle of growing in a community: you ask, you learn, you help someone, and by explaining you understand better (back to Part 1: people who teach learn more).
-And what you learn outside comes back inside: a practice seen at an event, a solution read in an open project, a way of reviewing code.
-Close the part with no ask at all: "Everyone decides how much to take part. But it's worth noticing that growth is almost never solitary."
+The cycle of growing in a community: you ask, you learn, you help someone, and by explaining you understand better (back to Part 1). And what you learn outside comes back inside: a practice seen at an event, a solution read in an open project. Close the part with no ask at all: "Everyone decides how much to take part. But growth is almost never solitary."
 [YOUR STORY: optional, a moment when a community helped you, or when teaching made you understand something.]
 -->
 
@@ -597,13 +602,13 @@ Close the part with no ask at all: "Everyone decides how much to take part. But 
 <div class="cols3">
 <div class="card bad big">"It's in Confluence"<div class="small muted">a doc nobody can find</div></div>
 <div class="card bad big">The zombie guild<div class="small muted">a meeting with no owner</div></div>
-<div class="card bad big">The mandatory talk<div class="small muted">attendance without interest</div></div>
+<div class="card bad big">Imposed standard<div class="small muted">one team decides for all</div></div>
 </div>
 
 <p class="cue">better small and alive</p>
 
 <!--
-Three ways to kill the initiative: documentation with no owner that goes stale and nobody can find; a guild or community with no one responsible and no agenda (something I learned in community work: every gathering needs an owner); and forcing attendance, which turns an exchange into bureaucracy. Better small and alive than large and dead.
+Three ways to kill the initiative: documentation with no owner that goes stale and nobody finds; a guild with no one responsible and no agenda (every gathering needs an owner); and a standard imposed by one team on the others without conversation, which creates resistance instead of adoption. Better small and alive than big and dead.
 -->
 
 ---
@@ -611,28 +616,28 @@ Three ways to kill the initiative: documentation with no owner that goes stale a
 ## A 30-day plan
 
 <ul class="weeks">
-<li><b>Week 1</b> the team's skills map</li>
-<li><b>Week 2</b> one pairing session on a risk column</li>
-<li><b>Week 3</b> a repeated question becomes a doc or an ADR</li>
-<li><b>Week 4</b> a lightning talk by a first-time speaker</li>
+<li><b>Week 1</b> the tribe's knowledge map</li>
+<li><b>Week 2</b> one team shows how it solved something</li>
+<li><b>Week 3</b> an incident shared with the tribe</li>
+<li><b>Week 4</b> compare solutions and pick a standard</li>
 </ul>
 
 <p class="cue">one action a week</p>
 
 <!--
-Something concrete for Monday. Four weeks, one action a week, all low-cost. At the end of the month, look at the map again.
+Something concrete for Monday. Four weeks, one action a week, all low-cost. At the end of the month, look at the map again and see whether any column gained a second team.
 -->
 
 ---
 
 <!-- _class: statement xtight -->
 
-> The knowledge you keep **leaves with you**.<br>The knowledge you share **stays with the team**.
+> What stays in one team <strong>gets lost</strong>.<br>What circulates <strong>belongs to the tribe</strong>.
 
-<p class="cue">so-and-so can take a vacation too</p>
+<p class="cue">solve it once, for everyone</p>
 
 <!--
-Pause. Tie it back to the hook: "Remember 'only so-and-so knows'? The goal is not for so-and-so to know less. It's for them to be able to take a vacation. And for the next person who arrives to become the next so-and-so faster — and to teach as well."
+Pause. Tie back to the hook: "Remember the two teams solving the same problem? The goal isn't for any team to know less. It's for the tribe to solve things once, learn from every incident, and agree together on the best path."
 -->
 
 ---
@@ -646,15 +651,15 @@ Pause. Tie it back to the hook: "Remember 'only so-and-so knows'? The goal is no
 <p class="cue">just one</p>
 
 <!--
-A concrete ask: each person picks ONE practice from the menu (slide 25) and does it this week. An invitation: "If you want to start speaking, start at a meetup; DevParaná and the communities in your city love a first talk."
+A concrete ask: each team picks ONE practice from the menu (slide 26) and does it this week, ideally with another team.
 -->
 
 ---
 
-<!-- _paginate: false -->
-<!-- _footer: '' -->
 <!-- _class: center -->
 
+<!-- _paginate: false -->
+<!-- _footer: '' -->
 <div class="thanks">
 
 <p class="kicker-dark">Thank you!</p>
@@ -670,5 +675,5 @@ A concrete ask: each person picks ONE practice from the menu (slide 25) and does
 </div>
 
 <!--
-Leave this slide up during Q&A. A question to start the conversation if nobody begins: "What's the 'only so-and-so knows' on your team?"
+Leave this slide up during Q&A. A question to start the conversation if nobody begins: "What's the last thing your team solved that another team should know about?"
 -->
