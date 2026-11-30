@@ -49,15 +49,6 @@ Gancho (1 min). Pedir mão levantada: "Quem já descobriu, depois de resolver al
 
 <p class="role">Senior Software Engineer @ <b>PicPay</b></p>
 
-<div class="chips">
-<span>Guarapuava, Paraná, Brasil</span>
-<span>DevParaná</span>
-<span>UTFPR</span>
-<span>PHP</span>
-</div>
-
-<p class="site">luizschons.com</p>
-
 </div>
 <img class="photo" src="assets/luiz.jpg" alt="Luiz Schons">
 </div>
@@ -83,18 +74,17 @@ A tese. Falar devagar. "A gente trata apresentar uma solução para outro time, 
 
 ## O caminho
 
-<div class="cols5row">
+<div class="cols4">
 <div class="card"><p class="muted small">Parte 1</p><h3>Por quê</h3></div>
 <div class="card"><p class="muted small">Parte 2</p><h3>Comunidades</h3></div>
 <div class="card"><p class="muted small">Parte 3</p><h3>Entre times</h3></div>
 <div class="card"><p class="muted small">Parte 4</p><h3>Padronizar</h3></div>
-<div class="card"><p class="muted small">Parte 5</p><h3>Fora da tribo</h3></div>
 </div>
 
 <p class="cue">e, no fim, uma prática para começar</p>
 
 <!--
-Mapa rápido (20 s): 1) por que conhecimento preso num time custa caro; 2) o que comunidades ensinam sobre trocar; 3) práticas para aprender entre times: incidentes, soluções comparadas, decisões escritas; 4) padronizar juntos, sem engessar; 5) uma reflexão sobre comunidades fora da tribo. No fim, uma prática para começar esta semana.
+Mapa rápido (20 s): 1) por que conhecimento preso num time custa caro; 2) o que comunidades ensinam sobre trocar; 3) práticas para aprender entre times: incidentes, soluções comparadas, decisões escritas; 4) padronizar juntos, sem engessar. No fim, uma prática para começar esta semana.
 -->
 
 ---
@@ -175,7 +165,7 @@ Ninguém coloca isso no Jira, mas custa. Resolvido duas vezes: dois times gastam
 <p class="cue">Learn In Public · swyx.io · 2018</p>
 
 <!--
-Compartilhar não é só caridade para o outro time. No texto "Learn In Public", muito citado entre devs, swyx defende aprender em público (escrever, apresentar, resumir o que aprendeu) e lembra que ensinar é o melhor jeito de aprender. Na prática: o time que prepara uma apresentação sobre como resolveu algo entende melhor a própria solução, e às vezes acha o que melhorar. Fonte: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public Transição: "E onde eu aprendi a compartilhar? Fora do trabalho, em comunidade."
+Compartilhar não é só caridade para o outro time. No texto "Learn In Public", muito citado entre devs, swyx defende aprender em público (escrever, apresentar, resumir o que aprendeu) e lembra que ensinar é o melhor jeito de aprender. Na prática: o time que prepara uma apresentação sobre como resolveu algo entende melhor a própria solução, e às vezes acha o que melhorar. Fonte: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public [SUA HISTÓRIA: opcional, um momento em que ensinar fez você entender algo.] Transição: "E o que comunidades ensinam sobre compartilhar?"
 -->
 
 ---
@@ -184,10 +174,10 @@ Compartilhar não é só caridade para o outro time. No texto "Learn In Public",
 
 <div class="kicker">Parte 2 · Comunidades</div>
 
-# O que o meetup me ensinou
+# O que comunidades ensinam
 
 <!--
-Lições de organizar comunidade que valem para times de uma tribo.
+O que comunidades ensinam sobre trocar, e que vale para times de uma tribo.
 -->
 
 ---
@@ -530,69 +520,10 @@ Onde ficam as apresentações gravadas, os postmortems, os ADRs, as comparaçõe
 <div class="card big">Docs lidas<div class="small muted">não só escrita</div></div>
 </div>
 
-<p class="cue">a tribo contra ela mesma</p>
+<p class="cue">compare com o antes</p>
 
 <!--
 Medir sem burocracia. Sinais: menos problemas resolvidos duas vezes; incidentes que não se repetem em outro time; mais temas no mapa com mais de um time apto; documentos que outros times de fato leem e usam. Sinais qualitativos: mais perguntas em canais abertos da tribo, mais times diferentes apresentando. Cuidado com métrica de vaidade: "número de docs escritos" sem ninguém ler não diz nada. Comparar a tribo com ela mesma ao longo do tempo, nunca um time com outro.
--->
-
----
-
-<!-- _class: divider -->
-
-<div class="kicker">Parte 5 · Em comunidade</div>
-
-# Aprender fora da tribo
-
-<!--
-Uma parte curta, de reflexão. Não é convite para entrar em nada; é olhar para o que comunidades de software mostram sobre aprender e crescer. Transição: "Até aqui foi entre times da tribo. Mas boa parte do que a gente sabe veio de fora dela."
--->
-
----
-
-## Onde a troca acontece
-
-<div class="cols4">
-<div class="card big">Aprender em público<div class="small muted">dúvida vira resposta para muitos</div></div>
-<div class="card big">Meetups e eventos<div class="small muted">gente de lugares diferentes</div></div>
-<div class="card big">Open source<div class="small muted">código e decisões à vista</div></div>
-<div class="card big">Ajuda mútua<div class="small muted">fóruns, issues, conversas</div></div>
-</div>
-
-<p class="cue">o que já está aberto</p>
-
-<!--
-Quatro lugares onde a troca acontece fora da tribo. Aprender em público: quando alguém escreve o que aprendeu ou pergunta em público, a resposta serve para quem vier depois. Meetups e eventos: contato com quem resolve problemas parecidos em contextos diferentes; a conversa no intervalo ensina tanto quanto a palestra. Open source: código real, decisões discutidas em issues e pull requests à vista de todos. Ajuda mútua: fóruns, issues, grupos; muita gente aprendeu porque um desconhecido parou para responder. Tom: constatação, não convite.
--->
-
----
-
-<!-- _class: statement -->
-
-> Quase tudo que a gente usa foi<br><strong>alguém explicando</strong> para alguém.
-
-<p class="cue">docs · respostas · código aberto</p>
-
-<!--
-A linguagem, o framework, a resposta que destravou aquele bug: quase sempre chegou até nós porque alguém se deu ao trabalho de explicar, documentar ou abrir o código. Não é sobre retribuir por obrigação. É perceber que o conhecimento da nossa área circula assim, e que uma tribo é uma versão pequena da mesma coisa.
--->
-
----
-
-## Crescer ensinando
-
-<div class="flow">
-<div>Pergunta</div><span>→</span>
-<div>Aprende</div><span>→</span>
-<div>Ajuda alguém</div><span>→</span>
-<div class="hl">Entende melhor</div>
-</div>
-
-<p class="cue">o ciclo volta para a tribo</p>
-
-<!--
-O ciclo de quem cresce em comunidade: pergunta, aprende, ajuda alguém, e ao explicar entende melhor (volta a ideia da Parte 1). E o que se aprende fora volta para dentro: uma prática vista num evento, uma solução lida num projeto aberto. Fechar a parte sem pedido nenhum: "Cada um decide o quanto participa. Mas o crescimento quase nunca é solitário."
-[SUA HISTÓRIA: opcional, um momento em que uma comunidade te ajudou ou em que ensinar te fez entender algo.]
 -->
 
 ---
@@ -628,8 +559,6 @@ Pausa. Ligar com o gancho: "Lembram dos dois times resolvendo o mesmo problema? 
 <p class="kicker-dark">Para levar</p>
 
 # Escolha uma prática<br>e comece esta semana
-
-<p class="site">luizschons.com</p>
 
 <p class="cue">uma só</p>
 

@@ -49,15 +49,6 @@ Hook (1 min). Ask for a show of hands: "Who has found out, after solving somethi
 
 <p class="role">Senior Software Engineer @ <b>PicPay</b></p>
 
-<div class="chips">
-<span>Guarapuava, Paraná, Brazil</span>
-<span>DevParaná</span>
-<span>UTFPR</span>
-<span>PHP</span>
-</div>
-
-<p class="site">luizschons.com</p>
-
 </div>
 <img class="photo" src="assets/luiz.jpg" alt="Luiz Schons">
 </div>
@@ -83,18 +74,17 @@ The thesis. Say it slowly. "We treat showing a solution to another team, writing
 
 ## The path
 
-<div class="cols5row">
+<div class="cols4">
 <div class="card"><p class="muted small">Part 1</p><h3>Why</h3></div>
 <div class="card"><p class="muted small">Part 2</p><h3>Communities</h3></div>
 <div class="card"><p class="muted small">Part 3</p><h3>Between teams</h3></div>
 <div class="card"><p class="muted small">Part 4</p><h3>Standardize</h3></div>
-<div class="card"><p class="muted small">Part 5</p><h3>Beyond the tribe</h3></div>
 </div>
 
 <p class="cue">and, at the end, one practice to start with</p>
 
 <!--
-Quick map (20 s): 1) why knowledge stuck in one team is expensive; 2) what communities teach about sharing; 3) practices for learning between teams: incidents, compared solutions, written decisions; 4) standardizing together without boxing people in; 5) a reflection on communities beyond the tribe. At the end, one practice to start this week.
+Quick map (20 s): 1) why knowledge stuck in one team is expensive; 2) what communities teach about sharing; 3) practices for learning between teams: incidents, compared solutions, written decisions; 4) standardizing together without boxing people in. At the end, one practice to start this week.
 -->
 
 ---
@@ -175,7 +165,7 @@ Nobody puts this in Jira, but it costs. Solved twice: two teams spend weeks on t
 <p class="cue">Learn In Public · swyx.io · 2018</p>
 
 <!--
-Sharing is not just charity for the other team. In "Learn In Public", a post widely shared among developers, swyx argues for learning in public (writing, presenting, summarizing what you learned) and reminds us that teaching is the best way to learn. In practice: the team that prepares a presentation on how it solved something understands its own solution better, and sometimes finds what to improve. Source: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public Transition: "And where did I learn to share? Outside work, in a community."
+Sharing is not just charity for the other team. In "Learn In Public", a post widely shared among developers, swyx argues for learning in public (writing, presenting, summarizing what you learned) and reminds us that teaching is the best way to learn. In practice: the team that prepares a presentation on how it solved something understands its own solution better, and sometimes finds what to improve. Source: "Learn In Public", swyx.io, 2018. https://www.swyx.io/learn-in-public [YOUR STORY: optional, a moment when teaching made you understand something.] Transition: "And what do communities teach about sharing?"
 -->
 
 ---
@@ -184,10 +174,10 @@ Sharing is not just charity for the other team. In "Learn In Public", a post wid
 
 <div class="kicker">Part 2 · Communities</div>
 
-# What the meetup taught me
+# What communities teach
 
 <!--
-Lessons from organizing a community that apply to teams in a tribe.
+What communities teach about sharing, and what applies to teams in a tribe.
 -->
 
 ---
@@ -530,69 +520,10 @@ Where the recorded presentations, postmortems, ADRs, solution comparisons and ag
 <div class="card big">Docs get read<div class="small muted">not just written</div></div>
 </div>
 
-<p class="cue">the tribe against itself over time</p>
+<p class="cue">compare with before</p>
 
 <!--
 Measure without bureaucracy. Signals: fewer problems solved twice; incidents that don't repeat on another team; more topics on the map with more than one capable team; documents other teams actually read and use. Qualitative signals: more questions in the tribe's open channels, more different teams presenting. Watch out for vanity metrics: "number of docs written" that nobody reads tells you nothing. Compare the tribe with itself over time, never one team with another.
--->
-
----
-
-<!-- _class: divider -->
-
-<div class="kicker">Part 5 · In community</div>
-
-# Learning beyond the tribe
-
-<!--
-A short, reflective part. It is not an invitation to join anything; it's a look at what software communities show about learning and growing. Transition: "So far it's been between teams in the tribe. But a lot of what we know came from outside it."
--->
-
----
-
-## Where the exchange happens
-
-<div class="cols4">
-<div class="card big">Learning in public<div class="small muted">one question answers many</div></div>
-<div class="card big">Meetups and events<div class="small muted">people from different places</div></div>
-<div class="card big">Open source<div class="small muted">code and decisions in the open</div></div>
-<div class="card big">Helping each other<div class="small muted">forums, issues, conversations</div></div>
-</div>
-
-<p class="cue">what's already open</p>
-
-<!--
-Four places where the exchange happens outside the tribe. Learning in public: when someone writes up what they learned or asks in public, the answer serves whoever comes next. Meetups and events: contact with people solving similar problems in different contexts; the hallway conversation teaches as much as the talk. Open source: real code, decisions discussed in issues and pull requests in plain sight. Helping each other: forums, issues, groups; a lot of people learned because a stranger stopped to answer. Tone: an observation, not an invitation.
--->
-
----
-
-<!-- _class: statement -->
-
-> Almost everything we use is<br><strong>someone explaining</strong> to someone.
-
-<p class="cue">docs · answers · open code</p>
-
-<!--
-The language, the framework, the answer that unblocked that bug: it almost always reached us because someone took the trouble to explain, document or open up the code. It's not about giving back out of obligation. It's noticing that knowledge in our field circulates this way, and that a tribe is a small version of the same thing.
--->
-
----
-
-## Growing by teaching
-
-<div class="flow">
-<div>Ask</div><span>→</span>
-<div>Learn</div><span>→</span>
-<div>Help someone</div><span>→</span>
-<div class="hl">Understand better</div>
-</div>
-
-<p class="cue">the cycle comes back to the tribe</p>
-
-<!--
-The cycle of growing in a community: you ask, you learn, you help someone, and by explaining you understand better (back to Part 1). And what you learn outside comes back inside: a practice seen at an event, a solution read in an open project. Close the part with no ask at all: "Everyone decides how much to take part. But growth is almost never solitary."
-[YOUR STORY: optional, a moment when a community helped you, or when teaching made you understand something.]
 -->
 
 ---
@@ -628,8 +559,6 @@ Pause. Tie back to the hook: "Remember the two teams solving the same problem? T
 <p class="kicker-dark">Take this with you</p>
 
 # Pick one practice<br>and start this week
-
-<p class="site">luizschons.com</p>
 
 <p class="cue">just one</p>
 
