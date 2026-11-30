@@ -71,7 +71,7 @@ Apresentação (30 s). Engenheiro de software, trabalho numa tribo com vários t
 
 <!-- _class: statement -->
 
-> Compartilhar entre times<br><strong>não é favor</strong>. É <strong>engenharia</strong>.
+> Compartilhar entre times<br><strong>não é favor</strong>.<br>É <strong>engenharia</strong>.
 
 <p class="cue">menos retrabalho · incidentes que não se repetem · padrões em comum</p>
 
@@ -91,10 +91,10 @@ A tese. Falar devagar. "A gente trata apresentar uma solução para outro time, 
 <div class="card"><p class="muted small">Parte 5</p><h3>Fora da tribo</h3></div>
 </div>
 
-<p class="cue">e, no fim, um plano de 30 dias</p>
+<p class="cue">e, no fim, uma prática para começar</p>
 
 <!--
-Mapa rápido (20 s): 1) por que conhecimento preso num time custa caro; 2) o que comunidades ensinam sobre trocar; 3) práticas para aprender entre times: incidentes, soluções comparadas, decisões escritas; 4) padronizar juntos, sem engessar; 5) uma reflexão sobre comunidades fora da tribo. No fim, um plano de 30 dias.
+Mapa rápido (20 s): 1) por que conhecimento preso num time custa caro; 2) o que comunidades ensinam sobre trocar; 3) práticas para aprender entre times: incidentes, soluções comparadas, decisões escritas; 4) padronizar juntos, sem engessar; 5) uma reflexão sobre comunidades fora da tribo. No fim, uma prática para começar esta semana.
 -->
 
 ---
@@ -609,23 +609,6 @@ O ciclo de quem cresce em comunidade: pergunta, aprende, ajuda alguém, e ao exp
 
 <!--
 Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ninguém encontra; guilda sem responsável e sem pauta (todo encontro precisa de um dono); e padrão imposto por um time aos outros sem conversa, que gera resistência em vez de adoção. Melhor pequeno e vivo do que grande e morto.
--->
-
----
-
-## Plano de 30 dias
-
-<ul class="weeks">
-<li><b>Semana 1</b> mapa de conhecimento da tribo</li>
-<li><b>Semana 2</b> um time mostra como resolveu algo</li>
-<li><b>Semana 3</b> um incidente compartilhado com a tribo</li>
-<li><b>Semana 4</b> comparar soluções e escolher um padrão</li>
-</ul>
-
-<p class="cue">uma ação por semana</p>
-
-<!--
-Algo concreto para segunda-feira. Quatro semanas, uma ação por semana, todas de custo baixo. No fim do mês, olhar o mapa de novo e ver se alguma coluna ganhou um segundo time.
 -->
 
 ---

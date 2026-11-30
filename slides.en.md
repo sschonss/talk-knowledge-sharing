@@ -71,7 +71,7 @@ Intro (30 s). Software engineer, I work in a tribe with several teams, and I'm C
 
 <!-- _class: statement -->
 
-> Sharing between teams<br>is <strong>not a favor</strong>. It is <strong>engineering</strong>.
+> Sharing between teams<br>is <strong>not a favor</strong>.<br>It is <strong>engineering</strong>.
 
 <p class="cue">less rework · incidents that don't repeat · shared patterns</p>
 
@@ -91,10 +91,10 @@ The thesis. Say it slowly. "We treat showing a solution to another team, writing
 <div class="card"><p class="muted small">Part 5</p><h3>Beyond the tribe</h3></div>
 </div>
 
-<p class="cue">and, at the end, a 30-day plan</p>
+<p class="cue">and, at the end, one practice to start with</p>
 
 <!--
-Quick map (20 s): 1) why knowledge stuck in one team is expensive; 2) what communities teach about sharing; 3) practices for learning between teams: incidents, compared solutions, written decisions; 4) standardizing together without boxing people in; 5) a reflection on communities beyond the tribe. At the end, a 30-day plan.
+Quick map (20 s): 1) why knowledge stuck in one team is expensive; 2) what communities teach about sharing; 3) practices for learning between teams: incidents, compared solutions, written decisions; 4) standardizing together without boxing people in; 5) a reflection on communities beyond the tribe. At the end, one practice to start this week.
 -->
 
 ---
@@ -609,23 +609,6 @@ The cycle of growing in a community: you ask, you learn, you help someone, and b
 
 <!--
 Three ways to kill the initiative: documentation with no owner that goes stale and nobody finds; a guild with no one responsible and no agenda (every gathering needs an owner); and a standard imposed by one team on the others without conversation, which creates resistance instead of adoption. Better small and alive than big and dead.
--->
-
----
-
-## A 30-day plan
-
-<ul class="weeks">
-<li><b>Week 1</b> the tribe's knowledge map</li>
-<li><b>Week 2</b> one team shows how it solved something</li>
-<li><b>Week 3</b> an incident shared with the tribe</li>
-<li><b>Week 4</b> compare solutions and pick a standard</li>
-</ul>
-
-<p class="cue">one action a week</p>
-
-<!--
-Something concrete for Monday. Four weeks, one action a week, all low-cost. At the end of the month, look at the map again and see whether any column gained a second team.
 -->
 
 ---
