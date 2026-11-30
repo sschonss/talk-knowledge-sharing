@@ -60,7 +60,7 @@ Hook (1 min). Ask for a show of hands. "Almost everyone. And who here HAS BEEN s
 </div>
 
 <!--
-Intro (30 s). Software engineer and Community Manager at DevParaná, where I help organize events and meetups. "A lot of what is in this talk I learned by organizing a community, not by reading a book." Since this is an internal talk, no need to repeat the job title or company out loud.
+Intro (30 s). Software engineer and Community Manager at DevParaná, where I help organize events and meetups. "A lot of what is in this talk I learned by organizing a community, not by reading a book." The job title and company are on the slide; no need to read them out loud.
 [YOUR STORY: a sentence about how you started taking part in a community.]
 -->
 
@@ -80,17 +80,18 @@ The thesis of the talk. Say it slowly. "We treat documentation, mentoring and te
 
 ## The path
 
-<div class="cols4">
+<div class="cols5">
 <div class="card"><p class="muted small">Part 1</p><h3>Why share</h3></div>
 <div class="card"><p class="muted small">Part 2</p><h3>Communities</h3></div>
 <div class="card"><p class="muted small">Part 3</p><h3>Learn in the flow</h3></div>
 <div class="card"><p class="muted small">Part 4</p><h3>People and leveling</h3></div>
+<div class="card"><p class="muted small">Part 5</p><h3>In community</h3></div>
 </div>
 
 <p class="cue">and, at the end, a 30-day plan</p>
 
 <!--
-Quick map (20 s): 1) why stuck knowledge is a risk; 2) what tech communities teach; 3) practices that fit into the daily work; 4) the role of leadership, and how to level up and measure. At the end, a 30-day plan.
+Quick map (20 s): 1) why stuck knowledge is a risk; 2) what tech communities teach; 3) practices that fit into the daily work; 4) the role of leadership, and how to level up and measure; 5) what software communities show about learning and growing. At the end, a 30-day plan.
 -->
 
 ---
@@ -516,6 +517,74 @@ Mentoring works better with a cadence (e.g. every two weeks) and a concrete goal
 
 <!--
 Measure leveling without the bureaucracy. Objective signals: bus factor per service going up; time to a newcomer's first PR going down; more people able to take on-call or do a release; a skills map with fewer single-person columns. Qualitative signals: more questions in the public channel, more different people reviewing PRs, more people presenting. Watch out for vanity metrics: "number of docs written" that nobody reads tells you nothing. Don't use this to compare people; compare the team with itself over time.
+-->
+
+---
+
+<!-- _class: divider -->
+
+<div class="kicker">Part 5 · In community</div>
+
+# Learning beyond the team
+
+<!--
+A short, reflective part. It is not an invitation to join anything; it's a look at what software communities show us about learning and growing.
+Transition out of Part 4: "So far it's all been inside the team. But a lot of what we know came from outside it."
+-->
+
+---
+
+## Where the exchange happens
+
+<div class="cols4">
+<div class="card big">Learning in public<div class="small muted">one question answers many</div></div>
+<div class="card big">Meetups and events<div class="small muted">people from different places</div></div>
+<div class="card big">Open source<div class="small muted">code and decisions in the open</div></div>
+<div class="card big">Helping each other<div class="small muted">forums, issues, conversations</div></div>
+</div>
+
+<p class="cue">what's already open</p>
+
+<!--
+Four places where the exchange happens outside the team.
+- Learning in public: when someone writes up what they learned, or asks a question in public, the answer serves whoever comes next. It's the same principle as "a doc after a repeated question," just at a bigger scale.
+- Meetups and events: contact with people solving similar problems in different contexts. Often the hallway conversation teaches as much as the talk.
+- Open source: you can read real code, see how decisions are discussed in issues and pull requests, and how people review each other's work.
+- Helping each other: forums, issues, groups. A lot of people learned because a stranger stopped to answer.
+Tone: an observation, not an invitation. Everyone chooses whether and how to take part.
+-->
+
+---
+
+<!-- _class: statement -->
+
+> Almost everything we use is **someone explaining** to someone.
+
+<p class="cue">docs · answers · open code</p>
+
+<!--
+A reflection: the language, the framework, the library, the answer that unblocked that bug... it almost always reached us because someone, somewhere, took the trouble to explain, document, or open up the code.
+It's not about giving back out of obligation. It's noticing that knowledge in our field circulates this way, and that a team is a small version of the same thing.
+-->
+
+---
+
+## Growing by teaching
+
+<div class="flow">
+<div>Ask</div><span>→</span>
+<div>Learn</div><span>→</span>
+<div>Help someone</div><span>→</span>
+<div class="hl">Understand better</div>
+</div>
+
+<p class="cue">the cycle comes back to the team</p>
+
+<!--
+The cycle of growing in a community: you ask, you learn, you help someone, and by explaining you understand better (back to Part 1: people who teach learn more).
+And what you learn outside comes back inside: a practice seen at an event, a solution read in an open project, a way of reviewing code.
+Close the part with no ask at all: "Everyone decides how much to take part. But it's worth noticing that growth is almost never solitary."
+[YOUR STORY: optional, a moment when a community helped you, or when teaching made you understand something.]
 -->
 
 ---

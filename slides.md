@@ -60,7 +60,7 @@ Gancho (1 min). Pedir mão levantada. "Quase todo mundo. E quem aqui JÁ FOI o f
 </div>
 
 <!--
-Apresentação (30 s). Engenheiro de software e Community Manager da DevParaná, onde ajudo a organizar eventos e meetups. "Muita coisa desta palestra eu aprendi organizando comunidade, não lendo livro." Como é interno, não precisa repetir o cargo/empresa.
+Apresentação (30 s). Engenheiro de software e Community Manager da DevParaná, onde ajudo a organizar eventos e meetups. "Muita coisa desta palestra eu aprendi organizando comunidade, não lendo livro." O cargo e a empresa estão no slide; não precisa ler em voz alta.
 [SUA HISTÓRIA: uma frase sobre como você começou a participar de comunidade.]
 -->
 
@@ -80,17 +80,18 @@ A tese da palestra. Falar devagar. "A gente trata documentação, mentoria e tec
 
 ## O caminho
 
-<div class="cols4">
+<div class="cols5">
 <div class="card"><p class="muted small">Parte 1</p><h3>Por que compartilhar</h3></div>
 <div class="card"><p class="muted small">Parte 2</p><h3>Comunidades</h3></div>
 <div class="card"><p class="muted small">Parte 3</p><h3>Aprender no fluxo</h3></div>
 <div class="card"><p class="muted small">Parte 4</p><h3>Pessoas e nivelamento</h3></div>
+<div class="card"><p class="muted small">Parte 5</p><h3>Em comunidade</h3></div>
 </div>
 
 <p class="cue">e, no fim, um plano de 30 dias</p>
 
 <!--
-Mapa rápido (20 s): 1) por que conhecimento parado é risco; 2) o que comunidades de tecnologia ensinam; 3) práticas que cabem no dia a dia; 4) o papel da liderança e como nivelar e medir. No fim, um plano de 30 dias.
+Mapa rápido (20 s): 1) por que conhecimento parado é risco; 2) o que comunidades de tecnologia ensinam; 3) práticas que cabem no dia a dia; 4) o papel da liderança e como nivelar e medir; 5) o que comunidades de software mostram sobre aprender e crescer. No fim, um plano de 30 dias.
 -->
 
 ---
@@ -516,6 +517,74 @@ Mentoria funciona melhor com cadência (ex.: quinzenal) e um objetivo concreto. 
 
 <!--
 Medir nivelamento sem burocracia. Sinais objetivos: bus factor por serviço subindo; tempo até o primeiro PR de quem chega caindo; mais gente apta a atender plantão ou fazer release; mapa de habilidades com menos colunas de uma pessoa só. Sinais qualitativos: mais perguntas em canal público, mais gente diferente revisando PRs, mais gente apresentando. Cuidado com métrica de vaidade: "número de docs escritas" sem ninguém ler não diz nada. Não comparar pessoas com isso; comparar o time com ele mesmo ao longo do tempo.
+-->
+
+---
+
+<!-- _class: divider -->
+
+<div class="kicker">Parte 5 · Em comunidade</div>
+
+# Aprender fora do time
+
+<!--
+Uma parte curta, de reflexão. Não é convite para entrar em nada; é olhar para o que comunidades de software mostram sobre aprender e crescer.
+Transição de saída da Parte 4: "Até aqui foi dentro do time. Mas boa parte do que a gente sabe veio de fora dele."
+-->
+
+---
+
+## Onde a troca acontece
+
+<div class="cols4">
+<div class="card big">Aprender em público<div class="small muted">dúvida vira resposta para muitos</div></div>
+<div class="card big">Meetups e eventos<div class="small muted">gente de lugares diferentes</div></div>
+<div class="card big">Open source<div class="small muted">código e decisões à vista</div></div>
+<div class="card big">Ajuda mútua<div class="small muted">fóruns, issues, conversas</div></div>
+</div>
+
+<p class="cue">o que já está aberto</p>
+
+<!--
+Quatro lugares onde a troca acontece fora do time.
+- Aprender em público: quando alguém escreve o que aprendeu, ou faz a pergunta em público, a resposta serve para quem vier depois. É o mesmo princípio do "doc após pergunta repetida", só que numa escala maior.
+- Meetups e eventos: contato com quem resolve problemas parecidos em contextos diferentes. Muitas vezes a conversa no intervalo ensina tanto quanto a palestra.
+- Open source: dá para ler código real, ver como as decisões são discutidas em issues e pull requests e como as pessoas revisam o trabalho umas das outras.
+- Ajuda mútua: fóruns, issues, grupos. Muita gente aprendeu porque um desconhecido parou para responder.
+Tom: constatação, não convite. Cada um escolhe se e como participa.
+-->
+
+---
+
+<!-- _class: statement -->
+
+> Quase tudo que a gente usa foi **alguém explicando** para alguém.
+
+<p class="cue">docs · respostas · código aberto</p>
+
+<!--
+Uma reflexão: a linguagem, o framework, a biblioteca, a resposta que destravou aquele bug... quase sempre chegou até nós porque alguém, em algum lugar, se deu ao trabalho de explicar, documentar ou abrir o código.
+Não é sobre retribuir por obrigação. É perceber que o conhecimento da nossa área circula assim, e que o time é uma versão pequena da mesma coisa.
+-->
+
+---
+
+## Crescer ensinando
+
+<div class="flow">
+<div>Pergunta</div><span>→</span>
+<div>Aprende</div><span>→</span>
+<div>Ajuda alguém</div><span>→</span>
+<div class="hl">Entende melhor</div>
+</div>
+
+<p class="cue">o ciclo volta para o time</p>
+
+<!--
+O ciclo de quem cresce em comunidade: pergunta, aprende, ajuda alguém, e ao explicar entende melhor (volta a ideia da Parte 1: quem ensina aprende mais).
+E o que se aprende fora volta para dentro: uma prática vista num evento, uma solução lida num projeto aberto, um jeito de revisar código.
+Fechar a parte sem pedido nenhum: "Cada um decide o quanto participa. Mas vale perceber que o crescimento quase nunca é solitário."
+[SUA HISTÓRIA: opcional, um momento em que uma comunidade te ajudou ou em que ensinar te fez entender algo.]
 -->
 
 ---
