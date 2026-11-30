@@ -32,4 +32,3 @@ npx -y @marp-team/marp-cli@4.2.3 --no-stdin slides.md --allow-local-files -o dis
 ## Pendências
 
 - [ ] Trechos `[SUA HISTÓRIA]` / `[YOUR STORY]` nas notas: o Luiz preenche com casos reais.
-- [ ] QR de feedback: gerar com os ids do Sessionize (`/pt-br/feedback/?t=<id>&e=<id>`) e trocar o placeholder do último slide.

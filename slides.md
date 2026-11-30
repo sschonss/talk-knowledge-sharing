@@ -653,9 +653,9 @@ Pedido concreto: cada pessoa escolhe UMA prática do menu (slide 25) e faz nesta
 
 <!-- _paginate: false -->
 <!-- _footer: '' -->
+<!-- _class: center -->
 
-<div class="qr-slide">
-<div>
+<div class="thanks">
 
 <p class="kicker-dark">Obrigado!</p>
 
@@ -668,16 +668,7 @@ Pedido concreto: cada pessoa escolhe UMA prática do menu (slide 25) e faz nesta
 </div>
 
 </div>
-<figure class="qr">
-<div class="ph-grey">QR de feedback<span class="small">em breve</span></div>
-<figcaption>Deixe seu feedback</figcaption>
-</figure>
-</div>
 
 <!--
 Deixar na tela durante as perguntas. Pergunta para puxar conversa se ninguém começar: "Qual é o 'só fulano sabe' do time de vocês?"
-
-TODO (antes do evento): o QR de feedback ainda é placeholder. Quando houver ids:
-1. Gerar o QR para https://luizschons.com/pt-br/feedback/?t=<TALK_ID>&e=<EVENT_ID>
-2. Trocar o <div class="ph-grey"> por <img src="assets/qr-feedback.svg" alt="QR code para o formulário de feedback">.
 -->

@@ -437,3 +437,6 @@ section.statement.xtight blockquote { font-size: 68px; }
 }
 .ph-grey .small { font-size: 26px; font-weight: 500; margin-top: 10px; }
 .table-cap { margin: 0 0 24px; font-size: 32px; color: var(--muted); }
+.thanks { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.thanks h1 { font-size: 120px; margin: 12px 0 0; }
+.thanks .contacts { align-items: flex-start; }

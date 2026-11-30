@@ -653,9 +653,9 @@ A concrete ask: each person picks ONE practice from the menu (slide 25) and does
 
 <!-- _paginate: false -->
 <!-- _footer: '' -->
+<!-- _class: center -->
 
-<div class="qr-slide">
-<div>
+<div class="thanks">
 
 <p class="kicker-dark">Thank you!</p>
 
@@ -668,16 +668,7 @@ A concrete ask: each person picks ONE practice from the menu (slide 25) and does
 </div>
 
 </div>
-<figure class="qr">
-<div class="ph-grey">Feedback QR<span class="small">coming soon</span></div>
-<figcaption>Leave your feedback</figcaption>
-</figure>
-</div>
 
 <!--
 Leave this slide up during Q&A. A question to start the conversation if nobody begins: "What's the 'only so-and-so knows' on your team?"
-
-TODO (before the event): the feedback QR is still a placeholder. When the ids exist:
-1. Generate the QR for https://luizschons.com/pt-br/feedback/?t=<TALK_ID>&e=<EVENT_ID>
-2. Replace the <div class="ph-grey"> with <img src="assets/qr-feedback.svg" alt="QR code for the feedback form">.
 -->
