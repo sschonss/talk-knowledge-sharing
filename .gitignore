@@ -1,0 +1,10 @@
+node_modules/
+dist/
+_site/
+.claude/
+.DS_Store
+*.html
+*.pdf
+*.png
+!assets/**
+preview-png/
