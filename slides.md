@@ -285,7 +285,7 @@ O guia público de code review do Google diz que o review tem uma função impor
 
 <div class="cols">
 <div class="card big">Em dupla<div class="small muted">uma pessoa de cada time,<br>um problema</div></div>
-<div class="card big">Todos juntos<div class="small muted">os times envolvidos,<br>uma sessão</div></div>
+<div class="card big">Todos juntos<div class="small muted">os times envolvidos,<br>em um pod</div></div>
 </div>
 
 <p class="cue">On Pair Programming · martinfowler.com · 2020</p>
