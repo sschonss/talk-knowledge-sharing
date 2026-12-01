@@ -230,21 +230,6 @@ Community-organizing skills work between teams: invite other teams to take part 
 
 ---
 
-## Guilds and chapters
-
-<div class="cols">
-<div class="card big">Chapter<div class="small muted">same specialty,<br>different teams in the tribe</div></div>
-<div class="card accent big">Guild<div class="small muted">shared interest,<br>open to any team</div></div>
-</div>
-
-<p class="cue">The Spotify model · Atlassian</p>
-
-<!--
-The best-known way of building bridges between teams. Atlassian's guide to the "Spotify model" explains: teams (squads) are grouped into tribes; a chapter brings together people with the same specialty spread across teams and helps keep engineering standards; a guild is a community of interest open to anyone, for sharing knowledge. That's where shared standards are born. The guide itself recommends adapting the model, not copying it: take the idea, not the org chart. Source: "The Spotify model", Atlassian. https://www.atlassian.com/agile/agile-at-scale/spotify
--->
-
----
-
 <!-- _class: statement -->
 
 > No team shares<br>where <strong>being wrong is punished</strong>.
@@ -559,7 +544,7 @@ Pause. Tie back to the hook: "Remember the two teams solving the same problem? T
 <p class="cue">just one</p>
 
 <!--
-A concrete ask: each team picks ONE practice from the menu (slide 26) and does it this week, ideally with another team.
+A concrete ask: each team picks ONE practice from the menu (slide 25) and does it this week, ideally with another team.
 -->
 
 ---
@@ -570,7 +555,6 @@ A concrete ask: each team picks ONE practice from the menu (slide 26) and does i
 <li><b>Golden Paths to Solve Fragmentation</b> <span>Spotify Engineering · 2020</span></li>
 <li><b>Learn In Public</b> <span>swyx.io · 2018</span></li>
 <li><b>Technical Communities of Practice</b> <span>Esri Engineering · 2026</span></li>
-<li><b>The Spotify model</b> <span>Atlassian</span></li>
 <li><b>What does psychological safety mean, anyway?</b> <span>Atlassian · 2024</span></li>
 <li><b>The Standard of Code Review</b> <span>Google Engineering Practices</span></li>
 <li><b>On Pair Programming</b> <span>martinfowler.com · 2020</span></li>
@@ -583,7 +567,6 @@ The references cited, with full links in each slide's notes:
 - https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
 - https://www.swyx.io/learn-in-public
 - https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
-- https://www.atlassian.com/agile/agile-at-scale/spotify
 - https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway
 - https://google.github.io/eng-practices/review/reviewer/standard.html
 - https://martinfowler.com/articles/on-pair-programming.html

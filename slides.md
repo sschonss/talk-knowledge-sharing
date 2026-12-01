@@ -230,21 +230,6 @@ As habilidades de organizar comunidade servem entre times: convidar outros times
 
 ---
 
-## Guildas e chapters
-
-<div class="cols">
-<div class="card big">Chapter<div class="small muted">mesma especialidade,<br>times diferentes da tribo</div></div>
-<div class="card accent big">Guild<div class="small muted">interesse em comum,<br>aberta a qualquer time</div></div>
-</div>
-
-<p class="cue">The Spotify model · Atlassian</p>
-
-<!--
-O jeito mais conhecido de criar ponte entre times. O guia da Atlassian sobre o "modelo Spotify" explica: times (squads) se agrupam em tribos; o chapter reúne pessoas da mesma especialidade espalhadas pelos times e ajuda a manter padrões de engenharia; a guild é uma comunidade de interesse aberta a quem quiser, para trocar conhecimento. É onde nascem padrões em comum. O próprio guia recomenda adaptar o modelo, não copiar: pegue a ideia, não o organograma. Fonte: "The Spotify model", Atlassian. https://www.atlassian.com/agile/agile-at-scale/spotify
--->
-
----
-
 <!-- _class: statement -->
 
 > Nenhum time compartilha<br>onde <strong>errar é punido</strong>.
@@ -559,7 +544,7 @@ Pausa. Ligar com o gancho: "Lembram dos dois times resolvendo o mesmo problema? 
 <p class="cue">uma só</p>
 
 <!--
-Pedido concreto: cada time escolhe UMA prática do menu (slide 26) e faz nesta semana, de preferência com outro time.
+Pedido concreto: cada time escolhe UMA prática do menu (slide 25) e faz nesta semana, de preferência com outro time.
 -->
 
 ---
@@ -570,7 +555,6 @@ Pedido concreto: cada time escolhe UMA prática do menu (slide 26) e faz nesta s
 <li><b>Golden Paths to Solve Fragmentation</b> <span>Spotify Engineering · 2020</span></li>
 <li><b>Learn In Public</b> <span>swyx.io · 2018</span></li>
 <li><b>Technical Communities of Practice</b> <span>Esri Engineering · 2026</span></li>
-<li><b>The Spotify model</b> <span>Atlassian</span></li>
 <li><b>What does psychological safety mean, anyway?</b> <span>Atlassian · 2024</span></li>
 <li><b>The Standard of Code Review</b> <span>Google Engineering Practices</span></li>
 <li><b>On Pair Programming</b> <span>martinfowler.com · 2020</span></li>
@@ -583,7 +567,6 @@ Lista das referências citadas, com os links completos nas notas de cada slide:
 - https://engineering.atspotify.com/2020/08/how-we-use-golden-paths-to-solve-fragmentation-in-our-software-ecosystem
 - https://www.swyx.io/learn-in-public
 - https://www.esri.com/en-us/software-engineering/blog/articles/technical-communities-of-practice
-- https://www.atlassian.com/agile/agile-at-scale/spotify
 - https://www.atlassian.com/blog/teamwork/what-does-psychological-safety-mean-anyway
 - https://google.github.io/eng-practices/review/reviewer/standard.html
 - https://martinfowler.com/articles/on-pair-programming.html
