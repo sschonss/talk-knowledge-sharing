@@ -428,10 +428,8 @@ Exemplos de onde um padrão entre times costuma ajudar: o caminho de deploy, o q
 <div class="card bad big">Padrão imposto<div class="small muted">um time decide por todos</div></div>
 </div>
 
-<p class="cue">melhor pequeno e vivo</p>
-
 <!--
-Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ninguém encontra; guilda sem responsável e sem pauta (todo encontro precisa de um dono); e padrão imposto por um time aos outros sem conversa, que gera resistência em vez de adoção. Melhor pequeno e vivo do que grande e morto.
+Três jeitos de matar a iniciativa: documentação sem dono que envelhece e ninguém encontra; guilda sem responsável e sem pauta (todo encontro precisa de um dono); e padrão imposto por um time aos outros sem conversa, que gera resistência em vez de adoção.
 -->
 
 ---

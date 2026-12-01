@@ -428,10 +428,8 @@ Examples of where a cross-team standard usually helps: the deploy path, what get
 <div class="card bad big">Imposed standard<div class="small muted">one team decides for all</div></div>
 </div>
 
-<p class="cue">better small and alive</p>
-
 <!--
-Three ways to kill the initiative: documentation with no owner that goes stale and nobody finds; a guild with no one responsible and no agenda (every gathering needs an owner); and a standard imposed by one team on the others without conversation, which creates resistance instead of adoption. Better small and alive than big and dead.
+Three ways to kill the initiative: documentation with no owner that goes stale and nobody finds; a guild with no one responsible and no agenda (every gathering needs an owner); and a standard imposed by one team on the others without conversation, which creates resistance instead of adoption.
 -->
 
 ---
