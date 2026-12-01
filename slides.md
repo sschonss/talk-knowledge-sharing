@@ -385,10 +385,8 @@ Como os times combinam padrões e se ajudam, sem que um time decida pelos outros
 <div class="card accent big">Time multiplicador<div class="small muted">ajuda os outros a resolver</div></div>
 </div>
 
-<p class="cue">o que é reconhecido é o que acontece</p>
-
 <!--
-O time herói é reconhecido por apagar incêndio, inclusive dos outros. O time multiplicador é medido por quanto os outros times conseguem fazer sem depender dele: documenta, apresenta, ajuda a padronizar. Para lideranças: reconheça e dê tempo explícito para isso; se só "entrega do próprio time" conta, nenhum time vai parar para ajudar o outro.
+O time herói é reconhecido por apagar incêndio, inclusive dos outros. O time multiplicador é medido por quanto os outros times conseguem fazer sem depender dele: documenta, apresenta, ajuda a padronizar.
 -->
 
 ---

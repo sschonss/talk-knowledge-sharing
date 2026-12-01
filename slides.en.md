@@ -385,10 +385,8 @@ How teams agree on standards and help each other, without one team deciding for 
 <div class="card accent big">Multiplier team<div class="small muted">helps others solve it</div></div>
 </div>
 
-<p class="cue">what gets recognized is what happens</p>
-
 <!--
-The hero team is recognized for putting out fires, including other teams' fires. The multiplier team is measured by how much the other teams can do without depending on it: it documents, presents, helps standardize. For leaders: recognize it and give explicit time for it; if only "your own team's delivery" counts, no team will stop to help another.
+The hero team is recognized for putting out fires, including other teams' fires. The multiplier team is measured by how much the other teams can do without depending on it: it documents, presents, helps standardize.
 -->
 
 ---
