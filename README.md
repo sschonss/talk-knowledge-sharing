@@ -7,8 +7,8 @@
 
 Deck em [Marp](https://marp.app) da palestra **Conhecimento Compartilhado: por que ninguém aprende sozinho**, sobre compartilhar conhecimento entre os times de uma tribo.
 
-- `slides.md`: o deck em português (37 slides, ~35 min, só slides). Os slides têm pouco texto. O roteiro e as fontes ficam nas **notas do apresentador** (`<!-- ... -->`).
-- `slides.en.md`: the English translation (same 37 slides).
+- `slides.md`: o deck em português (33 slides, ~35 min, só slides). Os slides têm pouco texto. O roteiro e as fontes ficam nas **notas do apresentador** (`<!-- ... -->`).
+- `slides.en.md`: the English translation (same 33 slides).
 - `themes/aifa.css`: o mesmo tema das outras talks.
 - `assets/`: foto.
 
