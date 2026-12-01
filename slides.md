@@ -299,15 +299,15 @@ Em dupla (pair programming): duas pessoas no mesmo problema, uma digita e outra 
 ## Um time mostra para os outros
 
 <div class="cols3">
-<div class="card big">Apresentação curta<div class="small muted">15 min: como resolvemos</div></div>
-<div class="card big">Almoço com tema<div class="small muted">informal, um assunto</div></div>
-<div class="card big">Hora de prática<div class="small muted">times praticando juntos</div></div>
+<div class="card big">Na Quinzenal<div class="small muted">apresentar como resolvemos</div></div>
+<div class="card big">Chamar para uma call<div class="small muted">no momento interessante</div></div>
+<div class="card big">Mensagem no Slack<div class="small muted">curta e direta</div></div>
 </div>
 
 <p class="cue">comece pequeno</p>
 
 <!--
-Formatos de baixo custo. Apresentação curta: um time mostra como resolveu um problema, o que tentou e o que não funcionou; grave e deixe num lugar da tribo. Almoço com tema: conversa informal na hora do almoço sobre um assunto. Hora de prática: uma hora para praticar algo juntos. Dica de comunidade: apresentações de 5 a 10 minutos baixam a barreira para quem nunca apresentou.
+Três jeitos simples de um time mostrar para os outros. Na Quinzenal: apresentar como o time resolveu um problema, o que tentou e o que não funcionou. Chamar para uma call num momento interessante: quando algo interessante está acontecendo, como depurar um incidente, uma migração ou uma decisão difícil, convidar gente de outro time para entrar na call e acompanhar. Mensagem no Slack: uma mensagem curta para os outros times com o que o time aprendeu ou resolveu.
 [SUA HISTÓRIA: a primeira vez que um time mostrou para outro como resolveu algo e isso evitou retrabalho.]
 -->
 

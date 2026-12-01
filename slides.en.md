@@ -299,15 +299,15 @@ In pairs (pair programming): two people on the same problem, one types and the o
 ## One team shows the others
 
 <div class="cols3">
-<div class="card big">Short presentation<div class="small muted">15 min: how we solved it</div></div>
-<div class="card big">Lunch and learn<div class="small muted">informal, one topic</div></div>
-<div class="card big">Practice hour<div class="small muted">teams practicing together</div></div>
+<div class="card big">In the biweekly meeting<div class="small muted">how we solved it</div></div>
+<div class="card big">Invite to a call<div class="small muted">at an interesting moment</div></div>
+<div class="card big">Send a Slack message<div class="small muted">short and direct</div></div>
 </div>
 
 <p class="cue">start small</p>
 
 <!--
-Low-cost formats. Short presentation: a team shows how it solved a problem, what it tried and what didn't work; record it and keep it in a tribe-wide place. Lunch and learn: an informal lunchtime conversation on one topic. Practice hour: an hour to practice something together. A community tip: 5-to-10-minute talks lower the barrier for people who have never presented.
+Three simple ways for a team to show the others. In the biweekly tribe meeting (the Quinzenal): present how the team solved a problem, what it tried and what didn't work. Invite people to a call at an interesting moment: when something interesting is happening, like debugging an incident, a migration or a tricky decision, invite people from another team to join the call and follow along. Send a Slack message: a short message to the other teams with what the team learned or solved.
 [YOUR STORY: the first time one team showed another how it solved something, and it saved rework.]
 -->
 
