@@ -116,15 +116,15 @@ A Spotify conta que, com muitos times autônomos, cada um fazendo do seu jeito, 
 ## Onde o conhecimento mora
 
 <div class="cols3">
-<div class="card big">Na cabeça do time<div class="small muted">some quando o time muda</div></div>
-<div class="card big">No chat do time<div class="small muted">ninguém de fora acha</div></div>
-<div class="card accent big">Num lugar da tribo<div class="small muted">qualquer time encontra</div></div>
+<div class="card big">Experiências passadas<div class="small muted">o que já vivemos</div></div>
+<div class="card big">Acordos do time<div class="small muted">combinados implícitos</div></div>
+<div class="card big">Definições individuais<div class="small muted">cada um do seu jeito</div></div>
 </div>
 
-<p class="cue">time · chat · tribo</p>
+<p class="cue">e quem de fora enxerga isso?</p>
 
 <!--
-Três lugares. Na cabeça do time: rápido, mas se o time muda de pessoas ou de foco, vai junto. No chat do time: ajuda na hora, mas quem é de outro time nem sabe que a conversa existiu. Num lugar da tribo (repositório, wiki, ADRs, uma base de conhecimento comum): dá trabalho, mas fica, tem histórico e qualquer time encontra. Ponte com meu artigo "Ensinar uma vez só" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): a cozinha onde cada cozinheiro guarda as receitas de cabeça.
+Três lugares onde o conhecimento de um time mora. Experiências passadas: o incidente de dois anos atrás, a migração que deu errado, o porquê de evitar certa biblioteca; quem viveu lembra. Acordos do time: como fazemos deploy, o que conta como pronto, quem revisa o quê; muitas vezes ninguém escreveu, só combinou. Definições individuais: o jeito que cada pessoa nomeia, testa ou organiza o código; cada um do seu jeito. Não dar resposta aqui. Terminar com a pergunta: "E quem é de outro time enxerga alguma dessas coisas?"
 -->
 
 ---

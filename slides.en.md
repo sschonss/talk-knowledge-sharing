@@ -116,15 +116,15 @@ Spotify describes how, with many autonomous teams each doing things their own wa
 ## Where knowledge lives
 
 <div class="cols3">
-<div class="card big">In the team's head<div class="small muted">gone when the team changes</div></div>
-<div class="card big">In the team's chat<div class="small muted">nobody outside finds it</div></div>
-<div class="card accent big">In a tribe-wide place<div class="small muted">any team can find it</div></div>
+<div class="card big">Past experiences<div class="small muted">what we've been through</div></div>
+<div class="card big">Team agreements<div class="small muted">often unspoken</div></div>
+<div class="card big">Individual definitions<div class="small muted">each their own way</div></div>
 </div>
 
-<p class="cue">team · chat · tribe</p>
+<p class="cue">and who outside can see it?</p>
 
 <!--
-Three places. In the team's head: fast, but if the team changes people or focus, it goes with them. In the team's chat: helps in the moment, but someone on another team doesn't even know the conversation happened. In a tribe-wide place (repo, wiki, ADRs, a shared knowledge base): it takes work, but it stays, has history, and any team can find it. Bridge to my article "Teach it once" (luizschons.com/pt-br/posts/loom-shared-memory-coding-agents/): the kitchen where every cook keeps the recipes in their head.
+Three places where a team's knowledge lives. Past experiences: the incident two years ago, the migration that went wrong, why we avoid a certain library; whoever was there remembers. Team agreements: how we deploy, what counts as done, who reviews what; often nobody wrote it down, it was just agreed. Individual definitions: the way each person names, tests or organizes code; each their own way. Don't give an answer here. End on the question: "And can anyone from another team see any of this?"
 -->
 
 ---
