@@ -361,22 +361,7 @@ The code shows WHAT was done; it almost never shows WHY. An ADR (Architecture De
 <!--
 An incident is the most expensive lesson the company pays for; don't waste it inside one team. A blameless postmortem (the review after an incident) looks at how the system and the process allowed the mistake, not at who made it. The chapter "Postmortem Culture: Learning from Failure" in Google's SRE book (free at sre.google) explains this and treats the postmortem as a chance to make the whole company more resilient, not just the team. https://sre.google/sre-book/postmortem-culture/ The step most often missing is the last one: taking the lesson to the other teams, which often have the same risk and don't know it yet.
 [YOUR STORY: an incident where one team's lesson helped another, or could have.]
--->
-
----
-
-## A menu of practices
-
-<div class="cols3">
-<div class="card good"><h3>Low cost</h3><ul class="tight"><li>cross-team review</li><li>docs for FAQs</li><li>short talks</li></ul></div>
-<div class="card accent"><h3>Medium cost</h3><ul class="tight"><li>cross-team pairing</li><li>incident for the tribe</li><li>ADRs</li></ul></div>
-<div class="card warn"><h3>High cost</h3><ul class="tight"><li>a guild</li><li>tribe standards</li><li>a knowledge base</li></ul></div>
-</div>
-
-<p class="cue">start with one low-cost practice</p>
-
-<!--
-A recap of part 3 as a menu. Nobody has to do everything. Pick one low-cost practice and start tomorrow. Transition: "So far these were practices for sharing. The next step is agreeing on things together: standardizing."
+Transition: "So far these were practices for sharing. The next step is agreeing on things together: standardizing."
 -->
 
 ---
@@ -544,7 +529,7 @@ Pause. Tie back to the hook: "Remember the two teams solving the same problem? T
 <p class="cue">just one</p>
 
 <!--
-A concrete ask: each team picks ONE practice from the menu (slide 25) and does it this week, ideally with another team.
+A concrete ask: each team picks ONE practice and does it this week, ideally with another team. Recap a few we saw: present in the biweekly meeting (the Quinzenal), invite another team to a call at an interesting moment, send a Slack message, ask someone from another team to review, take an incident to the tribe, write an ADR.
 -->
 
 ---

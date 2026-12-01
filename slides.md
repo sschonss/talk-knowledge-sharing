@@ -361,22 +361,7 @@ O código mostra O QUE foi feito; quase nunca mostra POR QUÊ. Um ADR (Architect
 <!--
 Incidente é a aula mais cara que a empresa paga; não desperdice dentro de um time só. O postmortem (a análise depois do incidente) "sem culpados" olha para como o sistema e o processo permitiram o erro, não para quem errou. O capítulo "Postmortem Culture: Learning from Failure", do livro de SRE do Google (aberto em sre.google), explica isso e trata o postmortem como chance de deixar a empresa toda mais resiliente, não só o time. https://sre.google/sre-book/postmortem-culture/ O passo que mais falta é o último: levar o aprendizado para os outros times, que muitas vezes têm o mesmo risco e ainda não sabem.
 [SUA HISTÓRIA: um incidente em que o aprendizado de um time ajudou outro, ou poderia ter ajudado.]
--->
-
----
-
-## Menu de práticas
-
-<div class="cols3">
-<div class="card good"><h3>Custo baixo</h3><ul class="tight"><li>review de outro time</li><li>doc da dúvida comum</li><li>apresentação curta</li></ul></div>
-<div class="card accent"><h3>Custo médio</h3><ul class="tight"><li>dupla entre times</li><li>incidente para a tribo</li><li>ADRs</li></ul></div>
-<div class="card warn"><h3>Custo alto</h3><ul class="tight"><li>guilda</li><li>padrões da tribo</li><li>base de conhecimento</li></ul></div>
-</div>
-
-<p class="cue">comece por uma de custo baixo</p>
-
-<!--
-Resumo da parte 3 como cardápio. Ninguém precisa fazer tudo. Escolha uma de custo baixo para começar amanhã. Transição: "Até aqui foram práticas de troca. O próximo passo é combinar coisas juntos: padronizar."
+Transição: "Até aqui foram práticas de troca. O próximo passo é combinar coisas juntos: padronizar."
 -->
 
 ---
@@ -544,7 +529,7 @@ Pausa. Ligar com o gancho: "Lembram dos dois times resolvendo o mesmo problema? 
 <p class="cue">uma só</p>
 
 <!--
-Pedido concreto: cada time escolhe UMA prática do menu (slide 25) e faz nesta semana, de preferência com outro time.
+Pedido concreto: cada time escolhe UMA prática e faz nesta semana, de preferência com outro time. Relembrar algumas que vimos: apresentar na Quinzenal, chamar outro time para uma call num momento interessante, mandar uma mensagem no Slack, pedir review de alguém de outro time, levar um incidente para a tribo, escrever um ADR.
 -->
 
 ---
