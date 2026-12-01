@@ -206,10 +206,8 @@ Comunidade de prática, em palavras simples: gente com um assunto em comum (dom�
 <div>Organiza</div>
 </div>
 
-<p class="cue">cada etapa precisa de um convite</p>
-
 <!--
-Em comunidade, ninguém chega organizando: chega assistindo. Cada etapa precisa de um convite: "quer apresentar cinco minutos?", "me ajuda a organizar?". Entre times é igual: um time novo na tribo primeiro assiste, depois pergunta, depois contribui, e um dia é ele que mostra para os outros como resolveu algo.
+Em comunidade, ninguém chega organizando: chega assistindo. Entre times é igual: um time novo na tribo primeiro assiste, depois pergunta, depois contribui, e um dia é ele que mostra para os outros como resolveu algo.
 [SUA HISTÓRIA: alguém que passou de plateia a palestrante, ou um time que passou de ouvir a apresentar, sem nomes se preferir.]
 -->
 

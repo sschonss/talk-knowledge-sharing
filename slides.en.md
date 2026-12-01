@@ -206,10 +206,8 @@ Community of practice, in plain words: people with a shared subject (domain) who
 <div>Organizes</div>
 </div>
 
-<p class="cue">every step needs an invitation</p>
-
 <!--
-In a community, nobody shows up organizing: they start by watching. Every step needs an invitation: "want to present for five minutes?", "can you help me organize?". Between teams it's the same: a team new to the tribe first watches, then asks, then contributes, and one day it's the one showing others how it solved something.
+In a community, nobody shows up organizing: they start by watching. Between teams it's the same: a team new to the tribe first watches, then asks, then contributes, and one day it's the one showing others how it solved something.
 [YOUR STORY: someone who went from audience to speaker, or a team that went from listening to presenting, no names if you prefer.]
 -->
 
