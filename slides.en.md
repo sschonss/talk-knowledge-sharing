@@ -149,10 +149,8 @@ A simple idea: when a solution, a lesson or a way of doing things lives in one t
 <div class="card bad big">Bottleneck team<div class="small muted">everyone depends on one team</div></div>
 </div>
 
-<p class="cue">nobody puts this in Jira</p>
-
 <!--
-Nobody puts this in Jira, but it costs. Solved twice: two teams spend weeks on the same thing and end up with two solutions to maintain. Repeated incident: the lessons from a postmortem stayed with the team that went through it. Bottleneck team: one team becomes "the team that knows" and spends the day answering others, with no time for its own work.
+Solved twice: two teams spend weeks on the same thing and end up with two solutions to maintain. Repeated incident: the lessons from a postmortem stayed with the team that went through it. Bottleneck team: one team becomes "the team that knows" and spends the day answering others, with no time for its own work.
 [YOUR STORY: a time you found out another team had already solved the same problem, or an incident that repeated on another team.]
 -->
 

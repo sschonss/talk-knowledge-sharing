@@ -149,10 +149,8 @@ Ideia simples: quando uma solução, um aprendizado ou um jeito de fazer mora nu
 <div class="card bad big">Time-gargalo<div class="small muted">todos dependem de um time</div></div>
 </div>
 
-<p class="cue">ninguém coloca isso no Jira</p>
-
 <!--
-Ninguém coloca isso no Jira, mas custa. Resolvido duas vezes: dois times gastam semanas na mesma coisa e terminam com duas soluções para manter. Incidente repetido: o aprendizado de um postmortem ficou no time que sofreu. Time-gargalo: um time vira "o time que sabe" e passa o dia respondendo os outros, sem tempo para o próprio trabalho.
+Resolvido duas vezes: dois times gastam semanas na mesma coisa e terminam com duas soluções para manter. Incidente repetido: o aprendizado de um postmortem ficou no time que sofreu. Time-gargalo: um time vira "o time que sabe" e passa o dia respondendo os outros, sem tempo para o próprio trabalho.
 [SUA HISTÓRIA: um caso em que você descobriu que outro time já tinha resolvido o mesmo problema, ou um incidente que se repetiu em outro time.]
 -->
 
